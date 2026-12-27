@@ -1,0 +1,37 @@
+import { assertTarget } from './qa_target.mjs';
+// Requires an existing exported replay with at least two accepted actions.
+import { createRequire } from 'node:module';
+import { resolve } from 'node:path';
+import { writeFile } from 'node:fs/promises';
+import { isDeepStrictEqual } from 'node:util';
+const root=process.cwd(), require=createRequire(resolve(root,'apps/desktop/package.json'));
+const { chromium, expect }=require('@playwright/test');
+const browser=await chromium.connectOverCDP('http://127.0.0.1:9223');
+const page=browser.contexts().flatMap(c=>c.pages()).find(p=>p.url().includes('tauri.localhost'));
+await assertTarget(page);
+const errors=[];page.on('pageerror',e=>errors.push(e.message));
+const snap=()=>page.evaluate(()=>window.__TAURI_INTERNALS__.invoke('get_snapshot'));
+const click=async name=>{if(['保存对局','读取存档','恢复上一份','导出回放','观看回放'].includes(name)){const s=page.locator('details.battle-menu:not([open])>summary');if(await s.count())await s.click();}await page.getByRole('button',{name,exact:true}).click();};
+await page.keyboard.press('Escape');
+if(!await snap()){await click('读取存档');await page.locator('.file-toolbar').getByText('存档已恢复',{exact:false}).waitFor();}
+const before=await snap();
+await click('观看回放');
+const modal=page.getByRole('dialog',{name:'全信息单机回放'});await modal.waitFor();
+const position=modal.getByTestId('replay-position');
+const initial=await position.textContent();const total=Number(initial.split('/')[1].trim());
+if(total<2)throw Error('Need a longer replay');
+await modal.getByLabel('播放速度').selectOption('1600');await click('播放回放');
+await expect(position).not.toHaveText(initial);await click('暂停回放');
+await page.waitForTimeout(500);const paused=await position.textContent();await page.waitForTimeout(900);
+await expect(position).toHaveText(paused);
+await click('回到开始');await expect(position).toHaveText(`0 / ${total}`);
+await click('播放回放');await click('下一步');await expect(position).toHaveText(`1 / ${total}`);
+await expect(modal.getByRole('button',{name:'播放回放',exact:true})).toBeVisible();
+await modal.getByLabel('回放视角').selectOption('Two');await modal.getByLabel('播放速度').selectOption('400');await click('播放回放');
+await expect(position).toHaveText(`${total} / ${total}`,{timeout:Math.max(10000,total*500)});
+await expect(modal.getByRole('button',{name:'播放回放',exact:true})).toBeDisabled();
+await click('回到开始');await click('播放回放');await click('返回牌桌');await page.waitForTimeout(1000);
+if(!isDeepStrictEqual(await snap(),before))throw Error('Autoplay changed live game');
+if(errors.length)throw Error(errors.join('\n'));
+await writeFile(resolve(root,'artifacts/desktop-replay-autoplay-qa.json'),JSON.stringify({total,checks:['2x playback','pause remains stable','manual seek pauses','viewer selection','automatic stop at end','close cancels timer','live game isolated'],errors},null,2));
+console.log('Native replay autoplay, pause, speed, end and close QA passed');await browser.close();

@@ -1,0 +1,2833 @@
+{
+  "schema": 1,
+  "release": "gvg-7234-classes-v1",
+  "parent": "naxx-6284-classes-v2",
+  "sha256": {
+    "cards": "d29bbe1713ee7deb6148c232d5ac79173b51ebf0b8e38ff32fb28ac98a03b613",
+    "releases": "9e72fb3bf847847aa69844dbd74dce173d460520a51c1b6701d07182bd788022"
+  },
+  "patch": "7234",
+  "ruleset": "gvg-7234-rules-v3",
+  "rng": "splitmix64-v1",
+  "removals": [
+    "NEW1_006"
+  ],
+  "corrections": [
+    {
+      "id": "EX1_025t",
+      "field": "race",
+      "before": null,
+      "after": "Mech"
+    },
+    {
+      "id": "EX1_095",
+      "field": "cost",
+      "before": 5,
+      "after": 6
+    },
+    {
+      "id": "EX1_116",
+      "field": "cost",
+      "before": 4,
+      "after": 5
+    },
+    {
+      "id": "EX1_556",
+      "field": "race",
+      "before": null,
+      "after": "Mech"
+    },
+    {
+      "id": "skele21",
+      "field": "race",
+      "before": null,
+      "after": "Mech"
+    },
+    {
+      "id": "EX1_102",
+      "field": "race",
+      "before": null,
+      "after": "Mech"
+    },
+    {
+      "id": "EX1_006",
+      "field": "race",
+      "before": null,
+      "after": "Mech"
+    },
+    {
+      "id": "Mekka1",
+      "field": "race",
+      "before": null,
+      "after": "Mech"
+    },
+    {
+      "id": "Mekka2",
+      "field": "race",
+      "before": null,
+      "after": "Mech"
+    },
+    {
+      "id": "Mekka3",
+      "field": "race",
+      "before": null,
+      "after": "Mech"
+    },
+    {
+      "id": "Mekka4",
+      "field": "race",
+      "before": null,
+      "after": "Mech"
+    },
+    {
+      "id": "EX1_165t1",
+      "field": "race",
+      "before": null,
+      "after": "Beast"
+    },
+    {
+      "id": "EX1_165t2",
+      "field": "race",
+      "before": null,
+      "after": "Beast"
+    },
+    {
+      "id": "CS2_237",
+      "field": "cost",
+      "before": 2,
+      "after": 5
+    },
+    {
+      "id": "CS2_237",
+      "field": "attack",
+      "before": 2,
+      "after": 3
+    },
+    {
+      "id": "CS2_237",
+      "field": "health",
+      "before": 1,
+      "after": 2
+    },
+    {
+      "id": "EX1_544",
+      "field": "cost",
+      "before": 1,
+      "after": 2
+    },
+    {
+      "id": "EX1_308",
+      "field": "cost",
+      "before": 0,
+      "after": 1
+    }
+  ],
+  "text_review": {
+    "CS2_033": "本地化措辞或标点调整，保留原结算",
+    "CS2_104": "本地化措辞或标点调整，保留原结算",
+    "CS2_108": "本地化措辞或标点调整，保留原结算",
+    "EX1_095": "本地化措辞或标点调整，保留原结算",
+    "EX1_274": "本地化措辞或标点调整，保留原结算",
+    "EX1_392": "本地化措辞或标点调整，保留原结算",
+    "EX1_399": "本地化措辞或标点调整，保留原结算",
+    "EX1_409": "本地化措辞或标点调整，保留原结算",
+    "EX1_414": "本地化措辞或标点调整，保留原结算",
+    "EX1_559": "本地化措辞或标点调整，保留原结算",
+    "EX1_604": "本地化措辞或标点调整，保留原结算",
+    "EX1_606": "本地化措辞或标点调整，保留原结算",
+    "NEW1_012": "本地化措辞或标点调整，保留原结算",
+    "NEW1_023": "本地化措辞或标点调整，保留原结算",
+    "NEW1_020": "本地化措辞或标点调整，保留原结算",
+    "NEW1_026": "本地化措辞或标点调整，保留原结算",
+    "EX1_001": "本地化措辞或标点调整，保留原结算",
+    "EX1_014": "本地化措辞或标点调整，保留原结算",
+    "tt_004": "本地化措辞或标点调整，保留原结算",
+    "EX1_509": "本地化措辞或标点调整，保留原结算",
+    "EX1_100": "本地化措辞或标点调整，保留原结算",
+    "Mekka2": "本地化措辞或标点调整，保留原结算",
+    "EX1_173": "本地化措辞或标点调整，保留原结算",
+    "EX1_178": "本地化措辞或标点调整，保留原结算",
+    "EX1_539": "本地化措辞或标点调整，保留原结算",
+    "EX1_549": "本地化措辞或标点调整，保留原结算",
+    "CS2_094": "本地化措辞或标点调整，保留原结算",
+    "CS2_097": "本地化措辞或标点调整，保留原结算",
+    "EX1_363": "本地化措辞或标点调整，保留原结算",
+    "EX1_341": "本地化措辞或标点调整，保留原结算",
+    "EX1_345": "本地化措辞或标点调整，保留原结算",
+    "EX1_315": "本地化措辞或标点调整，保留原结算",
+    "CS2_072": "本地化措辞或标点调整，保留原结算",
+    "EX1_144": "本地化措辞或标点调整，保留原结算",
+    "EX1_522": "本地化措辞或标点调整，保留原结算"
+  },
+  "matrix": [
+    {
+      "class": "Druid",
+      "cards": [
+        "EX1_169",
+        "EX1_169",
+        "CS2_013",
+        "CS2_013",
+        "EX1_154",
+        "EX1_154",
+        "CS2_011",
+        "CS2_011",
+        "CS2_012",
+        "CS2_012",
+        "EX1_166",
+        "EX1_166",
+        "EX1_571",
+        "EX1_571",
+        "EX1_165",
+        "EX1_165",
+        "NEW1_008",
+        "NEW1_008",
+        "EX1_012",
+        "EX1_096",
+        "FP1_005",
+        "FP1_005",
+        "GVG_096",
+        "GVG_096",
+        "EX1_284",
+        "EX1_284",
+        "FP1_030",
+        "GVG_105",
+        "EX1_016",
+        "GVG_110"
+      ]
+    },
+    {
+      "class": "Hunter",
+      "cards": [
+        "FP1_011",
+        "FP1_011",
+        "EX1_610",
+        "GVG_026",
+        "EX1_611",
+        "EX1_611",
+        "NEW1_031",
+        "NEW1_031",
+        "EX1_536",
+        "EX1_536",
+        "EX1_539",
+        "EX1_539",
+        "EX1_538",
+        "EX1_534",
+        "EX1_534",
+        "GVG_082",
+        "GVG_082",
+        "FP1_028",
+        "FP1_028",
+        "FP1_002",
+        "FP1_002",
+        "FP1_004",
+        "FP1_004",
+        "GVG_096",
+        "GVG_096",
+        "FP1_030",
+        "FP1_012",
+        "FP1_012",
+        "EX1_016",
+        "GVG_110"
+      ]
+    },
+    {
+      "class": "Mage",
+      "cards": [
+        "CS2_024",
+        "CS2_024",
+        "EX1_275",
+        "FP1_018",
+        "FP1_018",
+        "CS2_026",
+        "CS2_026",
+        "EX1_295",
+        "GVG_005",
+        "GVG_005",
+        "CS2_022",
+        "CS2_022",
+        "CS2_028",
+        "CS2_028",
+        "CS2_032",
+        "CS2_032",
+        "NEW1_021",
+        "NEW1_021",
+        "GVG_076",
+        "GVG_076",
+        "EX1_050",
+        "EX1_050",
+        "FP1_009",
+        "FP1_009",
+        "EX1_005",
+        "GVG_069",
+        "GVG_069",
+        "FP1_012",
+        "FP1_012",
+        "EX1_561"
+      ]
+    },
+    {
+      "class": "Paladin",
+      "cards": [
+        "EX1_619",
+        "GVG_058",
+        "GVG_058",
+        "EX1_382",
+        "EX1_382",
+        "GVG_059",
+        "CS2_093",
+        "CS2_093",
+        "GVG_061",
+        "GVG_061",
+        "CS2_097",
+        "CS2_097",
+        "GVG_060",
+        "EX1_354",
+        "EX1_383",
+        "FP1_001",
+        "NEW1_019",
+        "NEW1_019",
+        "CS2_203",
+        "EX1_005",
+        "EX1_093",
+        "GVG_074",
+        "GVG_096",
+        "GVG_096",
+        "EX1_002",
+        "EX1_558",
+        "FP1_030",
+        "EX1_016",
+        "GVG_110",
+        "FP1_013"
+      ]
+    },
+    {
+      "class": "Priest",
+      "cards": [
+        "EX1_621",
+        "EX1_621",
+        "EX1_332",
+        "CS1_130",
+        "CS2_004",
+        "CS2_004",
+        "CS2_235",
+        "EX1_622",
+        "CS2_234",
+        "CS2_234",
+        "EX1_339",
+        "GVG_011",
+        "GVG_011",
+        "EX1_334",
+        "FP1_023",
+        "FP1_023",
+        "EX1_591",
+        "GVG_014",
+        "EX1_091",
+        "EX1_091",
+        "GVG_108",
+        "NEW1_020",
+        "NEW1_020",
+        "CS2_181",
+        "CS2_181",
+        "GVG_119",
+        "EX1_558",
+        "FP1_012",
+        "FP1_012",
+        "EX1_016"
+      ]
+    },
+    {
+      "class": "Rogue",
+      "cards": [
+        "CS2_072",
+        "CS2_072",
+        "EX1_145",
+        "EX1_145",
+        "CS2_074",
+        "CS2_074",
+        "CS2_233",
+        "CS2_233",
+        "EX1_124",
+        "EX1_124",
+        "EX1_129",
+        "EX1_129",
+        "EX1_581",
+        "EX1_581",
+        "EX1_278",
+        "EX1_278",
+        "EX1_134",
+        "EX1_134",
+        "GVG_022",
+        "GVG_022",
+        "CS2_077",
+        "EX1_012",
+        "CS2_117",
+        "CS2_117",
+        "CS2_147",
+        "NEW1_026",
+        "NEW1_026",
+        "EX1_284",
+        "EX1_284",
+        "EX1_095"
+      ]
+    },
+    {
+      "class": "Shaman",
+      "cards": [
+        "EX1_245",
+        "GVG_038",
+        "EX1_565",
+        "EX1_565",
+        "CS2_045",
+        "CS2_045",
+        "EX1_248",
+        "EX1_248",
+        "EX1_246",
+        "EX1_246",
+        "EX1_259",
+        "EX1_259",
+        "EX1_575",
+        "GVG_036",
+        "CS2_042",
+        "CS2_042",
+        "GVG_042",
+        "NEW1_010",
+        "FP1_001",
+        "FP1_002",
+        "FP1_002",
+        "EX1_556",
+        "EX1_005",
+        "EX1_093",
+        "GVG_096",
+        "GVG_069",
+        "EX1_284",
+        "EX1_284",
+        "FP1_030",
+        "GVG_110"
+      ]
+    },
+    {
+      "class": "Warlock",
+      "cards": [
+        "EX1_319",
+        "EX1_319",
+        "CS2_065",
+        "CS2_065",
+        "GVG_045",
+        "EX1_310",
+        "EX1_310",
+        "CS2_188",
+        "CS2_188",
+        "EX1_008",
+        "EX1_008",
+        "GVG_082",
+        "GVG_082",
+        "EX1_162",
+        "EX1_162",
+        "FP1_002",
+        "FP1_002",
+        "NEW1_019",
+        "NEW1_019",
+        "FP1_007",
+        "FP1_007",
+        "EX1_590",
+        "EX1_590",
+        "EX1_020",
+        "EX1_020",
+        "EX1_046",
+        "EX1_046",
+        "EX1_093",
+        "EX1_093",
+        "FP1_030"
+      ]
+    },
+    {
+      "class": "Warrior",
+      "cards": [
+        "CS2_108",
+        "CS2_108",
+        "EX1_410",
+        "EX1_410",
+        "EX1_400",
+        "EX1_402",
+        "EX1_402",
+        "EX1_603",
+        "EX1_603",
+        "CS2_106",
+        "CS2_106",
+        "EX1_606",
+        "EX1_606",
+        "FP1_021",
+        "FP1_021",
+        "EX1_407",
+        "GVG_053",
+        "GVG_053",
+        "EX1_414",
+        "EX1_007",
+        "EX1_007",
+        "EX1_005",
+        "GVG_096",
+        "GVG_096",
+        "EX1_558",
+        "GVG_105",
+        "EX1_016",
+        "GVG_110",
+        "EX1_298",
+        "EX1_561"
+      ]
+    }
+  ],
+  "checkpoints": [
+    {
+      "classes": [
+        "Druid",
+        "Hunter"
+      ],
+      "seed": 72340,
+      "after": 13,
+      "resume": 12
+    },
+    {
+      "classes": [
+        "Hunter",
+        "Mage"
+      ],
+      "seed": 72341,
+      "after": 13,
+      "resume": 12
+    },
+    {
+      "classes": [
+        "Mage",
+        "Paladin"
+      ],
+      "seed": 72342,
+      "after": 13,
+      "resume": 12
+    },
+    {
+      "classes": [
+        "Paladin",
+        "Priest"
+      ],
+      "seed": 72343,
+      "after": 13,
+      "resume": 12
+    },
+    {
+      "classes": [
+        "Priest",
+        "Rogue"
+      ],
+      "seed": 72344,
+      "after": 13,
+      "resume": 12
+    },
+    {
+      "classes": [
+        "Rogue",
+        "Shaman"
+      ],
+      "seed": 72345,
+      "after": 13,
+      "resume": 12
+    },
+    {
+      "classes": [
+        "Shaman",
+        "Warlock"
+      ],
+      "seed": 72346,
+      "after": 13,
+      "resume": 12
+    },
+    {
+      "classes": [
+        "Warlock",
+        "Warrior"
+      ],
+      "seed": 72347,
+      "after": 13,
+      "resume": 12
+    },
+    {
+      "classes": [
+        "Warrior",
+        "Druid"
+      ],
+      "seed": 72348,
+      "after": 13,
+      "resume": 12
+    }
+  ],
+  "changes": [
+    {
+      "id": "GVG_001",
+      "kind": "reuse",
+      "behavior": {
+        "effects": [
+          {
+            "op": "DamageRandomEnemyMinions",
+            "amount": 4,
+            "count": 1
+          }
+        ]
+      },
+      "tests": [
+        "workshop_inventory_and_actions"
+      ]
+    },
+    {
+      "id": "GVG_002",
+      "kind": "reuse",
+      "behavior": {
+        "keywords": [
+          "FreezeOnDamage"
+        ]
+      },
+      "tests": [
+        "workshop_inventory_and_actions"
+      ]
+    },
+    {
+      "id": "GVG_003",
+      "kind": "new",
+      "behavior": {
+        "effects": [
+          {
+            "op": "Workshop",
+            "ability": "Portal"
+          }
+        ]
+      },
+      "tests": [
+        "workshop_inventory_and_actions"
+      ]
+    },
+    {
+      "id": "GVG_004",
+      "kind": "new",
+      "behavior": {
+        "effects": [
+          {
+            "op": "Workshop",
+            "ability": "Blastmage"
+          }
+        ]
+      },
+      "tests": [
+        "workshop_inventory_and_actions"
+      ]
+    },
+    {
+      "id": "GVG_005",
+      "kind": "new",
+      "behavior": {
+        "effects": [
+          {
+            "op": "Workshop",
+            "ability": "Echo"
+          }
+        ]
+      },
+      "tests": [
+        "workshop_inventory_and_actions"
+      ]
+    },
+    {
+      "id": "GVG_006",
+      "kind": "new",
+      "behavior": {
+        "effects": [
+          {
+            "op": "Workshop",
+            "ability": "MechDiscount"
+          }
+        ]
+      },
+      "tests": [
+        "workshop_inventory_and_actions"
+      ]
+    },
+    {
+      "id": "GVG_007",
+      "kind": "new",
+      "behavior": {
+        "effects": [
+          {
+            "op": "Workshop",
+            "ability": "DrawExplosion"
+          }
+        ]
+      },
+      "tests": [
+        "workshop_inventory_and_actions"
+      ]
+    },
+    {
+      "id": "GVG_008",
+      "kind": "new",
+      "behavior": {
+        "effects": [
+          {
+            "op": "Workshop",
+            "ability": "Lightbomb"
+          }
+        ]
+      },
+      "tests": [
+        "workshop_inventory_and_actions"
+      ]
+    },
+    {
+      "id": "GVG_009",
+      "kind": "reuse",
+      "behavior": {
+        "effects": [
+          {
+            "op": "Damage",
+            "amount": 3,
+            "target": "ActingHero"
+          },
+          {
+            "op": "Damage",
+            "amount": 3,
+            "target": "OpposingHero"
+          }
+        ]
+      },
+      "tests": [
+        "workshop_inventory_and_actions"
+      ]
+    },
+    {
+      "id": "GVG_010",
+      "kind": "new",
+      "behavior": {
+        "effects": [
+          {
+            "op": "Workshop",
+            "ability": "Blessing"
+          }
+        ],
+        "targeting": {
+          "kind": "Minion",
+          "requirement": "Required"
+        }
+      },
+      "tests": [
+        "workshop_inventory_and_actions"
+      ]
+    },
+    {
+      "id": "GVG_011",
+      "kind": "new",
+      "behavior": {
+        "effects": [
+          {
+            "op": "Workshop",
+            "ability": "Shrink"
+          }
+        ],
+        "targeting": {
+          "kind": "Minion",
+          "requirement": "IfAvailable"
+        }
+      },
+      "tests": [
+        "workshop_inventory_and_actions"
+      ]
+    },
+    {
+      "id": "GVG_012",
+      "kind": "new",
+      "behavior": {
+        "effects": [
+          {
+            "op": "Workshop",
+            "ability": "Naaru"
+          }
+        ],
+        "targeting": {
+          "kind": "Character",
+          "requirement": "Required"
+        }
+      },
+      "tests": [
+        "workshop_inventory_and_actions"
+      ]
+    },
+    {
+      "id": "GVG_013",
+      "kind": "new",
+      "behavior": {
+        "effects": [
+          {
+            "op": "Workshop",
+            "ability": "Cogmaster"
+          }
+        ]
+      },
+      "tests": [
+        "workshop_inventory_and_actions"
+      ]
+    },
+    {
+      "id": "GVG_014",
+      "kind": "new",
+      "behavior": {
+        "effects": [
+          {
+            "op": "Workshop",
+            "ability": "SwapHealth"
+          }
+        ],
+        "targeting": {
+          "kind": "Minion",
+          "requirement": "IfAvailable"
+        }
+      },
+      "tests": [
+        "workshop_inventory_and_actions"
+      ]
+    },
+    {
+      "id": "GVG_015",
+      "kind": "reuse",
+      "behavior": {
+        "effects": [
+          {
+            "op": "Damage",
+            "amount": 3,
+            "target": "Chosen"
+          }
+        ],
+        "targeting": {
+          "kind": "Character",
+          "requirement": "Required"
+        }
+      },
+      "tests": [
+        "workshop_inventory_and_actions"
+      ]
+    },
+    {
+      "id": "GVG_016",
+      "kind": "new",
+      "behavior": {
+        "effects": [
+          {
+            "op": "Workshop",
+            "ability": "Mill"
+          }
+        ]
+      },
+      "tests": [
+        "workshop_inventory_and_actions"
+      ]
+    },
+    {
+      "id": "GVG_017",
+      "kind": "new",
+      "behavior": {
+        "effects": [
+          {
+            "op": "Workshop",
+            "ability": "CallPet"
+          }
+        ]
+      },
+      "tests": [
+        "workshop_inventory_and_actions"
+      ]
+    },
+    {
+      "id": "GVG_018",
+      "kind": "new",
+      "behavior": {
+        "effects": [
+          {
+            "op": "Workshop",
+            "ability": "Drain"
+          }
+        ]
+      },
+      "tests": [
+        "workshop_inventory_and_actions"
+      ]
+    },
+    {
+      "id": "GVG_019",
+      "kind": "new",
+      "behavior": {
+        "effects": [
+          {
+            "op": "Workshop",
+            "ability": "Demonheart"
+          }
+        ],
+        "targeting": {
+          "kind": "Minion",
+          "requirement": "Required"
+        }
+      },
+      "tests": [
+        "workshop_inventory_and_actions"
+      ]
+    },
+    {
+      "id": "GVG_020",
+      "kind": "new",
+      "behavior": {
+        "effects": [
+          {
+            "op": "Workshop",
+            "ability": "FelCannon"
+          }
+        ]
+      },
+      "tests": [
+        "workshop_inventory_and_actions"
+      ]
+    },
+    {
+      "id": "GVG_021",
+      "kind": "new",
+      "behavior": {
+        "effects": [
+          {
+            "op": "Workshop",
+            "ability": "DemonShield"
+          }
+        ],
+        "race_other_attack_aura": 2,
+        "race_other_health_aura": 2,
+        "race_other_friendly_only": true
+      },
+      "tests": [
+        "workshop_inventory_and_actions"
+      ]
+    },
+    {
+      "id": "GVG_022",
+      "kind": "new",
+      "behavior": {
+        "effects": [
+          {
+            "op": "Workshop",
+            "ability": "Oil"
+          }
+        ]
+      },
+      "tests": [
+        "workshop_inventory_and_actions"
+      ]
+    },
+    {
+      "id": "GVG_023",
+      "kind": "new",
+      "behavior": {
+        "effects": [
+          {
+            "op": "Workshop",
+            "ability": "Barber"
+          }
+        ]
+      },
+      "tests": [
+        "workshop_inventory_and_actions"
+      ]
+    },
+    {
+      "id": "GVG_024",
+      "kind": "new",
+      "behavior": {
+        "effects": [
+          {
+            "op": "Workshop",
+            "ability": "Wrench"
+          }
+        ]
+      },
+      "tests": [
+        "workshop_inventory_and_actions"
+      ]
+    },
+    {
+      "id": "GVG_025",
+      "kind": "new",
+      "behavior": {
+        "effects": [
+          {
+            "op": "Workshop",
+            "ability": "PirateStealth"
+          }
+        ]
+      },
+      "tests": [
+        "workshop_inventory_and_actions"
+      ]
+    },
+    {
+      "id": "GVG_026",
+      "kind": "new",
+      "behavior": {
+        "effects": [
+          {
+            "op": "Workshop",
+            "ability": "FeignDeath"
+          }
+        ]
+      },
+      "tests": [
+        "workshop_inventory_and_actions"
+      ]
+    },
+    {
+      "id": "GVG_027",
+      "kind": "new",
+      "behavior": {
+        "effects": [
+          {
+            "op": "Workshop",
+            "ability": "IronSensei"
+          }
+        ]
+      },
+      "tests": [
+        "workshop_inventory_and_actions"
+      ]
+    },
+    {
+      "id": "GVG_028",
+      "kind": "new",
+      "behavior": {
+        "effects": [
+          {
+            "op": "Workshop",
+            "ability": "Trade"
+          }
+        ]
+      },
+      "tests": [
+        "workshop_inventory_and_actions"
+      ]
+    },
+    {
+      "id": "GVG_028t",
+      "kind": "reuse",
+      "behavior": {
+        "effects": [
+          {
+            "op": "TemporaryMana",
+            "amount": 1
+          }
+        ]
+      },
+      "tests": [
+        "workshop_inventory_and_actions"
+      ]
+    },
+    {
+      "id": "GVG_029",
+      "kind": "new",
+      "behavior": {
+        "effects": [
+          {
+            "op": "Workshop",
+            "ability": "Ancestors"
+          }
+        ]
+      },
+      "tests": [
+        "workshop_inventory_and_actions"
+      ]
+    },
+    {
+      "id": "GVG_030",
+      "kind": "reuse",
+      "behavior": {
+        "keywords": [
+          "Taunt"
+        ],
+        "choices": [
+          {
+            "id": "GVG_030a",
+            "effects": [
+              {
+                "op": "ChooseOneSelfBuff",
+                "attack": 1,
+                "health": 0,
+                "taunt": false
+              }
+            ]
+          },
+          {
+            "id": "GVG_030b",
+            "effects": [
+              {
+                "op": "ChooseOneSelfBuff",
+                "attack": 0,
+                "health": 1,
+                "taunt": false
+              }
+            ]
+          }
+        ]
+      },
+      "tests": [
+        "workshop_inventory_and_actions"
+      ]
+    },
+    {
+      "id": "GVG_030a",
+      "kind": "reuse",
+      "behavior": {
+        "effects": [
+          {
+            "op": "ChooseOneSelfBuff",
+            "attack": 1,
+            "health": 0,
+            "taunt": false
+          }
+        ]
+      },
+      "tests": [
+        "workshop_inventory_and_actions"
+      ]
+    },
+    {
+      "id": "GVG_030b",
+      "kind": "reuse",
+      "behavior": {
+        "effects": [
+          {
+            "op": "ChooseOneSelfBuff",
+            "attack": 0,
+            "health": 1,
+            "taunt": false
+          }
+        ]
+      },
+      "tests": [
+        "workshop_inventory_and_actions"
+      ]
+    },
+    {
+      "id": "GVG_031",
+      "kind": "new",
+      "behavior": {
+        "effects": [
+          {
+            "op": "Workshop",
+            "ability": "Recycle"
+          }
+        ],
+        "targeting": {
+          "kind": "Minion",
+          "requirement": "Required"
+        }
+      },
+      "tests": [
+        "workshop_inventory_and_actions"
+      ]
+    },
+    {
+      "id": "GVG_032",
+      "kind": "new",
+      "behavior": {
+        "choices": [
+          {
+            "id": "GVG_032a",
+            "effects": [
+              {
+                "op": "Workshop",
+                "ability": "ManaBoth"
+              }
+            ]
+          },
+          {
+            "id": "GVG_032b",
+            "effects": [
+              {
+                "op": "DrawForBothPlayers",
+                "count": 1
+              }
+            ]
+          }
+        ]
+      },
+      "tests": [
+        "workshop_inventory_and_actions"
+      ]
+    },
+    {
+      "id": "GVG_032a",
+      "kind": "new",
+      "behavior": {
+        "effects": [
+          {
+            "op": "Workshop",
+            "ability": "ManaBoth"
+          }
+        ]
+      },
+      "tests": [
+        "workshop_inventory_and_actions"
+      ]
+    },
+    {
+      "id": "GVG_032b",
+      "kind": "reuse",
+      "behavior": {
+        "effects": [
+          {
+            "op": "DrawForBothPlayers",
+            "count": 1
+          }
+        ]
+      },
+      "tests": [
+        "workshop_inventory_and_actions"
+      ]
+    },
+    {
+      "id": "GVG_033",
+      "kind": "new",
+      "behavior": {
+        "effects": [
+          {
+            "op": "Workshop",
+            "ability": "TreeLife"
+          }
+        ]
+      },
+      "tests": [
+        "workshop_inventory_and_actions"
+      ]
+    },
+    {
+      "id": "GVG_034",
+      "kind": "new",
+      "behavior": {
+        "effects": [
+          {
+            "op": "Workshop",
+            "ability": "PartsOnHit"
+          }
+        ]
+      },
+      "tests": [
+        "workshop_inventory_and_actions"
+      ]
+    },
+    {
+      "id": "GVG_035",
+      "kind": "new",
+      "behavior": {
+        "deathrattle": [
+          {
+            "op": "Workshop",
+            "ability": "Malorne"
+          }
+        ]
+      },
+      "tests": [
+        "workshop_inventory_and_actions"
+      ]
+    },
+    {
+      "id": "GVG_036",
+      "kind": "new",
+      "behavior": {
+        "deathrattle": [
+          {
+            "op": "Workshop",
+            "ability": "Powermace"
+          }
+        ]
+      },
+      "tests": [
+        "workshop_inventory_and_actions"
+      ]
+    },
+    {
+      "id": "GVG_037",
+      "kind": "reuse",
+      "behavior": {
+        "keywords": [
+          "Windfury"
+        ]
+      },
+      "tests": [
+        "workshop_inventory_and_actions"
+      ]
+    },
+    {
+      "id": "GVG_038",
+      "kind": "new",
+      "behavior": {
+        "effects": [
+          {
+            "op": "Workshop",
+            "ability": "Crackle"
+          }
+        ],
+        "targeting": {
+          "kind": "Character",
+          "requirement": "Required"
+        },
+        "overload": 1
+      },
+      "tests": [
+        "workshop_inventory_and_actions"
+      ]
+    },
+    {
+      "id": "GVG_039",
+      "kind": "reuse",
+      "behavior": {
+        "end_of_turn": [
+          {
+            "op": "Heal",
+            "amount": 4,
+            "target": "ActingHero"
+          }
+        ]
+      },
+      "tests": [
+        "workshop_inventory_and_actions"
+      ]
+    },
+    {
+      "id": "GVG_040",
+      "kind": "new",
+      "behavior": {
+        "effects": [
+          {
+            "op": "Workshop",
+            "ability": "MurlocDraw"
+          }
+        ],
+        "overload": 1
+      },
+      "tests": [
+        "workshop_inventory_and_actions"
+      ]
+    },
+    {
+      "id": "GVG_041",
+      "kind": "reuse",
+      "behavior": {
+        "choices": [
+          {
+            "id": "GVG_041a",
+            "effects": [
+              {
+                "op": "BuffChosenMinionAndTaunt",
+                "attack": 5,
+                "health": 5
+              }
+            ],
+            "targeting": {
+              "kind": "Minion",
+              "requirement": "Required"
+            }
+          },
+          {
+            "id": "GVG_041b",
+            "effects": [
+              {
+                "op": "SummonToken",
+                "card": "CS2_231",
+                "count": 5
+              }
+            ]
+          }
+        ]
+      },
+      "tests": [
+        "workshop_inventory_and_actions"
+      ]
+    },
+    {
+      "id": "GVG_041a",
+      "kind": "reuse",
+      "behavior": {
+        "effects": [
+          {
+            "op": "BuffChosenMinionAndTaunt",
+            "attack": 5,
+            "health": 5
+          }
+        ],
+        "targeting": {
+          "kind": "Minion",
+          "requirement": "Required"
+        }
+      },
+      "tests": [
+        "workshop_inventory_and_actions"
+      ]
+    },
+    {
+      "id": "GVG_041b",
+      "kind": "reuse",
+      "behavior": {
+        "effects": [
+          {
+            "op": "SummonToken",
+            "card": "CS2_231",
+            "count": 5
+          }
+        ]
+      },
+      "tests": [
+        "workshop_inventory_and_actions"
+      ]
+    },
+    {
+      "id": "GVG_042",
+      "kind": "new",
+      "behavior": {
+        "effects": [
+          {
+            "op": "Workshop",
+            "ability": "Neptulon"
+          }
+        ],
+        "overload": 3
+      },
+      "tests": [
+        "workshop_inventory_and_actions"
+      ]
+    },
+    {
+      "id": "GVG_043",
+      "kind": "new",
+      "behavior": {
+        "effects": [
+          {
+            "op": "Workshop",
+            "ability": "Glaive"
+          }
+        ]
+      },
+      "tests": [
+        "workshop_inventory_and_actions"
+      ]
+    },
+    {
+      "id": "GVG_044",
+      "kind": "plain",
+      "behavior": {},
+      "tests": [
+        "workshop_inventory_and_actions"
+      ]
+    },
+    {
+      "id": "GVG_045",
+      "kind": "new",
+      "behavior": {
+        "effects": [
+          {
+            "op": "Workshop",
+            "ability": "Implosion"
+          }
+        ],
+        "targeting": {
+          "kind": "Minion",
+          "requirement": "Required"
+        }
+      },
+      "tests": [
+        "workshop_inventory_and_actions"
+      ]
+    },
+    {
+      "id": "GVG_045t",
+      "kind": "plain",
+      "behavior": {},
+      "tests": [
+        "workshop_inventory_and_actions"
+      ]
+    },
+    {
+      "id": "GVG_046",
+      "kind": "new",
+      "behavior": {
+        "keywords": [
+          "Taunt"
+        ],
+        "effects": [
+          {
+            "op": "Workshop",
+            "ability": "BeastKing"
+          }
+        ]
+      },
+      "tests": [
+        "workshop_inventory_and_actions"
+      ]
+    },
+    {
+      "id": "GVG_047",
+      "kind": "new",
+      "behavior": {
+        "effects": [
+          {
+            "op": "Workshop",
+            "ability": "Sabotage"
+          }
+        ]
+      },
+      "tests": [
+        "workshop_inventory_and_actions"
+      ]
+    },
+    {
+      "id": "GVG_048",
+      "kind": "new",
+      "behavior": {
+        "effects": [
+          {
+            "op": "Workshop",
+            "ability": "Leaper"
+          }
+        ]
+      },
+      "tests": [
+        "workshop_inventory_and_actions"
+      ]
+    },
+    {
+      "id": "GVG_049",
+      "kind": "new",
+      "behavior": {
+        "effects": [
+          {
+            "op": "Workshop",
+            "ability": "DoubleOnHit"
+          }
+        ]
+      },
+      "tests": [
+        "workshop_inventory_and_actions"
+      ]
+    },
+    {
+      "id": "GVG_050",
+      "kind": "new",
+      "behavior": {
+        "effects": [
+          {
+            "op": "Workshop",
+            "ability": "BouncingBlade"
+          }
+        ]
+      },
+      "tests": [
+        "workshop_inventory_and_actions"
+      ]
+    },
+    {
+      "id": "GVG_051",
+      "kind": "reuse",
+      "behavior": {
+        "damaged_attack": 1
+      },
+      "tests": [
+        "workshop_inventory_and_actions"
+      ]
+    },
+    {
+      "id": "GVG_052",
+      "kind": "new",
+      "behavior": {
+        "effects": [
+          {
+            "op": "Workshop",
+            "ability": "Crush"
+          }
+        ],
+        "targeting": {
+          "kind": "Minion",
+          "requirement": "Required"
+        }
+      },
+      "tests": [
+        "workshop_inventory_and_actions"
+      ]
+    },
+    {
+      "id": "GVG_053",
+      "kind": "reuse",
+      "behavior": {
+        "effects": [
+          {
+            "op": "Armor",
+            "amount": 5
+          }
+        ]
+      },
+      "tests": [
+        "workshop_inventory_and_actions"
+      ]
+    },
+    {
+      "id": "GVG_054",
+      "kind": "new",
+      "behavior": {
+        "effects": [
+          {
+            "op": "Workshop",
+            "ability": "Ogre"
+          }
+        ]
+      },
+      "tests": [
+        "workshop_inventory_and_actions"
+      ]
+    },
+    {
+      "id": "GVG_055",
+      "kind": "new",
+      "behavior": {
+        "effects": [
+          {
+            "op": "Workshop",
+            "ability": "Repair"
+          }
+        ],
+        "targeting": {
+          "kind": "Minion",
+          "requirement": "IfAvailable"
+        }
+      },
+      "tests": [
+        "workshop_inventory_and_actions"
+      ]
+    },
+    {
+      "id": "GVG_056",
+      "kind": "new",
+      "behavior": {
+        "effects": [
+          {
+            "op": "Workshop",
+            "ability": "Mine"
+          }
+        ]
+      },
+      "tests": [
+        "workshop_inventory_and_actions"
+      ]
+    },
+    {
+      "id": "GVG_056t",
+      "kind": "new",
+      "behavior": {
+        "effects": [
+          {
+            "op": "Workshop",
+            "ability": "MineDraw"
+          }
+        ]
+      },
+      "tests": [
+        "workshop_inventory_and_actions"
+      ]
+    },
+    {
+      "id": "GVG_057",
+      "kind": "reuse",
+      "behavior": {
+        "effects": [
+          {
+            "op": "Heal",
+            "amount": 4,
+            "target": "ActingHero"
+          },
+          {
+            "op": "GainHeroAttackThisTurn",
+            "amount": 2
+          }
+        ]
+      },
+      "tests": [
+        "workshop_inventory_and_actions"
+      ]
+    },
+    {
+      "id": "GVG_058",
+      "kind": "reuse",
+      "behavior": {
+        "keywords": [
+          "DivineShield"
+        ]
+      },
+      "tests": [
+        "workshop_inventory_and_actions"
+      ]
+    },
+    {
+      "id": "GVG_059",
+      "kind": "new",
+      "behavior": {
+        "effects": [
+          {
+            "op": "Workshop",
+            "ability": "Coghammer"
+          }
+        ]
+      },
+      "tests": [
+        "workshop_inventory_and_actions"
+      ]
+    },
+    {
+      "id": "GVG_060",
+      "kind": "new",
+      "behavior": {
+        "effects": [
+          {
+            "op": "Workshop",
+            "ability": "Quartermaster"
+          }
+        ]
+      },
+      "tests": [
+        "workshop_inventory_and_actions"
+      ]
+    },
+    {
+      "id": "GVG_061",
+      "kind": "reuse",
+      "behavior": {
+        "effects": [
+          {
+            "op": "SummonToken",
+            "card": "CS2_101t",
+            "count": 3
+          },
+          {
+            "op": "EquipWeapon",
+            "card": "CS2_091"
+          }
+        ]
+      },
+      "tests": [
+        "workshop_inventory_and_actions"
+      ]
+    },
+    {
+      "id": "GVG_062",
+      "kind": "new",
+      "behavior": {
+        "effects": [
+          {
+            "op": "Workshop",
+            "ability": "MechShield"
+          }
+        ]
+      },
+      "tests": [
+        "workshop_inventory_and_actions"
+      ]
+    },
+    {
+      "id": "GVG_063",
+      "kind": "new",
+      "behavior": {
+        "effects": [
+          {
+            "op": "Workshop",
+            "ability": "Bolvar"
+          }
+        ]
+      },
+      "tests": [
+        "workshop_inventory_and_actions"
+      ]
+    },
+    {
+      "id": "GVG_064",
+      "kind": "plain",
+      "behavior": {},
+      "tests": [
+        "workshop_inventory_and_actions"
+      ]
+    },
+    {
+      "id": "GVG_065",
+      "kind": "new",
+      "behavior": {
+        "effects": [
+          {
+            "op": "Workshop",
+            "ability": "Ogre"
+          }
+        ]
+      },
+      "tests": [
+        "workshop_inventory_and_actions"
+      ]
+    },
+    {
+      "id": "GVG_066",
+      "kind": "new",
+      "behavior": {
+        "keywords": [
+          "Windfury"
+        ],
+        "effects": [
+          {
+            "op": "Workshop",
+            "ability": "Ogre"
+          }
+        ],
+        "overload": 1
+      },
+      "tests": [
+        "workshop_inventory_and_actions"
+      ]
+    },
+    {
+      "id": "GVG_067",
+      "kind": "new",
+      "behavior": {
+        "effects": [
+          {
+            "op": "Workshop",
+            "ability": "Trogg"
+          }
+        ]
+      },
+      "tests": [
+        "workshop_inventory_and_actions"
+      ]
+    },
+    {
+      "id": "GVG_068",
+      "kind": "new",
+      "behavior": {
+        "effects": [
+          {
+            "op": "Workshop",
+            "ability": "GreaterTrogg"
+          }
+        ]
+      },
+      "tests": [
+        "workshop_inventory_and_actions"
+      ]
+    },
+    {
+      "id": "GVG_069",
+      "kind": "reuse",
+      "behavior": {
+        "effects": [
+          {
+            "op": "Heal",
+            "amount": 8,
+            "target": "ActingHero"
+          }
+        ]
+      },
+      "tests": [
+        "workshop_inventory_and_actions"
+      ]
+    },
+    {
+      "id": "GVG_070",
+      "kind": "plain",
+      "behavior": {},
+      "tests": [
+        "workshop_inventory_and_actions"
+      ]
+    },
+    {
+      "id": "GVG_071",
+      "kind": "plain",
+      "behavior": {},
+      "tests": [
+        "workshop_inventory_and_actions"
+      ]
+    },
+    {
+      "id": "GVG_072",
+      "kind": "new",
+      "behavior": {
+        "effects": [
+          {
+            "op": "Workshop",
+            "ability": "Shadowboxer"
+          }
+        ]
+      },
+      "tests": [
+        "workshop_inventory_and_actions"
+      ]
+    },
+    {
+      "id": "GVG_073",
+      "kind": "reuse",
+      "behavior": {
+        "effects": [
+          {
+            "op": "Damage",
+            "amount": 3,
+            "target": "Chosen"
+          },
+          {
+            "op": "Damage",
+            "amount": 3,
+            "target": "OpposingHero"
+          }
+        ],
+        "targeting": {
+          "kind": "Minion",
+          "requirement": "Required"
+        }
+      },
+      "tests": [
+        "workshop_inventory_and_actions"
+      ]
+    },
+    {
+      "id": "GVG_074",
+      "kind": "new",
+      "behavior": {
+        "effects": [
+          {
+            "op": "Workshop",
+            "ability": "StealSecret"
+          }
+        ]
+      },
+      "tests": [
+        "workshop_inventory_and_actions"
+      ]
+    },
+    {
+      "id": "GVG_075",
+      "kind": "new",
+      "behavior": {
+        "effects": [
+          {
+            "op": "Workshop",
+            "ability": "PirateCannon"
+          }
+        ]
+      },
+      "tests": [
+        "workshop_inventory_and_actions"
+      ]
+    },
+    {
+      "id": "GVG_076",
+      "kind": "reuse",
+      "behavior": {
+        "deathrattle": [
+          {
+            "op": "DamageMinions",
+            "amount": 2,
+            "scope": "All"
+          }
+        ]
+      },
+      "tests": [
+        "workshop_inventory_and_actions"
+      ]
+    },
+    {
+      "id": "GVG_077",
+      "kind": "new",
+      "behavior": {
+        "effects": [
+          {
+            "op": "Workshop",
+            "ability": "Anima"
+          }
+        ]
+      },
+      "tests": [
+        "workshop_inventory_and_actions"
+      ]
+    },
+    {
+      "id": "GVG_078",
+      "kind": "new",
+      "behavior": {
+        "deathrattle": [
+          {
+            "op": "Workshop",
+            "ability": "PartsBoth"
+          }
+        ]
+      },
+      "tests": [
+        "workshop_inventory_and_actions"
+      ]
+    },
+    {
+      "id": "GVG_079",
+      "kind": "reuse",
+      "behavior": {
+        "keywords": [
+          "DivineShield"
+        ]
+      },
+      "tests": [
+        "workshop_inventory_and_actions"
+      ]
+    },
+    {
+      "id": "GVG_080",
+      "kind": "new",
+      "behavior": {
+        "effects": [
+          {
+            "op": "Workshop",
+            "ability": "Fang"
+          }
+        ]
+      },
+      "tests": [
+        "workshop_inventory_and_actions"
+      ]
+    },
+    {
+      "id": "GVG_080t",
+      "kind": "plain",
+      "behavior": {},
+      "tests": [
+        "workshop_inventory_and_actions"
+      ]
+    },
+    {
+      "id": "GVG_081",
+      "kind": "reuse",
+      "behavior": {
+        "keywords": [
+          "Stealth"
+        ]
+      },
+      "tests": [
+        "workshop_inventory_and_actions"
+      ]
+    },
+    {
+      "id": "GVG_082",
+      "kind": "new",
+      "behavior": {
+        "deathrattle": [
+          {
+            "op": "Workshop",
+            "ability": "SparePart"
+          }
+        ]
+      },
+      "tests": [
+        "workshop_inventory_and_actions"
+      ]
+    },
+    {
+      "id": "GVG_083",
+      "kind": "new",
+      "behavior": {
+        "effects": [
+          {
+            "op": "Workshop",
+            "ability": "RepairHealth"
+          }
+        ],
+        "targeting": {
+          "kind": "Minion",
+          "requirement": "IfAvailable"
+        }
+      },
+      "tests": [
+        "workshop_inventory_and_actions"
+      ]
+    },
+    {
+      "id": "GVG_084",
+      "kind": "reuse",
+      "behavior": {
+        "keywords": [
+          "Windfury"
+        ]
+      },
+      "tests": [
+        "workshop_inventory_and_actions"
+      ]
+    },
+    {
+      "id": "GVG_085",
+      "kind": "reuse",
+      "behavior": {
+        "keywords": [
+          "Taunt",
+          "DivineShield"
+        ]
+      },
+      "tests": [
+        "workshop_inventory_and_actions"
+      ]
+    },
+    {
+      "id": "GVG_086",
+      "kind": "new",
+      "behavior": {
+        "effects": [
+          {
+            "op": "Workshop",
+            "ability": "Siege"
+          }
+        ]
+      },
+      "tests": [
+        "workshop_inventory_and_actions"
+      ]
+    },
+    {
+      "id": "GVG_087",
+      "kind": "new",
+      "behavior": {
+        "effects": [
+          {
+            "op": "Workshop",
+            "ability": "Sniper"
+          }
+        ]
+      },
+      "tests": [
+        "workshop_inventory_and_actions"
+      ]
+    },
+    {
+      "id": "GVG_088",
+      "kind": "new",
+      "behavior": {
+        "keywords": [
+          "Stealth"
+        ],
+        "effects": [
+          {
+            "op": "Workshop",
+            "ability": "Ogre"
+          }
+        ]
+      },
+      "tests": [
+        "workshop_inventory_and_actions"
+      ]
+    },
+    {
+      "id": "GVG_089",
+      "kind": "new",
+      "behavior": {
+        "effects": [
+          {
+            "op": "Workshop",
+            "ability": "Illuminator"
+          }
+        ]
+      },
+      "tests": [
+        "workshop_inventory_and_actions"
+      ]
+    },
+    {
+      "id": "GVG_090",
+      "kind": "reuse",
+      "behavior": {
+        "effects": [
+          {
+            "op": "DamageRandomOtherCharacters",
+            "count": 6
+          }
+        ]
+      },
+      "tests": [
+        "workshop_inventory_and_actions"
+      ]
+    },
+    {
+      "id": "GVG_091",
+      "kind": "reuse",
+      "behavior": {
+        "keywords": [
+          "Taunt",
+          "Elusive"
+        ]
+      },
+      "tests": [
+        "workshop_inventory_and_actions"
+      ]
+    },
+    {
+      "id": "GVG_092",
+      "kind": "new",
+      "behavior": {
+        "effects": [
+          {
+            "op": "Workshop",
+            "ability": "Experiment"
+          }
+        ]
+      },
+      "tests": [
+        "workshop_inventory_and_actions"
+      ]
+    },
+    {
+      "id": "GVG_092t",
+      "kind": "plain",
+      "behavior": {},
+      "tests": [
+        "workshop_inventory_and_actions"
+      ]
+    },
+    {
+      "id": "GVG_093",
+      "kind": "reuse",
+      "behavior": {
+        "keywords": [
+          "Taunt"
+        ]
+      },
+      "tests": [
+        "workshop_inventory_and_actions"
+      ]
+    },
+    {
+      "id": "GVG_094",
+      "kind": "new",
+      "behavior": {
+        "effects": [
+          {
+            "op": "Workshop",
+            "ability": "Jeeves"
+          }
+        ]
+      },
+      "tests": [
+        "workshop_inventory_and_actions"
+      ]
+    },
+    {
+      "id": "GVG_095",
+      "kind": "new",
+      "behavior": {
+        "effects": [
+          {
+            "op": "Workshop",
+            "ability": "Sapper"
+          }
+        ]
+      },
+      "tests": [
+        "workshop_inventory_and_actions"
+      ]
+    },
+    {
+      "id": "GVG_096",
+      "kind": "reuse",
+      "behavior": {
+        "deathrattle": [
+          {
+            "op": "SummonRandomMinion",
+            "cost": 2
+          }
+        ]
+      },
+      "tests": [
+        "workshop_inventory_and_actions"
+      ]
+    },
+    {
+      "id": "GVG_097",
+      "kind": "new",
+      "behavior": {
+        "keywords": [
+          "Taunt"
+        ],
+        "effects": [
+          {
+            "op": "Workshop",
+            "ability": "Exorcist"
+          }
+        ]
+      },
+      "tests": [
+        "workshop_inventory_and_actions"
+      ]
+    },
+    {
+      "id": "GVG_098",
+      "kind": "reuse",
+      "behavior": {
+        "keywords": [
+          "Taunt",
+          "Charge"
+        ]
+      },
+      "tests": [
+        "workshop_inventory_and_actions"
+      ]
+    },
+    {
+      "id": "GVG_099",
+      "kind": "reuse",
+      "behavior": {
+        "effects": [
+          {
+            "op": "DamageRandomEnemyMinions",
+            "amount": 4,
+            "count": 1
+          }
+        ]
+      },
+      "tests": [
+        "workshop_inventory_and_actions"
+      ]
+    },
+    {
+      "id": "GVG_100",
+      "kind": "new",
+      "behavior": {
+        "effects": [
+          {
+            "op": "Workshop",
+            "ability": "Watcher"
+          }
+        ]
+      },
+      "tests": [
+        "workshop_inventory_and_actions"
+      ]
+    },
+    {
+      "id": "GVG_101",
+      "kind": "new",
+      "behavior": {
+        "effects": [
+          {
+            "op": "Workshop",
+            "ability": "Purifier"
+          }
+        ]
+      },
+      "tests": [
+        "workshop_inventory_and_actions"
+      ]
+    },
+    {
+      "id": "GVG_102",
+      "kind": "new",
+      "behavior": {
+        "effects": [
+          {
+            "op": "Workshop",
+            "ability": "Technician"
+          }
+        ]
+      },
+      "tests": [
+        "workshop_inventory_and_actions"
+      ]
+    },
+    {
+      "id": "GVG_103",
+      "kind": "new",
+      "behavior": {
+        "effects": [
+          {
+            "op": "Workshop",
+            "ability": "Micro"
+          }
+        ]
+      },
+      "tests": [
+        "workshop_inventory_and_actions"
+      ]
+    },
+    {
+      "id": "GVG_104",
+      "kind": "new",
+      "behavior": {
+        "effects": [
+          {
+            "op": "Workshop",
+            "ability": "Hobgoblin"
+          }
+        ]
+      },
+      "tests": [
+        "workshop_inventory_and_actions"
+      ]
+    },
+    {
+      "id": "GVG_105",
+      "kind": "reuse",
+      "behavior": {
+        "deathrattle": [
+          {
+            "op": "SummonRandomMinion",
+            "cost": 4
+          }
+        ]
+      },
+      "tests": [
+        "workshop_inventory_and_actions"
+      ]
+    },
+    {
+      "id": "GVG_106",
+      "kind": "new",
+      "behavior": {
+        "effects": [
+          {
+            "op": "Workshop",
+            "ability": "Junkbot"
+          }
+        ]
+      },
+      "tests": [
+        "workshop_inventory_and_actions"
+      ]
+    },
+    {
+      "id": "GVG_107",
+      "kind": "new",
+      "behavior": {
+        "effects": [
+          {
+            "op": "Workshop",
+            "ability": "Enhance"
+          }
+        ]
+      },
+      "tests": [
+        "workshop_inventory_and_actions"
+      ]
+    },
+    {
+      "id": "GVG_108",
+      "kind": "new",
+      "behavior": {
+        "effects": [
+          {
+            "op": "Workshop",
+            "ability": "Recombine"
+          }
+        ],
+        "targeting": {
+          "kind": "Minion",
+          "requirement": "IfAvailable"
+        }
+      },
+      "tests": [
+        "workshop_inventory_and_actions"
+      ]
+    },
+    {
+      "id": "GVG_109",
+      "kind": "reuse",
+      "behavior": {
+        "keywords": [
+          "Stealth"
+        ],
+        "spell_damage": 1
+      },
+      "tests": [
+        "workshop_inventory_and_actions"
+      ]
+    },
+    {
+      "id": "GVG_110",
+      "kind": "reuse",
+      "behavior": {
+        "effects": [
+          {
+            "op": "SummonToken",
+            "card": "GVG_110t",
+            "count": 2
+          }
+        ]
+      },
+      "tests": [
+        "workshop_inventory_and_actions"
+      ]
+    },
+    {
+      "id": "GVG_110t",
+      "kind": "new",
+      "behavior": {
+        "deathrattle": [
+          {
+            "op": "Workshop",
+            "ability": "Bomb"
+          }
+        ]
+      },
+      "tests": [
+        "workshop_inventory_and_actions"
+      ]
+    },
+    {
+      "id": "GVG_111",
+      "kind": "new",
+      "behavior": {
+        "effects": [
+          {
+            "op": "Workshop",
+            "ability": "Assemble"
+          }
+        ]
+      },
+      "tests": [
+        "workshop_inventory_and_actions"
+      ]
+    },
+    {
+      "id": "GVG_111t",
+      "kind": "new",
+      "behavior": {
+        "keywords": [
+          "Charge"
+        ],
+        "effects": [
+          {
+            "op": "Workshop",
+            "ability": "MegaWindfury"
+          }
+        ]
+      },
+      "tests": [
+        "workshop_inventory_and_actions"
+      ]
+    },
+    {
+      "id": "GVG_112",
+      "kind": "new",
+      "behavior": {
+        "effects": [
+          {
+            "op": "Workshop",
+            "ability": "Mogor"
+          }
+        ]
+      },
+      "tests": [
+        "workshop_inventory_and_actions"
+      ]
+    },
+    {
+      "id": "GVG_113",
+      "kind": "new",
+      "behavior": {
+        "effects": [
+          {
+            "op": "Workshop",
+            "ability": "Reaper"
+          }
+        ]
+      },
+      "tests": [
+        "workshop_inventory_and_actions"
+      ]
+    },
+    {
+      "id": "GVG_114",
+      "kind": "reuse",
+      "behavior": {
+        "deathrattle": [
+          {
+            "op": "SummonRandomMinion",
+            "rarity": "Legendary"
+          }
+        ]
+      },
+      "tests": [
+        "workshop_inventory_and_actions"
+      ]
+    },
+    {
+      "id": "GVG_115",
+      "kind": "new",
+      "behavior": {
+        "effects": [
+          {
+            "op": "Workshop",
+            "ability": "SparePart"
+          }
+        ],
+        "deathrattle": [
+          {
+            "op": "Workshop",
+            "ability": "SparePart"
+          }
+        ]
+      },
+      "tests": [
+        "workshop_inventory_and_actions"
+      ]
+    },
+    {
+      "id": "GVG_116",
+      "kind": "new",
+      "behavior": {
+        "effects": [
+          {
+            "op": "Workshop",
+            "ability": "Thermaplugg"
+          }
+        ]
+      },
+      "tests": [
+        "workshop_inventory_and_actions"
+      ]
+    },
+    {
+      "id": "GVG_117",
+      "kind": "new",
+      "behavior": {
+        "effects": [
+          {
+            "op": "Workshop",
+            "ability": "Gazlowe"
+          }
+        ]
+      },
+      "tests": [
+        "workshop_inventory_and_actions"
+      ]
+    },
+    {
+      "id": "GVG_118",
+      "kind": "new",
+      "behavior": {
+        "effects": [
+          {
+            "op": "Workshop",
+            "ability": "Troggzor"
+          }
+        ]
+      },
+      "tests": [
+        "workshop_inventory_and_actions"
+      ]
+    },
+    {
+      "id": "GVG_119",
+      "kind": "new",
+      "behavior": {
+        "effects": [
+          {
+            "op": "Workshop",
+            "ability": "Blingtron"
+          }
+        ]
+      },
+      "tests": [
+        "workshop_inventory_and_actions"
+      ]
+    },
+    {
+      "id": "GVG_120",
+      "kind": "new",
+      "behavior": {
+        "effects": [
+          {
+            "op": "Workshop",
+            "ability": "Hemet"
+          }
+        ],
+        "targeting": {
+          "kind": "Minion",
+          "requirement": "IfAvailable"
+        }
+      },
+      "tests": [
+        "workshop_inventory_and_actions"
+      ]
+    },
+    {
+      "id": "GVG_121",
+      "kind": "new",
+      "behavior": {
+        "effects": [
+          {
+            "op": "Workshop",
+            "ability": "Clockwork"
+          }
+        ]
+      },
+      "tests": [
+        "workshop_inventory_and_actions"
+      ]
+    },
+    {
+      "id": "GVG_122",
+      "kind": "new",
+      "behavior": {
+        "effects": [
+          {
+            "op": "Workshop",
+            "ability": "Spellstopper"
+          }
+        ]
+      },
+      "tests": [
+        "workshop_inventory_and_actions"
+      ]
+    },
+    {
+      "id": "GVG_123",
+      "kind": "reuse",
+      "behavior": {
+        "spell_damage": 1
+      },
+      "tests": [
+        "workshop_inventory_and_actions"
+      ]
+    },
+    {
+      "id": "PART_001",
+      "kind": "reuse",
+      "behavior": {
+        "effects": [
+          {
+            "op": "BuffAnyMinion",
+            "attack": 0,
+            "health": 1
+          }
+        ],
+        "targeting": {
+          "kind": "Minion",
+          "requirement": "Required"
+        }
+      },
+      "tests": [
+        "workshop_inventory_and_actions"
+      ]
+    },
+    {
+      "id": "PART_002",
+      "kind": "reuse",
+      "behavior": {
+        "effects": [
+          {
+            "op": "ReturnFriendlyDiscount",
+            "amount": 0
+          }
+        ],
+        "targeting": {
+          "kind": "Minion",
+          "requirement": "Required"
+        }
+      },
+      "tests": [
+        "workshop_inventory_and_actions"
+      ]
+    },
+    {
+      "id": "PART_003",
+      "kind": "reuse",
+      "behavior": {
+        "effects": [
+          {
+            "op": "BuffChosenMinionAndTaunt",
+            "attack": 0,
+            "health": 0
+          }
+        ],
+        "targeting": {
+          "kind": "Minion",
+          "requirement": "Required"
+        }
+      },
+      "tests": [
+        "workshop_inventory_and_actions"
+      ]
+    },
+    {
+      "id": "PART_004",
+      "kind": "new",
+      "behavior": {
+        "effects": [
+          {
+            "op": "Workshop",
+            "ability": "Cloak"
+          }
+        ],
+        "targeting": {
+          "kind": "Minion",
+          "requirement": "Required"
+        }
+      },
+      "tests": [
+        "workshop_inventory_and_actions"
+      ]
+    },
+    {
+      "id": "PART_005",
+      "kind": "reuse",
+      "behavior": {
+        "effects": [
+          {
+            "op": "Freeze",
+            "target": "Chosen"
+          }
+        ],
+        "targeting": {
+          "kind": "Minion",
+          "requirement": "Required"
+        }
+      },
+      "tests": [
+        "workshop_inventory_and_actions"
+      ]
+    },
+    {
+      "id": "PART_006",
+      "kind": "reuse",
+      "behavior": {
+        "effects": [
+          {
+            "op": "SwapMinionAttackHealth"
+          }
+        ],
+        "targeting": {
+          "kind": "Minion",
+          "requirement": "Required"
+        }
+      },
+      "tests": [
+        "workshop_inventory_and_actions"
+      ]
+    },
+    {
+      "id": "PART_007",
+      "kind": "reuse",
+      "behavior": {
+        "effects": [
+          {
+            "op": "BuffAnyMinion",
+            "attack": 1,
+            "health": 0
+          }
+        ],
+        "targeting": {
+          "kind": "Minion",
+          "requirement": "Required"
+        }
+      },
+      "tests": [
+        "workshop_inventory_and_actions"
+      ]
+    }
+  ]
+}

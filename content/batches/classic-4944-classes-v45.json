@@ -1,0 +1,52 @@
+{
+  "schema": 1,
+  "release": "classic-4944-classes-v45",
+  "parent": "classic-4944-classes-v44",
+  "sha256": {
+    "cards": "7d1770b546f45247aa961da679203abb9c8ef56ebd299357a90cbff5a08731cc",
+    "releases": "39aa8baf8e9c4aaf545f344e01fc54bab123bc9a99100c2908c3c44817ca8b53"
+  },
+  "patch": "4944",
+  "ruleset": "classic-slice-rules-v107",
+  "rng": "splitmix64-v1",
+  "legacy": true,
+  "corrections": [],
+  "matrix": [
+    {
+      "class": "Mage"
+    },
+    {
+      "class": "Warrior"
+    },
+    {
+      "class": "Druid"
+    },
+    {
+      "class": "Hunter"
+    },
+    {
+      "class": "Paladin"
+    },
+    {
+      "class": "Priest",
+      "extras": [
+        "CS2_004",
+        "CS2_234",
+        "EX1_622",
+        "EX1_339",
+        "CS1_112"
+      ]
+    }
+  ],
+  "checkpoints": [
+    {
+      "classes": [
+        "Priest",
+        "Mage"
+      ],
+      "seed": 45,
+      "after": 2,
+      "resume": 6
+    }
+  ]
+}

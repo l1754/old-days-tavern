@@ -1,0 +1,28 @@
+{
+  "baseline_wins": 43,
+  "decision_max_us": 14268,
+  "decision_mean_us": 3909,
+  "draws": 0,
+  "elapsed_ms": 19253,
+  "expanded_nodes": 1384264,
+  "fallback_decisions": 100,
+  "games": 100,
+  "max_nodes_per_decision": 512,
+  "method": "alternating seats and classes; observation-only guesses; heuristic baseline; timing excludes IPC/display delay",
+  "release": {
+    "content_digest": "sha256:bda590925c67c724b0ed5d470eb58850e6c3fa2dd875cd8016f10fcf4fdc4ffa",
+    "release_id": "classic-4944-polymorph-v1",
+    "rng_version": "splitmix64-v1",
+    "ruleset_id": "classic-slice-rules-v17"
+  },
+  "search_config": {
+    "beam": 6,
+    "depth": 3,
+    "node_budget": 512,
+    "samples": 3
+  },
+  "search_decisions": 4893,
+  "search_wins": 57,
+  "seed_start": 0,
+  "total_actions": 9643
+}

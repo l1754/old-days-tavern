@@ -1,0 +1,48 @@
+// Load a prepare_kodo example save into the QA slot before running this script.
+import { assertTarget } from './qa_target.mjs';
+import { createRequire } from 'node:module';
+import { resolve } from 'node:path';
+import { writeFile } from 'node:fs/promises';
+import { isDeepStrictEqual } from 'node:util';
+const require=createRequire(resolve('apps/desktop/package.json'));
+const {chromium}=require('@playwright/test');
+const browser=await chromium.connectOverCDP('http://127.0.0.1:9223');
+try {
+  const page=browser.contexts().flatMap(c=>c.pages()).find(p=>p.url().includes('tauri.localhost'));
+  if(!page)throw Error('Missing native app');
+  await assertTarget(page);
+  const errors=[];page.on('pageerror',e=>errors.push(e.message));
+  const invoke=(name,args)=>page.evaluate(({name,args})=>window.__TAURI_INTERNALS__.invoke(name,args),{name,args});
+  const snap=()=>invoke('get_snapshot');
+  const click=async name=>{if(['保存对局','读取存档','恢复上一份','导出回放','观看回放'].includes(name)){const s=page.locator('details.battle-menu:not([open])>summary');if(await s.count())await s.click();}await page.getByRole('button',{name,exact:true}).click();};
+  await click('读取存档');
+  await page.locator('.file-toolbar').getByText('存档已恢复',{exact:false}).waitFor();
+  const before=await snap(),v=before.observation;
+  const card=v.hand.find(c=>c.card_id==='NEW1_041');
+  const choice=v.legal_actions.find(a=>a.action.type==='PlayCard'&&a.action.card===card?.handle)?.action;
+  const eligible=v.players[1].board.filter(m=>m.attack<=2);
+  if(v.active_player!=='One'||eligible.length<2||!choice)throw Error('Not the prepared multiple-candidate checkpoint');
+  await page.locator(`.table[data-game-id="${before.game_id}"][data-revision="${v.revision}"]`).waitFor();
+  await page.locator(`.hand-card[data-handle="${card.handle}"]`).click();
+  if((await snap()).observation.revision===v.revision)await page.locator(`.insert[data-position="${choice.position}"]`).click();
+  await page.waitForFunction(revision=>document.querySelector('.table')?.getAttribute('data-revision')!==revision,v.revision);
+  const after=await snap(),a=after.observation;
+  const disappeared=v.players[1].board.filter(m=>!a.players[1].board.some(n=>n.handle===m.handle));
+  if(disappeared.length!==1||!eligible.some(m=>m.handle===disappeared[0].handle))throw Error('Random result outside eligible public candidates');
+  const batch=after.log.at(-1),deaths=batch.events.filter(e=>e.Died);
+  if(deaths.length!==1||deaths[0].Died.card!==disappeared[0].card_id||batch.events.some(e=>e.Damaged||e.ShieldLost))throw Error('Destruction incorrectly treated as damage');
+  await page.screenshot({path:resolve('artifacts/desktop-random-destroy.png'),fullPage:true});
+  await click('保存对局');await page.locator('.file-toolbar').getByText('已保存：',{exact:false}).waitFor();
+  await click('读取存档');await page.locator('.file-toolbar').getByText('存档已恢复',{exact:false}).waitFor();
+  const restored=await snap();
+  if(restored.game_id===after.game_id||!isDeepStrictEqual(restored.observation,a)||!isDeepStrictEqual(restored.log,after.log))throw Error('Post-random save restore drift');
+  await invoke('export_replay');await click('观看回放');
+  const modal=page.getByRole('dialog',{name:'全信息单机回放'});await modal.waitFor();
+  const frame=await invoke('seek_replay',{position:Number(a.revision),viewer:'One'});
+  if(!isDeepStrictEqual(frame.observation,{...a,legal_actions:[]}))throw Error('Post-random replay drift');
+  await click('返回牌桌');
+  if(errors.length)throw Error(errors.join('\n'));
+  const report={candidates:eligible.length,destroyed:disappeared[0].card_id,revision:a.revision,checks:['real multiple-candidate random destruction','not damage','post-random observations and logs restore','full replay endpoint'],errors};
+  await writeFile(resolve('artifacts/desktop-random-destroy-qa.json'),JSON.stringify(report,null,2));
+  console.log('Native random destruction and post-RNG restore/replay verified:',JSON.stringify(report));
+} finally {await browser.close();}

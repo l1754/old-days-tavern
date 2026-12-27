@@ -1,0 +1,27 @@
+{
+  "checked_on": "2026-10-16",
+  "scope": "ordinary minion combat only; no client replay verification",
+  "reference_commit": "a2cc6bcbc9ca7a5c889fc0c6f676e41568beab8c",
+  "files": [
+    {
+      "url": "https://raw.githubusercontent.com/jleclanche/fireplace/a2cc6bcbc9ca7a5c889fc0c6f676e41568beab8c/fireplace/rules.py",
+      "sha256": "559b02daa97792518cefbb5b118b5bb52b5bf140537cd39a3ae8932958f637f9",
+      "bytes": 303
+    },
+    {
+      "url": "https://raw.githubusercontent.com/jleclanche/fireplace/a2cc6bcbc9ca7a5c889fc0c6f676e41568beab8c/tests/test_mechanics.py",
+      "sha256": "2f8016c33292f4b0dadbdcc1af85ecc462e03165b3ec3ad17a441d916e9cfef5",
+      "bytes": 18478
+    },
+    {
+      "url": "https://raw.githubusercontent.com/jleclanche/fireplace/a2cc6bcbc9ca7a5c889fc0c6f676e41568beab8c/fireplace/card.py",
+      "sha256": "c6bd1312a3c242ed2f342e558650fdeb1ad4427ac09eac25c623c7faab24193f",
+      "bytes": 20856
+    },
+    {
+      "url": "https://raw.githubusercontent.com/jleclanche/fireplace/a2cc6bcbc9ca7a5c889fc0c6f676e41568beab8c/fireplace/actions.py",
+      "sha256": "3e58961412f6feeeb6ca7d78104b843232ab0b6367cbd0f6c086303beb185d23",
+      "bytes": 20026
+    }
+  ]
+}

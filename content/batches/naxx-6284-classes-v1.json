@@ -1,0 +1,208 @@
+{
+  "schema": 1,
+  "release": "naxx-6284-classes-v1",
+  "parent": "classic-4944-classes-v48",
+  "sha256": {
+    "cards": "8d3f461b96ed3448aec5a44ab593a17c173c4ad87af73a63b39efd2c1b1f2c4f",
+    "releases": "89ccff520021c922f6193fb93e2612f3d34eed8106943e56a0b05c3d81dfe7b3"
+  },
+  "patch": "6284",
+  "ruleset": "naxx-6284-rules-v1",
+  "rng": "splitmix64-v1",
+  "corrections": [
+    {
+      "id": "EX1_538",
+      "field": "cost",
+      "before": 2,
+      "after": 3
+    }
+  ],
+  "text_review": {
+    "EX1_002": "enemy-taunt-only",
+    "EX1_066": "wording",
+    "EX1_536": "own-secret-only",
+    "CS2_038": "deathrattle-resummon"
+  },
+  "matrix": [
+    {
+      "class": "Mage"
+    },
+    {
+      "class": "Warrior"
+    },
+    {
+      "class": "Druid"
+    },
+    {
+      "class": "Hunter"
+    },
+    {
+      "class": "Paladin"
+    },
+    {
+      "class": "Priest"
+    },
+    {
+      "class": "Warlock"
+    },
+    {
+      "class": "Shaman"
+    },
+    {
+      "class": "Rogue"
+    }
+  ],
+  "checkpoints": [
+    {
+      "classes": [
+        "Mage",
+        "Hunter"
+      ],
+      "seed": 6284,
+      "after": 7,
+      "resume": 9
+    },
+    {
+      "classes": [
+        "Shaman",
+        "Hunter"
+      ],
+      "seed": 6285,
+      "after": 7,
+      "resume": 9
+    },
+    {
+      "classes": [
+        "Rogue",
+        "Hunter"
+      ],
+      "seed": 6286,
+      "after": 7,
+      "resume": 9
+    }
+  ],
+  "changes": [
+    {
+      "id": "FP1_002",
+      "kind": "reuse",
+      "behavior": {
+        "deathrattle": [
+          {
+            "op": "SummonToken",
+            "card": "FP1_002t",
+            "count": 2
+          }
+        ]
+      },
+      "tests": [
+        "naxx_tokens"
+      ]
+    },
+    {
+      "id": "FP1_002t",
+      "kind": "plain",
+      "behavior": {},
+      "tests": [
+        "naxx_tokens"
+      ]
+    },
+    {
+      "id": "FP1_007",
+      "kind": "reuse",
+      "behavior": {
+        "deathrattle": [
+          {
+            "op": "SummonToken",
+            "card": "FP1_007t",
+            "count": 1
+          }
+        ]
+      },
+      "tests": [
+        "naxx_tokens"
+      ]
+    },
+    {
+      "id": "FP1_007t",
+      "kind": "plain",
+      "behavior": {},
+      "tests": [
+        "naxx_tokens"
+      ]
+    },
+    {
+      "id": "FP1_012",
+      "kind": "reuse",
+      "behavior": {
+        "deathrattle": [
+          {
+            "op": "SummonToken",
+            "card": "FP1_012t",
+            "count": 1
+          }
+        ],
+        "keywords": [
+          "Taunt"
+        ]
+      },
+      "tests": [
+        "naxx_tokens"
+      ]
+    },
+    {
+      "id": "FP1_012t",
+      "kind": "reuse",
+      "behavior": {
+        "keywords": [
+          "Taunt"
+        ]
+      },
+      "tests": [
+        "naxx_tokens"
+      ]
+    },
+    {
+      "id": "FP1_008",
+      "kind": "reuse",
+      "behavior": {
+        "keywords": [
+          "Elusive"
+        ]
+      },
+      "tests": [
+        "naxx_elusive"
+      ]
+    },
+    {
+      "id": "FP1_010",
+      "kind": "reuse",
+      "behavior": {
+        "keywords": [
+          "Poisonous"
+        ]
+      },
+      "tests": [
+        "naxx_poison"
+      ]
+    },
+    {
+      "id": "FP1_024",
+      "kind": "reuse",
+      "behavior": {
+        "keywords": [
+          "Taunt"
+        ],
+        "deathrattle": [
+          {
+            "op": "DamageMinions",
+            "amount": 1,
+            "scope": "All"
+          }
+        ]
+      },
+      "tests": [
+        "naxx_all_minions"
+      ]
+    }
+  ]
+}

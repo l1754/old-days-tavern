@@ -1,0 +1,28 @@
+{
+  "baseline_wins": 36,
+  "decision_max_us": 18708,
+  "decision_mean_us": 5177,
+  "draws": 0,
+  "elapsed_ms": 20222,
+  "expanded_nodes": 1076880,
+  "fallback_decisions": 100,
+  "games": 100,
+  "max_nodes_per_decision": 512,
+  "method": "alternating seats and classes; observation-only guesses; heuristic baseline; timing excludes IPC/display delay",
+  "release": {
+    "content_digest": "sha256:daf942b7164667c85e38cba7ec64b61341ab920ea2ec5c637fde17758ad2cba2",
+    "release_id": "tgt-9786-deathrattle-pair-v1",
+    "rng_version": "splitmix64-v1",
+    "ruleset_id": "tgt-slice-rules-v17"
+  },
+  "search_config": {
+    "beam": 6,
+    "depth": 3,
+    "node_budget": 512,
+    "samples": 3
+  },
+  "search_decisions": 3884,
+  "search_wins": 64,
+  "seed_start": 0,
+  "total_actions": 7305
+}

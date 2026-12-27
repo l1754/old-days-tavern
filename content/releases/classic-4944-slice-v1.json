@@ -1,0 +1,35 @@
+{
+  "release_id": "classic-4944-slice-v1",
+  "historical_patch": "1.0.0.4944",
+  "date": "2014-03-11",
+  "ruleset_id": "classic-slice-rules-v1",
+  "rng_version": "splitmix64-v1",
+  "status": "partial-support",
+  "sources": [
+    "https://hearthstone.blizzard.com/en-us/news/13154924",
+    "https://api.hearthstonejson.com/v1/4944/enUS/cards.json",
+    "https://api.hearthstonejson.com/v1/4944/zhCN/cards.json"
+  ],
+  "card_ids": [
+    "CS2_231",
+    "CS2_168",
+    "CS1_042",
+    "CS2_171",
+    "CS2_172",
+    "CS2_120",
+    "CS2_125",
+    "CS2_124",
+    "CS2_182",
+    "CS2_179",
+    "CS2_200",
+    "CS2_189",
+    "EX1_011",
+    "CS2_029",
+    "CS2_023",
+    "CS2_106",
+    "EX1_606",
+    "GAME_005",
+    "CS2_034",
+    "CS2_102"
+  ]
+}

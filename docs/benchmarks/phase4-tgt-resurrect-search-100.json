@@ -1,0 +1,28 @@
+{
+  "baseline_wins": 37,
+  "decision_max_us": 17867,
+  "decision_mean_us": 5658,
+  "draws": 0,
+  "elapsed_ms": 21463,
+  "expanded_nodes": 1038212,
+  "fallback_decisions": 100,
+  "games": 100,
+  "max_nodes_per_decision": 512,
+  "method": "alternating seats and classes; observation-only guesses; heuristic baseline; timing excludes IPC/display delay",
+  "release": {
+    "content_digest": "sha256:0caa873e29d3181af94e5b6a2a39eeec12a1f90e69dc83f5de05c68f4b27b0d9",
+    "release_id": "tgt-9786-resurrect-v1",
+    "rng_version": "splitmix64-v1",
+    "ruleset_id": "tgt-slice-rules-v18"
+  },
+  "search_config": {
+    "beam": 6,
+    "depth": 3,
+    "node_budget": 512,
+    "samples": 3
+  },
+  "search_decisions": 3770,
+  "search_wins": 63,
+  "seed_start": 0,
+  "total_actions": 7219
+}

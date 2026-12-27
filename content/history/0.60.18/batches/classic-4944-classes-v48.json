@@ -1,0 +1,535 @@
+{
+  "schema": 1,
+  "release": "classic-4944-classes-v48",
+  "parent": "classic-4944-classes-v47",
+  "sha256": {
+    "cards": "a84eca945271f348d8cc72e5bbe44523c81f6bf799e12465e21c2f37ca7cb894",
+    "releases": "957cb879bd69f4cbbf47e414bc45b8077fe9742acbdb64504d04a73faa6dc417"
+  },
+  "patch": "4944",
+  "ruleset": "classic-slice-rules-v110",
+  "rng": "splitmix64-v1",
+  "corrections": [],
+  "matrix": [
+    {
+      "class": "Mage"
+    },
+    {
+      "class": "Warrior"
+    },
+    {
+      "class": "Druid"
+    },
+    {
+      "class": "Hunter"
+    },
+    {
+      "class": "Paladin",
+      "extras": [
+        "CS2_087",
+        "CS2_093",
+        "EX1_363",
+        "EX1_619",
+        "EX1_366"
+      ]
+    },
+    {
+      "class": "Priest",
+      "extras": [
+        "CS2_004",
+        "CS2_234",
+        "EX1_622",
+        "EX1_339",
+        "CS1_112"
+      ]
+    },
+    {
+      "class": "Warlock",
+      "extras": [
+        "CS2_065",
+        "EX1_319",
+        "EX1_302",
+        "EX1_308",
+        "EX1_309"
+      ]
+    },
+    {
+      "class": "Shaman",
+      "extras": [
+        "CS2_045",
+        "EX1_245",
+        "EX1_238",
+        "EX1_248",
+        "EX1_258"
+      ]
+    },
+    {
+      "class": "Rogue",
+      "extras": [
+        "CS2_072",
+        "EX1_124",
+        "EX1_129",
+        "EX1_134"
+      ]
+    }
+  ],
+  "checkpoints": [
+    {
+      "classes": [
+        "Rogue",
+        "Shaman"
+      ],
+      "seed": 48,
+      "after": 2,
+      "resume": 6
+    }
+  ],
+  "changes": [
+    {
+      "id": "CS2_072",
+      "kind": "new",
+      "behavior": {
+        "effects": [
+          {
+            "op": "DamageUndamaged",
+            "amount": 2
+          }
+        ],
+        "targeting": {
+          "kind": "Minion",
+          "requirement": "Required"
+        }
+      },
+      "tests": [
+        "rogue_cs2_072"
+      ]
+    },
+    {
+      "id": "CS2_073",
+      "kind": "new",
+      "behavior": {
+        "effects": [
+          {
+            "op": "ComboAttack",
+            "base": 2,
+            "combo": 4
+          }
+        ],
+        "targeting": {
+          "kind": "Minion",
+          "requirement": "Required"
+        }
+      },
+      "tests": [
+        "rogue_cs2_073"
+      ]
+    },
+    {
+      "id": "CS2_074",
+      "kind": "reuse",
+      "behavior": {
+        "effects": [
+          {
+            "op": "BuffWeapon",
+            "attack": 2,
+            "durability": 0
+          }
+        ]
+      },
+      "tests": [
+        "rogue_cs2_074"
+      ]
+    },
+    {
+      "id": "CS2_075",
+      "kind": "reuse",
+      "behavior": {
+        "effects": [
+          {
+            "op": "Damage",
+            "amount": 3,
+            "target": "OpposingHero"
+          }
+        ]
+      },
+      "tests": [
+        "rogue_cs2_075"
+      ]
+    },
+    {
+      "id": "CS2_076",
+      "kind": "new",
+      "behavior": {
+        "effects": [
+          {
+            "op": "DestroyEnemyMinion"
+          }
+        ],
+        "targeting": {
+          "kind": "Minion",
+          "requirement": "Required"
+        }
+      },
+      "tests": [
+        "rogue_cs2_076"
+      ]
+    },
+    {
+      "id": "CS2_077",
+      "kind": "reuse",
+      "behavior": {
+        "effects": [
+          {
+            "op": "Draw",
+            "count": 4
+          }
+        ]
+      },
+      "tests": [
+        "rogue_cs2_077"
+      ]
+    },
+    {
+      "id": "CS2_080",
+      "kind": "plain",
+      "behavior": {},
+      "tests": [
+        "rogue_cs2_080"
+      ]
+    },
+    {
+      "id": "CS2_233",
+      "kind": "new",
+      "behavior": {
+        "effects": [
+          {
+            "op": "WeaponBurst"
+          }
+        ]
+      },
+      "tests": [
+        "rogue_cs2_233"
+      ]
+    },
+    {
+      "id": "EX1_124",
+      "kind": "new",
+      "behavior": {
+        "effects": [
+          {
+            "op": "ComboDamage",
+            "base": 2,
+            "combo": 4
+          }
+        ],
+        "targeting": {
+          "kind": "Character",
+          "requirement": "Required"
+        }
+      },
+      "tests": [
+        "rogue_ex1_124"
+      ]
+    },
+    {
+      "id": "EX1_126",
+      "kind": "new",
+      "behavior": {
+        "effects": [
+          {
+            "op": "StrikeAdjacent"
+          }
+        ],
+        "targeting": {
+          "kind": "Minion",
+          "requirement": "Required"
+        }
+      },
+      "tests": [
+        "rogue_ex1_126"
+      ]
+    },
+    {
+      "id": "EX1_128",
+      "kind": "new",
+      "behavior": {
+        "effects": [
+          {
+            "op": "ConcealFriendly"
+          }
+        ]
+      },
+      "tests": [
+        "rogue_ex1_128"
+      ]
+    },
+    {
+      "id": "EX1_129",
+      "kind": "compose",
+      "behavior": {
+        "effects": [
+          {
+            "op": "DamageMinions",
+            "amount": 1,
+            "scope": "Enemy"
+          },
+          {
+            "op": "Draw",
+            "count": 1
+          }
+        ]
+      },
+      "tests": [
+        "rogue_ex1_129"
+      ]
+    },
+    {
+      "id": "EX1_131",
+      "kind": "new",
+      "behavior": {
+        "effects": [
+          {
+            "op": "ComboSummon",
+            "card": "EX1_131t"
+          }
+        ]
+      },
+      "tests": [
+        "rogue_ex1_131"
+      ]
+    },
+    {
+      "id": "EX1_133",
+      "kind": "new",
+      "behavior": {
+        "effects": [
+          {
+            "op": "ComboDamage",
+            "base": 1,
+            "combo": 2
+          }
+        ],
+        "targeting": {
+          "kind": "Character",
+          "requirement": "IfAvailable"
+        }
+      },
+      "tests": [
+        "rogue_ex1_133"
+      ]
+    },
+    {
+      "id": "EX1_134",
+      "kind": "new",
+      "behavior": {
+        "effects": [
+          {
+            "op": "ComboDamage",
+            "base": 0,
+            "combo": 2
+          }
+        ],
+        "targeting": {
+          "kind": "Character",
+          "requirement": "IfAvailable"
+        }
+      },
+      "tests": [
+        "rogue_ex1_134"
+      ]
+    },
+    {
+      "id": "EX1_137",
+      "kind": "compose",
+      "behavior": {
+        "effects": [
+          {
+            "op": "Damage",
+            "amount": 2,
+            "target": "OpposingHero"
+          },
+          {
+            "op": "ComboReturnNextTurn"
+          }
+        ]
+      },
+      "tests": [
+        "rogue_ex1_137"
+      ]
+    },
+    {
+      "id": "EX1_144",
+      "kind": "new",
+      "behavior": {
+        "effects": [
+          {
+            "op": "ReturnFriendlyDiscount",
+            "amount": 2
+          }
+        ],
+        "targeting": {
+          "kind": "Minion",
+          "requirement": "Required"
+        }
+      },
+      "tests": [
+        "rogue_ex1_144"
+      ]
+    },
+    {
+      "id": "EX1_145",
+      "kind": "new",
+      "behavior": {
+        "effects": [
+          {
+            "op": "NextSpellDiscount",
+            "amount": 3
+          }
+        ]
+      },
+      "tests": [
+        "rogue_ex1_145"
+      ]
+    },
+    {
+      "id": "EX1_278",
+      "kind": "reuse",
+      "behavior": {
+        "effects": [
+          {
+            "op": "DamageChosenAndDraw",
+            "amount": 1,
+            "count": 1
+          }
+        ],
+        "targeting": {
+          "kind": "Character",
+          "requirement": "Required"
+        }
+      },
+      "tests": [
+        "rogue_ex1_278"
+      ]
+    },
+    {
+      "id": "EX1_522",
+      "kind": "reuse",
+      "behavior": {
+        "keywords": [
+          "Stealth",
+          "Poisonous"
+        ]
+      },
+      "tests": [
+        "rogue_ex1_522"
+      ]
+    },
+    {
+      "id": "EX1_581",
+      "kind": "new",
+      "behavior": {
+        "effects": [
+          {
+            "op": "ReturnEnemyMinion"
+          }
+        ],
+        "targeting": {
+          "kind": "Minion",
+          "requirement": "Required"
+        }
+      },
+      "tests": [
+        "rogue_ex1_581"
+      ]
+    },
+    {
+      "id": "EX1_613",
+      "kind": "new",
+      "behavior": {
+        "effects": [
+          {
+            "op": "StatsPerPriorCard",
+            "amount": 2
+          }
+        ]
+      },
+      "tests": [
+        "rogue_ex1_613"
+      ]
+    },
+    {
+      "id": "NEW1_004",
+      "kind": "new",
+      "behavior": {
+        "effects": [
+          {
+            "op": "ReturnAllMinions"
+          }
+        ]
+      },
+      "tests": [
+        "rogue_new1_004"
+      ]
+    },
+    {
+      "id": "NEW1_005",
+      "kind": "new",
+      "behavior": {
+        "effects": [
+          {
+            "op": "ComboReturnMinion"
+          }
+        ],
+        "targeting": {
+          "kind": "Minion",
+          "requirement": "IfAvailable"
+        }
+      },
+      "tests": [
+        "rogue_new1_005"
+      ]
+    },
+    {
+      "id": "NEW1_006",
+      "kind": "new",
+      "behavior": {
+        "effects": [
+          {
+            "op": "ComboDraw",
+            "base": 1,
+            "combo": 2
+          }
+        ]
+      },
+      "tests": [
+        "rogue_new1_006"
+      ]
+    },
+    {
+      "id": "NEW1_014",
+      "kind": "new",
+      "behavior": {
+        "effects": [
+          {
+            "op": "GrantStealth"
+          }
+        ],
+        "targeting": {
+          "kind": "Minion",
+          "requirement": "IfAvailable"
+        }
+      },
+      "tests": [
+        "rogue_new1_014"
+      ]
+    },
+    {
+      "id": "EX1_131t",
+      "kind": "plain",
+      "behavior": {},
+      "tests": [
+        "rogue_ex1_131t"
+      ]
+    }
+  ]
+}

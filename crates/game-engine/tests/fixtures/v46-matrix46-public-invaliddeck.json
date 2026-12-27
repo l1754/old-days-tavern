@@ -1,0 +1,401 @@
+{
+  "actor_observation": {
+    "active_player": "One",
+    "death_log": [
+      {
+        "card": "EX1_335",
+        "owner": "Two",
+        "turn": 8
+      },
+      {
+        "card": "CS2_101t",
+        "owner": "One",
+        "turn": 9
+      },
+      {
+        "card": "EX1_382",
+        "owner": "One",
+        "turn": 9
+      },
+      {
+        "card": "EX1_623",
+        "owner": "Two",
+        "turn": 12
+      },
+      {
+        "card": "CS2_235",
+        "owner": "Two",
+        "turn": 14
+      },
+      {
+        "card": "CS2_101t",
+        "owner": "One",
+        "turn": 15
+      },
+      {
+        "card": "EX1_591",
+        "owner": "Two",
+        "turn": 16
+      },
+      {
+        "card": "EX1_130a",
+        "owner": "One",
+        "turn": 17
+      },
+      {
+        "card": "CS2_101t",
+        "owner": "One",
+        "turn": 22
+      },
+      {
+        "card": "CS2_101t",
+        "owner": "One",
+        "turn": 22
+      },
+      {
+        "card": "EX1_383",
+        "owner": "Two",
+        "turn": 22
+      }
+    ],
+    "died_this_game": [
+      "CS2_101t",
+      "CS2_235",
+      "EX1_130a",
+      "EX1_335",
+      "EX1_382",
+      "EX1_383",
+      "EX1_591",
+      "EX1_623"
+    ],
+    "hand": [
+      {
+        "card_id": "CS2_097",
+        "cost": 4,
+        "handle": 27,
+        "name": "真银圣剑"
+      },
+      {
+        "card_id": "EX1_132",
+        "cost": 1,
+        "handle": 29,
+        "name": "以眼还眼"
+      },
+      {
+        "card_id": "EX1_365",
+        "cost": 5,
+        "handle": 34,
+        "name": "神圣愤怒"
+      },
+      {
+        "card_id": "CS2_092",
+        "cost": 4,
+        "handle": 35,
+        "name": "王者祝福"
+      },
+      {
+        "card_id": "EX1_619",
+        "cost": 2,
+        "handle": 36,
+        "name": "生而平等"
+      },
+      {
+        "card_id": "EX1_383",
+        "cost": 8,
+        "handle": 37,
+        "name": "提里奥·弗丁"
+      }
+    ],
+    "legal_actions": [
+      {
+        "action": {
+          "type": "Concede"
+        },
+        "action_id": 0
+      },
+      {
+        "action": {
+          "attacker": {
+            "Minion": 22
+          },
+          "defender": {
+            "Hero": "Two"
+          },
+          "type": "Attack"
+        },
+        "action_id": 1
+      },
+      {
+        "action": {
+          "attacker": {
+            "Minion": 28
+          },
+          "defender": {
+            "Hero": "Two"
+          },
+          "type": "Attack"
+        },
+        "action_id": 2
+      },
+      {
+        "action": {
+          "attacker": {
+            "Hero": "One"
+          },
+          "defender": {
+            "Hero": "Two"
+          },
+          "type": "Attack"
+        },
+        "action_id": 3
+      },
+      {
+        "action": {
+          "type": "EndTurn"
+        },
+        "action_id": 4
+      }
+    ],
+    "minions_died_this_turn": 3,
+    "outcome": null,
+    "phase": "Playing",
+    "players": [
+      {
+        "armor": 0,
+        "board": [
+          {
+            "attack": 2,
+            "attacks_used": 0,
+            "can_attack": true,
+            "card_id": "CS2_101t",
+            "divine_shield": true,
+            "elusive": false,
+            "frozen": false,
+            "granted_divine_shield": true,
+            "handle": 22,
+            "health": 1,
+            "marked_attack_bonus": 1,
+            "marked_attack_reduction": 0,
+            "marked_health_bonus": 3,
+            "marked_health_reduction": 0,
+            "max_health": 1,
+            "name": "白银之手新兵",
+            "play_order": 11,
+            "poisonous": false,
+            "set_max_health": 1,
+            "silenced": false,
+            "spell_damage": 0,
+            "stealth": false,
+            "summoned_this_turn": false,
+            "summoning_sick": false,
+            "taunt": false,
+            "windfury": false
+          },
+          {
+            "attack": 2,
+            "attacks_used": 0,
+            "can_attack": true,
+            "card_id": "CS2_101t",
+            "divine_shield": false,
+            "elusive": false,
+            "frozen": false,
+            "handle": 28,
+            "health": 1,
+            "marked_attack_bonus": 1,
+            "marked_attack_reduction": 0,
+            "marked_health_bonus": 1,
+            "marked_health_reduction": 0,
+            "max_health": 1,
+            "name": "白银之手新兵",
+            "play_order": 18,
+            "poisonous": false,
+            "set_max_health": 1,
+            "silenced": false,
+            "spell_damage": 0,
+            "stealth": false,
+            "summoned_this_turn": false,
+            "summoning_sick": false,
+            "taunt": false,
+            "windfury": false
+          },
+          {
+            "attack": 6,
+            "attacks_used": 0,
+            "can_attack": false,
+            "card_id": "EX1_362",
+            "divine_shield": false,
+            "elusive": false,
+            "frozen": false,
+            "handle": 31,
+            "health": 1,
+            "marked_attack_bonus": 4,
+            "marked_attack_reduction": 0,
+            "marked_health_bonus": 1,
+            "marked_health_reduction": 0,
+            "max_health": 1,
+            "name": "银色保卫者",
+            "play_order": 20,
+            "poisonous": false,
+            "set_max_health": 1,
+            "silenced": false,
+            "spell_damage": 0,
+            "stealth": false,
+            "summoned_this_turn": true,
+            "summoning_sick": true,
+            "taunt": false,
+            "windfury": false
+          },
+          {
+            "attack": 2,
+            "attacks_used": 0,
+            "can_attack": false,
+            "card_id": "CS2_101t",
+            "divine_shield": false,
+            "elusive": false,
+            "frozen": false,
+            "handle": 39,
+            "health": 2,
+            "marked_attack_bonus": 1,
+            "marked_attack_reduction": 0,
+            "marked_health_bonus": 1,
+            "marked_health_reduction": 0,
+            "max_health": 2,
+            "name": "白银之手新兵",
+            "play_order": 21,
+            "poisonous": false,
+            "silenced": false,
+            "spell_damage": 0,
+            "stealth": false,
+            "summoned_this_turn": true,
+            "summoning_sick": true,
+            "taunt": false,
+            "windfury": false
+          }
+        ],
+        "class": "Paladin",
+        "deck_count": 5,
+        "fatigue": 0,
+        "frozen": false,
+        "hand_count": 6,
+        "health": 30,
+        "hero_attacks_used": 0,
+        "hero_max_health": 30,
+        "hero_power_card_id": "CS2_101",
+        "mana": 0,
+        "max_mana": 10,
+        "minions_played_this_turn": 1,
+        "power_used": true,
+        "spell_damage": 0,
+        "weapon": {
+          "attack": 1,
+          "card_id": "EX1_366",
+          "durability": 1,
+          "play_order": 17
+        }
+      },
+      {
+        "armor": 0,
+        "board": [],
+        "class": "Priest",
+        "deck_count": 10,
+        "fatigue": 0,
+        "frozen": false,
+        "hand_count": 7,
+        "health": 14,
+        "hero_attacks_used": 0,
+        "hero_max_health": 30,
+        "hero_power_card_id": "CS1h_001",
+        "mana": 0,
+        "max_mana": 10,
+        "power_used": false,
+        "spell_damage": 0,
+        "weapon": {
+          "attack": 5,
+          "card_id": "EX1_383t",
+          "durability": 3,
+          "play_order": 22
+        }
+      }
+    ],
+    "release": {
+      "content_digest": "sha256:bc31542b91e4e7f7548a34656e28f8e38dd70c2f3416fdc8299aa0d94e4e7240",
+      "release_id": "classic-4944-classes-v46",
+      "rng_version": "splitmix64-v1",
+      "ruleset_id": "classic-slice-rules-v108"
+    },
+    "revision": "91",
+    "turn": 22,
+    "viewer": "One"
+  },
+  "capture_sources": [
+    "reconstruct actor PlayerObservation",
+    "reconstruct guessed HiddenHypothesis"
+  ],
+  "guard_note": "Token slots plus public classes/heroes are evidence only; presence alone is not a claim that this token caused the rejection.",
+  "guessed_only": {
+    "decks": [
+      [
+        "CS2_196",
+        "EX1_028",
+        "EX1_412",
+        "CS1_042",
+        "EX1_507"
+      ],
+      [
+        "EX1_335",
+        "EX1_621",
+        "EX1_332",
+        "EX1_045",
+        "EX1_048",
+        "EX1_405",
+        "EX1_112",
+        "CS2_168",
+        "NEW1_018",
+        "EX1_249"
+      ]
+    ],
+    "opponent_hand": [
+      "EX1_067",
+      "CS2_235",
+      "EX1_624",
+      "NEW1_021",
+      "EX1_019",
+      "CS1_069",
+      "EX1_096"
+    ],
+    "opponent_secrets": [],
+    "simulation_seed": "3786903485372093402"
+  },
+  "privacy": "Actor-visible hand/secrets are part of its normal observation. All hidden zones and simulation_seed above are guesses, not authoritative state. No authoritative seed/RNG, private zones, full-game Debug or FullReplay was read.",
+  "schema": "test-public-invaliddeck-candidate-v1",
+  "summary": {
+    "actor": "One",
+    "content": {
+      "content_digest": "sha256:bc31542b91e4e7f7548a34656e28f8e38dd70c2f3416fdc8299aa0d94e4e7240",
+      "release_id": "classic-4944-classes-v46",
+      "rng_version": "splitmix64-v1",
+      "ruleset_id": "classic-slice-rules-v108"
+    },
+    "decision_index": 57,
+    "matches_frozen_witness": true,
+    "matrix_match_index": 46,
+    "public_players": [
+      {
+        "class": "Paladin",
+        "hero_card_id": null,
+        "owner": "One"
+      },
+      {
+        "class": "Priest",
+        "hero_card_id": null,
+        "owner": "Two"
+      }
+    ],
+    "public_revision": "91",
+    "qa_case_seed_label": "seed1",
+    "rechecked_rule_error": "InvalidDeck",
+    "rule_error": "InvalidDeck",
+    "sample": 0,
+    "warlock_token_slots": []
+  }
+}

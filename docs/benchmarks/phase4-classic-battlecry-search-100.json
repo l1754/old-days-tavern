@@ -1,0 +1,7 @@
+{
+  "baseline_wins":52,"decision_max_us":18354,"decision_mean_us":5235,"draws":0,"elapsed_ms":20006,
+  "expanded_nodes":1016335,"fallback_decisions":100,"games":100,"max_nodes_per_decision":512,
+  "method":"alternating seats and classes; observation-only guesses; heuristic baseline; timing excludes IPC/display delay",
+  "release":{"content_digest":"sha256:08c05ca27598f55a2a0c479ccb5258986152eeffca88422ba85e4f32547e5899","release_id":"classic-4944-battlecry-v1","rng_version":"splitmix64-v1","ruleset_id":"classic-slice-rules-v10"},
+  "search_config":{"beam":6,"depth":3,"node_budget":512,"samples":3},"search_decisions":3796,"search_wins":48,"seed_start":0,"total_actions":7430
+}

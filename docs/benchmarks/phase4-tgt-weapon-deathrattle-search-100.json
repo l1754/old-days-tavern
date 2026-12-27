@@ -1,0 +1,28 @@
+{
+  "baseline_wins": 30,
+  "decision_max_us": 18179,
+  "decision_mean_us": 4712,
+  "draws": 0,
+  "elapsed_ms": 24398,
+  "expanded_nodes": 1523132,
+  "fallback_decisions": 100,
+  "games": 100,
+  "max_nodes_per_decision": 512,
+  "method": "alternating seats and classes; observation-only guesses; heuristic baseline; timing excludes IPC/display delay",
+  "release": {
+    "content_digest": "sha256:c2b26e69f5b6f46606153082160fc9be7593cd03a74fa229f0b2da7a08790425",
+    "release_id": "tgt-9786-weapon-deathrattle-v1",
+    "rng_version": "splitmix64-v1",
+    "ruleset_id": "tgt-slice-rules-v11"
+  },
+  "search_config": {
+    "beam": 6,
+    "depth": 3,
+    "node_budget": 512,
+    "samples": 3
+  },
+  "search_decisions": 5146,
+  "search_wins": 70,
+  "seed_start": 0,
+  "total_actions": 9914
+}

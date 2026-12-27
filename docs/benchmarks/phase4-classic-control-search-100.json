@@ -1,0 +1,28 @@
+{
+  "baseline_wins": 43,
+  "decision_max_us": 17236,
+  "decision_mean_us": 3964,
+  "draws": 0,
+  "elapsed_ms": 18487,
+  "expanded_nodes": 1280850,
+  "fallback_decisions": 100,
+  "games": 100,
+  "max_nodes_per_decision": 512,
+  "method": "alternating seats and classes; observation-only guesses; heuristic baseline; timing excludes IPC/display delay",
+  "release": {
+    "content_digest": "sha256:a9a5b316de772fa0875121be1a30ce847201287763c43d304c77d52211e8aad0",
+    "release_id": "classic-4944-control-v1",
+    "rng_version": "splitmix64-v1",
+    "ruleset_id": "classic-slice-rules-v18"
+  },
+  "search_config": {
+    "beam": 6,
+    "depth": 3,
+    "node_budget": 512,
+    "samples": 3
+  },
+  "search_decisions": 4633,
+  "search_wins": 57,
+  "seed_start": 0,
+  "total_actions": 9164
+}

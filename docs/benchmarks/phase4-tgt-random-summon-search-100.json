@@ -1,0 +1,28 @@
+{
+  "baseline_wins": 38,
+  "decision_max_us": 16681,
+  "decision_mean_us": 4229,
+  "draws": 0,
+  "elapsed_ms": 20201,
+  "expanded_nodes": 1315144,
+  "fallback_decisions": 100,
+  "games": 100,
+  "max_nodes_per_decision": 512,
+  "method": "alternating seats and classes; observation-only guesses; heuristic baseline; timing excludes IPC/display delay",
+  "release": {
+    "content_digest": "sha256:a3f2b2d496ba2244c5cf833510d13056ce5ce330352c98e303ad0cc3ddab129e",
+    "release_id": "tgt-9786-random-summon-v1",
+    "rng_version": "splitmix64-v1",
+    "ruleset_id": "tgt-slice-rules-v13"
+  },
+  "search_config": {
+    "beam": 6,
+    "depth": 3,
+    "node_budget": 512,
+    "samples": 3
+  },
+  "search_decisions": 4746,
+  "search_wins": 62,
+  "seed_start": 0,
+  "total_actions": 9200
+}

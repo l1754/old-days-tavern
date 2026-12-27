@@ -1,0 +1,28 @@
+{
+  "baseline_wins": 41,
+  "decision_max_us": 18826,
+  "decision_mean_us": 5388,
+  "draws": 0,
+  "elapsed_ms": 19565,
+  "expanded_nodes": 990254,
+  "fallback_decisions": 100,
+  "games": 100,
+  "max_nodes_per_decision": 512,
+  "method": "alternating seats and classes; observation-only guesses; heuristic baseline; timing excludes IPC/display delay",
+  "release": {
+    "content_digest": "sha256:ad7bef3fd9e4a4b73c074abac930c8e4d6b452baebdfb217d6c18d479a4cfdc5",
+    "release_id": "tgt-9786-class-minion-v2",
+    "rng_version": "splitmix64-v1",
+    "ruleset_id": "tgt-slice-rules-v18"
+  },
+  "search_config": {
+    "beam": 6,
+    "depth": 3,
+    "node_budget": 512,
+    "samples": 3
+  },
+  "search_decisions": 3609,
+  "search_wins": 59,
+  "seed_start": 0,
+  "total_actions": 6934
+}

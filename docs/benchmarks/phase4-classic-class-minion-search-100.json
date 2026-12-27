@@ -1,0 +1,28 @@
+{
+  "baseline_wins": 44,
+  "decision_max_us": 15281,
+  "decision_mean_us": 3927,
+  "draws": 0,
+  "elapsed_ms": 16866,
+  "expanded_nodes": 1176375,
+  "fallback_decisions": 100,
+  "games": 100,
+  "max_nodes_per_decision": 512,
+  "method": "alternating seats and classes; observation-only guesses; heuristic baseline; timing excludes IPC/display delay",
+  "release": {
+    "content_digest": "sha256:052b838dbda775a99f866e77a00e7cf3e2eb6d544ce35629b8720f9378a5ddfe",
+    "release_id": "classic-4944-class-minion-v1",
+    "rng_version": "splitmix64-v1",
+    "ruleset_id": "classic-slice-rules-v18"
+  },
+  "search_config": {
+    "beam": 6,
+    "depth": 3,
+    "node_budget": 512,
+    "samples": 3
+  },
+  "search_decisions": 4266,
+  "search_wins": 56,
+  "seed_start": 0,
+  "total_actions": 8477
+}

@@ -1,0 +1,49 @@
+[
+  {
+    "routes": ["https://api.deepseek.com/v1", "https://api.deepseek.com"],
+    "models": [
+      "deepseek-v4-flash",
+      "deepseek-v4-pro",
+      "deepseek-flash",
+      "deepseek-v4.1-flash"
+    ],
+    "levels": ["off", "low", "high", "max"],
+    "style": "deepseek"
+  },
+  {
+    "routes": ["https://api.openai.com/v1", "chatgpt:"],
+    "models": ["gpt-5.2", "gpt-5.4", "gpt-5.5"],
+    "levels": ["off", "low", "medium", "high", "xhigh"],
+    "style": "effort"
+  },
+  {
+    "routes": ["chatgpt:"],
+    "models": ["gpt-5.3-codex"],
+    "levels": ["low", "medium", "high", "xhigh"],
+    "style": "effort"
+  },
+  {
+    "routes": ["https://api.openai.com/v1", "chatgpt:"],
+    "models": ["gpt-6.3-astra"],
+    "levels": ["low", "medium", "high", "xhigh"],
+    "style": "effort"
+  },
+  {
+    "routes": ["https://api.grok.com/v1", "https://api.x.ai/v1"],
+    "models": ["grok-4.7", "grok-4.6"],
+    "levels": ["low", "medium", "high", "xhigh"],
+    "style": "effort"
+  },
+  {
+    "routes": ["https://dashscope.aliyuncs.com/compatible-mode/v1"],
+    "models": ["qwen3-vl-plus"],
+    "levels": ["off", "on"],
+    "style": "toggle"
+  },
+  {
+    "routes": ["https://api.moonshot.cn/v1", "https://api.moonshot.ai/v1"],
+    "models": ["kimi-k3", "kimi-k3.1-pro"],
+    "levels": ["low", "high", "max"],
+    "style": "effort"
+  }
+]

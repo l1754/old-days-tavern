@@ -1,0 +1,446 @@
+{
+  "classification": "offline synthetic only; never normal IPC",
+  "hypothesis": {
+    "decks": [
+      [
+        "EX1_626",
+        "EX1_621",
+        "EX1_563",
+        "NEW1_038",
+        "CS2_168",
+        "EX1_170",
+        "EX1_620",
+        "EX1_298",
+        "EX1_023",
+        "EX1_006",
+        "EX1_399",
+        "CS2_120",
+        "EX1_339",
+        "EX1_050",
+        "CS2_146",
+        "EX1_105",
+        "EX1_017"
+      ],
+      [
+        "EX1_105",
+        "NEW1_037",
+        "CS2_221",
+        "CS2_171",
+        "EX1_062",
+        "CS2_120",
+        "EX1_085",
+        "CS2_117",
+        "EX1_093",
+        "EX1_020",
+        "CS2_127",
+        "EX1_032",
+        "EX1_028",
+        "CS2_187",
+        "EX1_008",
+        "EX1_100",
+        "EX1_097"
+      ]
+    ],
+    "opponent_hand": [
+      "EX1_345",
+      "EX1_089",
+      "CS2_147",
+      "EX1_044",
+      "CS2_117",
+      "EX1_590",
+      "CS2_201",
+      "CS1_113"
+    ],
+    "opponent_secrets": [],
+    "simulation_seed": "17855979954024035337"
+  },
+  "identity": {
+    "content_digest": "sha256:9252b2b848cc3e38ffb01dc7d9d0d2c932f3e11c48437149d4a91d9a670cd3aa",
+    "release_id": "classic-4944-classes-v45",
+    "rng_version": "splitmix64-v1",
+    "ruleset_id": "classic-slice-rules-v107"
+  },
+  "legal_synthetic_prefix": [
+    {
+      "classes": [
+        "Priest",
+        "Priest"
+      ],
+      "decks": [
+        [
+          "EX1_625",
+          "EX1_625",
+          "CS1_042",
+          "CS1_042",
+          "CS2_118",
+          "CS2_118",
+          "CS2_120",
+          "CS2_120",
+          "CS2_121",
+          "CS2_121",
+          "CS2_122",
+          "CS2_122",
+          "CS2_124",
+          "CS2_124",
+          "CS2_125",
+          "CS2_125",
+          "CS2_127",
+          "CS2_127",
+          "CS2_142",
+          "CS2_142",
+          "CS2_146",
+          "CS2_146",
+          "CS2_168",
+          "CS2_168",
+          "CS2_169",
+          "CS2_169",
+          "CS2_171",
+          "CS2_171",
+          "CS2_172",
+          "CS2_172"
+        ],
+        [
+          "CS1_042",
+          "CS1_042",
+          "CS2_118",
+          "CS2_118",
+          "CS2_120",
+          "CS2_120",
+          "CS2_121",
+          "CS2_121",
+          "CS2_122",
+          "CS2_122",
+          "CS2_124",
+          "CS2_124",
+          "CS2_125",
+          "CS2_125",
+          "CS2_127",
+          "CS2_127",
+          "CS2_142",
+          "CS2_142",
+          "CS2_146",
+          "CS2_146",
+          "CS2_168",
+          "CS2_168",
+          "CS2_169",
+          "CS2_169",
+          "CS2_171",
+          "CS2_171",
+          "CS2_172",
+          "CS2_172",
+          "CS2_173",
+          "CS2_173"
+        ]
+      ],
+      "kind": "GameConfig",
+      "seed": "8"
+    },
+    {
+      "action": {
+        "cards": [],
+        "type": "Mulligan"
+      },
+      "actor": "One",
+      "revision": "0"
+    },
+    {
+      "action": {
+        "cards": [],
+        "type": "Mulligan"
+      },
+      "actor": "Two",
+      "revision": "1"
+    },
+    {
+      "action": {
+        "type": "EndTurn"
+      },
+      "actor": "One",
+      "revision": "2"
+    },
+    {
+      "action": {
+        "type": "EndTurn"
+      },
+      "actor": "Two",
+      "revision": "3"
+    },
+    {
+      "action": {
+        "type": "EndTurn"
+      },
+      "actor": "One",
+      "revision": "4"
+    },
+    {
+      "action": {
+        "type": "EndTurn"
+      },
+      "actor": "Two",
+      "revision": "5"
+    },
+    {
+      "action": {
+        "type": "EndTurn"
+      },
+      "actor": "One",
+      "revision": "6"
+    },
+    {
+      "action": {
+        "type": "EndTurn"
+      },
+      "actor": "Two",
+      "revision": "7"
+    },
+    {
+      "action": {
+        "type": "EndTurn"
+      },
+      "actor": "One",
+      "revision": "8"
+    },
+    {
+      "action": {
+        "type": "EndTurn"
+      },
+      "actor": "Two",
+      "revision": "9"
+    },
+    {
+      "action": {
+        "type": "EndTurn"
+      },
+      "actor": "One",
+      "revision": "10"
+    },
+    {
+      "action": {
+        "type": "EndTurn"
+      },
+      "actor": "Two",
+      "revision": "11"
+    },
+    {
+      "action": {
+        "type": "EndTurn"
+      },
+      "actor": "One",
+      "revision": "12"
+    },
+    {
+      "action": {
+        "type": "EndTurn"
+      },
+      "actor": "Two",
+      "revision": "13"
+    },
+    {
+      "action": {
+        "type": "EndTurn"
+      },
+      "actor": "One",
+      "revision": "14"
+    },
+    {
+      "action": {
+        "type": "EndTurn"
+      },
+      "actor": "Two",
+      "revision": "15"
+    },
+    {
+      "action": {
+        "type": "EndTurn"
+      },
+      "actor": "One",
+      "revision": "16"
+    },
+    {
+      "action": {
+        "type": "EndTurn"
+      },
+      "actor": "Two",
+      "revision": "17"
+    },
+    {
+      "action": {
+        "type": "EndTurn"
+      },
+      "actor": "One",
+      "revision": "18"
+    },
+    {
+      "action": {
+        "type": "EndTurn"
+      },
+      "actor": "Two",
+      "revision": "19"
+    },
+    {
+      "action": {
+        "card": 4,
+        "position": null,
+        "target": null,
+        "type": "PlayCard"
+      },
+      "actor": "One",
+      "revision": "20"
+    },
+    {
+      "action": {
+        "target": {
+          "Hero": "Two"
+        },
+        "type": "UseHeroPower"
+      },
+      "actor": "One",
+      "revision": "21"
+    },
+    {
+      "action": {
+        "card": 5,
+        "position": null,
+        "target": null,
+        "type": "PlayCard"
+      },
+      "actor": "One",
+      "revision": "22"
+    },
+    {
+      "action": {
+        "target": {
+          "Hero": "Two"
+        },
+        "type": "UseHeroPower"
+      },
+      "actor": "One",
+      "revision": "23"
+    }
+  ],
+  "observation": {
+    "active_player": "One",
+    "death_log": [],
+    "died_this_game": [],
+    "hand": [
+      {
+        "card_id": "CS2_124",
+        "cost": 3,
+        "handle": 1,
+        "name": "狼骑兵"
+      },
+      {
+        "card_id": "CS2_146",
+        "cost": 1,
+        "handle": 2,
+        "name": "南海船工"
+      },
+      {
+        "card_id": "CS2_172",
+        "cost": 2,
+        "handle": 3,
+        "name": "血沼迅猛龙"
+      },
+      {
+        "card_id": "CS2_142",
+        "cost": 2,
+        "handle": 4,
+        "name": "狗头人地卜师"
+      },
+      {
+        "card_id": "GAME_005",
+        "cost": 0,
+        "handle": 5,
+        "name": "幸运币"
+      },
+      {
+        "card_id": "CS2_118",
+        "cost": 3,
+        "handle": 6,
+        "name": "岩浆暴怒者"
+      },
+      {
+        "card_id": "CS1_042",
+        "cost": 1,
+        "handle": 7,
+        "name": "闪金镇步兵"
+      },
+      {
+        "card_id": "CS1_042",
+        "cost": 1,
+        "handle": 8,
+        "name": "闪金镇步兵"
+      },
+      {
+        "card_id": "CS2_121",
+        "cost": 2,
+        "handle": 9,
+        "name": "霜狼步兵"
+      },
+      {
+        "card_id": "CS2_125",
+        "cost": 3,
+        "handle": 10,
+        "name": "铁鬃灰熊"
+      }
+    ],
+    "legal_actions": [
+      {
+        "action": {
+          "type": "Concede"
+        },
+        "action_id": 0
+      }
+    ],
+    "minions_died_this_turn": 0,
+    "outcome": null,
+    "phase": "Playing",
+    "players": [
+      {
+        "armor": 0,
+        "board": [],
+        "class": "Priest",
+        "deck_count": 17,
+        "fatigue": 0,
+        "frozen": false,
+        "hand_count": 8,
+        "health": 30,
+        "hero_attacks_used": 0,
+        "hero_power_card_id": "EX1_625t2",
+        "mana": 0,
+        "max_mana": 10,
+        "power_used": true,
+        "spell_damage": 0,
+        "weapon": null
+      },
+      {
+        "armor": 0,
+        "board": [],
+        "class": "Priest",
+        "deck_count": 17,
+        "fatigue": 0,
+        "frozen": false,
+        "hand_count": 10,
+        "health": 25,
+        "hero_attacks_used": 0,
+        "hero_power_card_id": "CS1h_001",
+        "mana": 0,
+        "max_mana": 9,
+        "power_used": false,
+        "spell_damage": 0,
+        "weapon": null
+      }
+    ],
+    "release": {
+      "content_digest": "sha256:9252b2b848cc3e38ffb01dc7d9d0d2c932f3e11c48437149d4a91d9a670cd3aa",
+      "release_id": "classic-4944-classes-v45",
+      "rng_version": "splitmix64-v1",
+      "ruleset_id": "classic-slice-rules-v107"
+    },
+    "revision": "24",
+    "turn": 19,
+    "viewer": "Two"
+  },
+  "sample": 0,
+  "viewer": "Two"
+}

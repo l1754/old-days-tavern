@@ -1,0 +1,28 @@
+{
+  "baseline_wins": 43,
+  "decision_max_us": 15598,
+  "decision_mean_us": 4496,
+  "draws": 0,
+  "elapsed_ms": 19152,
+  "expanded_nodes": 1155699,
+  "fallback_decisions": 100,
+  "games": 100,
+  "max_nodes_per_decision": 512,
+  "method": "alternating seats and classes; observation-only guesses; heuristic baseline; timing excludes IPC/display delay",
+  "release": {
+    "content_digest": "sha256:08ff31298dc71181b212281647bc4369addaecf7dcd714ffc09082b4ad6b543e",
+    "release_id": "classic-4944-weapon-break-v1",
+    "rng_version": "splitmix64-v1",
+    "ruleset_id": "classic-slice-rules-v13"
+  },
+  "search_config": {
+    "beam": 6,
+    "depth": 3,
+    "node_budget": 512,
+    "samples": 3
+  },
+  "search_decisions": 4231,
+  "search_wins": 57,
+  "seed_start": 0,
+  "total_actions": 8347
+}

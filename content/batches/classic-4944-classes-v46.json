@@ -1,0 +1,82 @@
+{
+  "schema": 1,
+  "release": "classic-4944-classes-v46",
+  "parent": "classic-4944-classes-v45",
+  "sha256": {
+    "cards": "0c70654a5013eac64dbd87cac1e5b78f7fa3f61dc97ca9abe91cc1f4b2a1766a",
+    "releases": "814c354d7249939b046ffac728b3f260ab0494880b111051ea59e5bbd3a1af17"
+  },
+  "patch": "4944",
+  "ruleset": "classic-slice-rules-v108",
+  "rng": "splitmix64-v1",
+  "legacy": true,
+  "corrections": [
+    {
+      "id": "EX1_598",
+      "field": "race",
+      "before": null,
+      "after": "Demon"
+    },
+    {
+      "id": "EX1_614",
+      "field": "race",
+      "before": null,
+      "after": "Demon"
+    }
+  ],
+  "matrix": [
+    {
+      "class": "Mage"
+    },
+    {
+      "class": "Warrior"
+    },
+    {
+      "class": "Druid"
+    },
+    {
+      "class": "Hunter"
+    },
+    {
+      "class": "Paladin",
+      "extras": [
+        "CS2_087",
+        "CS2_093",
+        "EX1_363",
+        "EX1_619",
+        "EX1_366"
+      ]
+    },
+    {
+      "class": "Priest",
+      "extras": [
+        "CS2_004",
+        "CS2_234",
+        "EX1_622",
+        "EX1_339",
+        "CS1_112"
+      ]
+    },
+    {
+      "class": "Warlock",
+      "extras": [
+        "CS2_065",
+        "EX1_319",
+        "EX1_302",
+        "EX1_308",
+        "EX1_309"
+      ]
+    }
+  ],
+  "checkpoints": [
+    {
+      "classes": [
+        "Warlock",
+        "Mage"
+      ],
+      "seed": 46,
+      "after": 2,
+      "resume": 6
+    }
+  ]
+}

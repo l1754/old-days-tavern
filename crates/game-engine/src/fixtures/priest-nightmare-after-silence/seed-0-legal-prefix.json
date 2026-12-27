@@ -1,0 +1,1203 @@
+{
+  "identity": {
+    "content_digest": "sha256:9252b2b848cc3e38ffb01dc7d9d0d2c932f3e11c48437149d4a91d9a670cd3aa",
+    "release_id": "classic-4944-classes-v45",
+    "rng_version": "splitmix64-v1",
+    "ruleset_id": "classic-slice-rules-v107"
+  },
+  "config": {
+    "classes": [
+      "Druid",
+      "Priest"
+    ],
+    "decks": [
+      [
+        "EX1_158",
+        "EX1_571",
+        "EX1_573",
+        "EX1_616",
+        "CS2_227",
+        "EX1_080",
+        "NEW1_029",
+        "EX1_572",
+        "EX1_083",
+        "PRO_001",
+        "NEW1_030",
+        "tt_004",
+        "EX1_578",
+        "EX1_169",
+        "CS2_009",
+        "CS2_012",
+        "EX1_161",
+        "EX1_570",
+        "CS2_011",
+        "CS2_232",
+        "EX1_173",
+        "EX1_154",
+        "EX1_164",
+        "NEW1_007",
+        "EX1_166",
+        "EX1_160",
+        "EX1_155",
+        "NEW1_008",
+        "EX1_165",
+        "EX1_178"
+      ],
+      [
+        "CS1_112",
+        "CS1_113",
+        "CS1_129",
+        "CS1_130",
+        "CS2_003",
+        "CS2_004",
+        "CS2_234",
+        "CS2_235",
+        "CS2_236",
+        "DS1_233",
+        "EX1_091",
+        "EX1_332",
+        "EX1_334",
+        "EX1_335",
+        "EX1_339",
+        "EX1_341",
+        "EX1_345",
+        "EX1_350",
+        "EX1_591",
+        "EX1_621",
+        "EX1_622",
+        "EX1_623",
+        "EX1_624",
+        "EX1_625",
+        "EX1_626",
+        "CS2_004",
+        "CS2_234",
+        "EX1_622",
+        "EX1_339",
+        "CS1_112"
+      ]
+    ],
+    "seed": "0"
+  },
+  "accepted_actions": [
+    {
+      "action": {
+        "cards": [
+          1,
+          3,
+          4
+        ],
+        "type": "Mulligan"
+      },
+      "action_id": 14,
+      "actor": "One",
+      "revision": "0"
+    },
+    {
+      "action": {
+        "cards": [
+          1
+        ],
+        "type": "Mulligan"
+      },
+      "action_id": 2,
+      "actor": "Two",
+      "revision": "1"
+    },
+    {
+      "action": {
+        "card": 3,
+        "position": null,
+        "target": null,
+        "type": "PlayCard"
+      },
+      "action_id": 2,
+      "actor": "Two",
+      "revision": "2"
+    },
+    {
+      "action": {
+        "type": "EndTurn"
+      },
+      "action_id": 3,
+      "actor": "Two",
+      "revision": "3"
+    },
+    {
+      "action": {
+        "card": 6,
+        "position": null,
+        "target": null,
+        "type": "PlayCard"
+      },
+      "action_id": 1,
+      "actor": "One",
+      "revision": "4"
+    },
+    {
+      "action": {
+        "card": 2,
+        "position": 0,
+        "target": null,
+        "type": "PlayCard"
+      },
+      "action_id": 1,
+      "actor": "One",
+      "revision": "5"
+    },
+    {
+      "action": {
+        "card": 8,
+        "position": null,
+        "target": null,
+        "type": "PlayCard"
+      },
+      "action_id": 2,
+      "actor": "One",
+      "revision": "6"
+    },
+    {
+      "action": {
+        "target": null,
+        "type": "UseHeroPower"
+      },
+      "action_id": 2,
+      "actor": "One",
+      "revision": "7"
+    },
+    {
+      "action": {
+        "attacker": {
+          "Hero": "One"
+        },
+        "defender": {
+          "Hero": "Two"
+        },
+        "type": "Attack"
+      },
+      "action_id": 1,
+      "actor": "One",
+      "revision": "8"
+    },
+    {
+      "action": {
+        "type": "EndTurn"
+      },
+      "action_id": 1,
+      "actor": "One",
+      "revision": "9"
+    },
+    {
+      "action": {
+        "card": 4,
+        "position": 0,
+        "target": null,
+        "type": "PlayCard"
+      },
+      "action_id": 1,
+      "actor": "Two",
+      "revision": "10"
+    },
+    {
+      "action": {
+        "card": 8,
+        "position": null,
+        "target": {
+          "Minion": 4
+        },
+        "type": "PlayCard"
+      },
+      "action_id": 4,
+      "actor": "Two",
+      "revision": "11"
+    },
+    {
+      "action": {
+        "type": "EndTurn"
+      },
+      "action_id": 3,
+      "actor": "Two",
+      "revision": "12"
+    },
+    {
+      "action": {
+        "card": 5,
+        "position": null,
+        "target": {
+          "Minion": 10
+        },
+        "type": "PlayCard"
+      },
+      "action_id": 2,
+      "actor": "One",
+      "revision": "13"
+    },
+    {
+      "action": {
+        "attacker": {
+          "Minion": 2
+        },
+        "defender": {
+          "Hero": "Two"
+        },
+        "type": "Attack"
+      },
+      "action_id": 1,
+      "actor": "One",
+      "revision": "14"
+    },
+    {
+      "action": {
+        "type": "EndTurn"
+      },
+      "action_id": 1,
+      "actor": "One",
+      "revision": "15"
+    },
+    {
+      "action": {
+        "target": {
+          "Hero": "Two"
+        },
+        "type": "UseHeroPower"
+      },
+      "action_id": 5,
+      "actor": "Two",
+      "revision": "16"
+    },
+    {
+      "action": {
+        "type": "EndTurn"
+      },
+      "action_id": 4,
+      "actor": "Two",
+      "revision": "17"
+    },
+    {
+      "action": {
+        "card": 12,
+        "choice": "EX1_155a",
+        "position": null,
+        "target": {
+          "Minion": 2
+        },
+        "type": "PlayCard"
+      },
+      "action_id": 1,
+      "actor": "One",
+      "revision": "18"
+    },
+    {
+      "action": {
+        "attacker": {
+          "Minion": 2
+        },
+        "defender": {
+          "Hero": "Two"
+        },
+        "type": "Attack"
+      },
+      "action_id": 1,
+      "actor": "One",
+      "revision": "19"
+    },
+    {
+      "action": {
+        "type": "EndTurn"
+      },
+      "action_id": 1,
+      "actor": "One",
+      "revision": "20"
+    },
+    {
+      "action": {
+        "card": 5,
+        "position": 0,
+        "target": null,
+        "type": "PlayCard"
+      },
+      "action_id": 2,
+      "actor": "Two",
+      "revision": "21"
+    },
+    {
+      "action": {
+        "card": 6,
+        "position": null,
+        "target": null,
+        "type": "PlayCard"
+      },
+      "action_id": 2,
+      "actor": "Two",
+      "revision": "22"
+    },
+    {
+      "action": {
+        "card": 11,
+        "position": null,
+        "target": {
+          "Minion": 7
+        },
+        "type": "PlayCard"
+      },
+      "action_id": 2,
+      "actor": "Two",
+      "revision": "23"
+    },
+    {
+      "action": {
+        "type": "EndTurn"
+      },
+      "action_id": 2,
+      "actor": "Two",
+      "revision": "24"
+    },
+    {
+      "action": {
+        "attacker": {
+          "Minion": 2
+        },
+        "defender": {
+          "Hero": "Two"
+        },
+        "type": "Attack"
+      },
+      "action_id": 2,
+      "actor": "One",
+      "revision": "25"
+    },
+    {
+      "action": {
+        "target": null,
+        "type": "UseHeroPower"
+      },
+      "action_id": 1,
+      "actor": "One",
+      "revision": "26"
+    },
+    {
+      "action": {
+        "attacker": {
+          "Hero": "One"
+        },
+        "defender": {
+          "Hero": "Two"
+        },
+        "type": "Attack"
+      },
+      "action_id": 1,
+      "actor": "One",
+      "revision": "27"
+    },
+    {
+      "action": {
+        "type": "EndTurn"
+      },
+      "action_id": 1,
+      "actor": "One",
+      "revision": "28"
+    },
+    {
+      "action": {
+        "attacker": {
+          "Minion": 5
+        },
+        "defender": {
+          "Minion": 7
+        },
+        "type": "Attack"
+      },
+      "action_id": 9,
+      "actor": "Two",
+      "revision": "29"
+    },
+    {
+      "action": {
+        "card": 2,
+        "position": null,
+        "target": null,
+        "type": "PlayCard"
+      },
+      "action_id": 1,
+      "actor": "Two",
+      "revision": "30"
+    },
+    {
+      "action": {
+        "target": {
+          "Hero": "Two"
+        },
+        "type": "UseHeroPower"
+      },
+      "action_id": 3,
+      "actor": "Two",
+      "revision": "31"
+    },
+    {
+      "action": {
+        "type": "EndTurn"
+      },
+      "action_id": 2,
+      "actor": "Two",
+      "revision": "32"
+    },
+    {
+      "action": {
+        "card": 11,
+        "position": 0,
+        "target": null,
+        "type": "PlayCard"
+      },
+      "action_id": 3,
+      "actor": "One",
+      "revision": "33"
+    },
+    {
+      "action": {
+        "type": "EndTurn"
+      },
+      "action_id": 1,
+      "actor": "One",
+      "revision": "34"
+    },
+    {
+      "action": {
+        "card": 10,
+        "position": 0,
+        "target": {
+          "Minion": 5
+        },
+        "type": "PlayCard"
+      },
+      "action_id": 1,
+      "actor": "Two",
+      "revision": "35"
+    },
+    {
+      "action": {
+        "attacker": {
+          "Minion": 5
+        },
+        "defender": {
+          "Minion": 14
+        },
+        "type": "Attack"
+      },
+      "action_id": 5,
+      "actor": "Two",
+      "revision": "36"
+    },
+    {
+      "action": {
+        "type": "EndTurn"
+      },
+      "action_id": 3,
+      "actor": "Two",
+      "revision": "37"
+    },
+    {
+      "action": {
+        "card": 17,
+        "position": null,
+        "target": {
+          "Minion": 16
+        },
+        "type": "PlayCard"
+      },
+      "action_id": 12,
+      "actor": "One",
+      "revision": "38"
+    },
+    {
+      "action": {
+        "target": null,
+        "type": "UseHeroPower"
+      },
+      "action_id": 3,
+      "actor": "One",
+      "revision": "39"
+    },
+    {
+      "action": {
+        "attacker": {
+          "Hero": "One"
+        },
+        "defender": {
+          "Hero": "Two"
+        },
+        "type": "Attack"
+      },
+      "action_id": 1,
+      "actor": "One",
+      "revision": "40"
+    },
+    {
+      "action": {
+        "type": "EndTurn"
+      },
+      "action_id": 1,
+      "actor": "One",
+      "revision": "41"
+    },
+    {
+      "action": {
+        "attacker": {
+          "Minion": 10
+        },
+        "defender": {
+          "Hero": "One"
+        },
+        "type": "Attack"
+      },
+      "action_id": 6,
+      "actor": "Two",
+      "revision": "42"
+    },
+    {
+      "action": {
+        "card": 16,
+        "position": null,
+        "target": null,
+        "type": "PlayCard"
+      },
+      "action_id": 2,
+      "actor": "Two",
+      "revision": "43"
+    },
+    {
+      "action": {
+        "target": {
+          "Hero": "Two"
+        },
+        "type": "UseHeroPower"
+      },
+      "action_id": 3,
+      "actor": "Two",
+      "revision": "44"
+    },
+    {
+      "action": {
+        "type": "EndTurn"
+      },
+      "action_id": 2,
+      "actor": "Two",
+      "revision": "45"
+    },
+    {
+      "action": {
+        "card": 14,
+        "position": null,
+        "target": null,
+        "type": "PlayCard"
+      },
+      "action_id": 6,
+      "actor": "One",
+      "revision": "46"
+    },
+    {
+      "action": {
+        "attacker": {
+          "Minion": 20
+        },
+        "defender": {
+          "Minion": 16
+        },
+        "type": "Attack"
+      },
+      "action_id": 4,
+      "actor": "One",
+      "revision": "47"
+    },
+    {
+      "action": {
+        "attacker": {
+          "Minion": 19
+        },
+        "defender": {
+          "Minion": 16
+        },
+        "type": "Attack"
+      },
+      "action_id": 2,
+      "actor": "One",
+      "revision": "48"
+    },
+    {
+      "action": {
+        "attacker": {
+          "Minion": 21
+        },
+        "defender": {
+          "Hero": "Two"
+        },
+        "type": "Attack"
+      },
+      "action_id": 1,
+      "actor": "One",
+      "revision": "49"
+    },
+    {
+      "action": {
+        "type": "EndTurn"
+      },
+      "action_id": 1,
+      "actor": "One",
+      "revision": "50"
+    },
+    {
+      "action": {
+        "card": 20,
+        "position": null,
+        "target": {
+          "Hero": "One"
+        },
+        "type": "PlayCard"
+      },
+      "action_id": 1,
+      "actor": "Two",
+      "revision": "51"
+    },
+    {
+      "action": {
+        "target": {
+          "Hero": "Two"
+        },
+        "type": "UseHeroPower"
+      },
+      "action_id": 2,
+      "actor": "Two",
+      "revision": "52"
+    },
+    {
+      "action": {
+        "type": "EndTurn"
+      },
+      "action_id": 1,
+      "actor": "Two",
+      "revision": "53"
+    },
+    {
+      "action": {
+        "card": 15,
+        "choice": "EX1_160a",
+        "position": null,
+        "target": null,
+        "type": "PlayCard"
+      },
+      "action_id": 4,
+      "actor": "One",
+      "revision": "54"
+    },
+    {
+      "action": {
+        "target": null,
+        "type": "UseHeroPower"
+      },
+      "action_id": 8,
+      "actor": "One",
+      "revision": "55"
+    },
+    {
+      "action": {
+        "attacker": {
+          "Hero": "One"
+        },
+        "defender": {
+          "Hero": "Two"
+        },
+        "type": "Attack"
+      },
+      "action_id": 3,
+      "actor": "One",
+      "revision": "56"
+    },
+    {
+      "action": {
+        "card": 18,
+        "position": 0,
+        "target": null,
+        "type": "PlayCard"
+      },
+      "action_id": 1,
+      "actor": "One",
+      "revision": "57"
+    },
+    {
+      "action": {
+        "type": "EndTurn"
+      },
+      "action_id": 1,
+      "actor": "One",
+      "revision": "58"
+    },
+    {
+      "action": {
+        "card": 23,
+        "position": null,
+        "target": {
+          "Minion": 21
+        },
+        "type": "PlayCard"
+      },
+      "action_id": 10,
+      "actor": "Two",
+      "revision": "59"
+    },
+    {
+      "action": {
+        "card": 15,
+        "position": null,
+        "target": {
+          "Minion": 22
+        },
+        "type": "PlayCard"
+      },
+      "action_id": 2,
+      "actor": "Two",
+      "revision": "60"
+    },
+    {
+      "action": {
+        "type": "EndTurn"
+      },
+      "action_id": 1,
+      "actor": "Two",
+      "revision": "61"
+    },
+    {
+      "action": {
+        "card": 22,
+        "choice": "NEW1_008a",
+        "position": 0,
+        "target": null,
+        "type": "PlayCard"
+      },
+      "action_id": 4,
+      "actor": "One",
+      "revision": "62"
+    },
+    {
+      "action": {
+        "target": null,
+        "type": "UseHeroPower"
+      },
+      "action_id": 1,
+      "actor": "One",
+      "revision": "63"
+    },
+    {
+      "action": {
+        "attacker": {
+          "Hero": "One"
+        },
+        "defender": {
+          "Hero": "Two"
+        },
+        "type": "Attack"
+      },
+      "action_id": 1,
+      "actor": "One",
+      "revision": "64"
+    },
+    {
+      "action": {
+        "type": "EndTurn"
+      },
+      "action_id": 1,
+      "actor": "One",
+      "revision": "65"
+    },
+    {
+      "action": {
+        "card": 9,
+        "position": null,
+        "target": {
+          "Minion": 24
+        },
+        "type": "PlayCard"
+      },
+      "action_id": 1,
+      "actor": "Two",
+      "revision": "66"
+    },
+    {
+      "action": {
+        "type": "EndTurn"
+      },
+      "action_id": 2,
+      "actor": "Two",
+      "revision": "67"
+    },
+    {
+      "action": {
+        "card": 24,
+        "choice": "EX1_573b",
+        "position": 0,
+        "target": null,
+        "type": "PlayCard"
+      },
+      "action_id": 7,
+      "actor": "One",
+      "revision": "68"
+    },
+    {
+      "action": {
+        "card": 27,
+        "position": 1,
+        "target": null,
+        "type": "PlayCard"
+      },
+      "action_id": 2,
+      "actor": "One",
+      "revision": "69"
+    },
+    {
+      "action": {
+        "type": "EndTurn"
+      },
+      "action_id": 1,
+      "actor": "One",
+      "revision": "70"
+    },
+    {
+      "action": {
+        "card": 25,
+        "position": 0,
+        "target": null,
+        "type": "PlayCard"
+      },
+      "action_id": 9,
+      "actor": "Two",
+      "revision": "71"
+    },
+    {
+      "action": {
+        "target": {
+          "Minion": 26
+        },
+        "type": "UseHeroPower"
+      },
+      "action_id": 15,
+      "actor": "Two",
+      "revision": "72"
+    },
+    {
+      "action": {
+        "attacker": {
+          "Minion": 24
+        },
+        "defender": {
+          "Minion": 28
+        },
+        "type": "Attack"
+      },
+      "action_id": 11,
+      "actor": "Two",
+      "revision": "73"
+    },
+    {
+      "action": {
+        "card": 30,
+        "position": 0,
+        "target": null,
+        "type": "PlayCard"
+      },
+      "action_id": 6,
+      "actor": "Two",
+      "revision": "74"
+    },
+    {
+      "action": {
+        "type": "EndTurn"
+      },
+      "action_id": 6,
+      "actor": "Two",
+      "revision": "75"
+    },
+    {
+      "action": {
+        "card": 26,
+        "position": 0,
+        "target": null,
+        "type": "PlayCard"
+      },
+      "action_id": 15,
+      "actor": "One",
+      "revision": "76"
+    },
+    {
+      "action": {
+        "attacker": {
+          "Minion": 27
+        },
+        "defender": {
+          "Hero": "Two"
+        },
+        "type": "Attack"
+      },
+      "action_id": 1,
+      "actor": "One",
+      "revision": "77"
+    },
+    {
+      "action": {
+        "attacker": {
+          "Minion": 24
+        },
+        "defender": {
+          "Minion": 30
+        },
+        "type": "Attack"
+      },
+      "action_id": 3,
+      "actor": "One",
+      "revision": "78"
+    },
+    {
+      "action": {
+        "type": "EndTurn"
+      },
+      "action_id": 1,
+      "actor": "One",
+      "revision": "79"
+    },
+    {
+      "action": {
+        "attacker": {
+          "Minion": 24
+        },
+        "defender": {
+          "Hero": "One"
+        },
+        "type": "Attack"
+      },
+      "action_id": 23,
+      "actor": "Two",
+      "revision": "80"
+    },
+    {
+      "action": {
+        "target": {
+          "Minion": 24
+        },
+        "type": "UseHeroPower"
+      },
+      "action_id": 18,
+      "actor": "Two",
+      "revision": "81"
+    },
+    {
+      "action": {
+        "card": 33,
+        "position": null,
+        "target": null,
+        "type": "PlayCard"
+      },
+      "action_id": 12,
+      "actor": "Two",
+      "revision": "82"
+    },
+    {
+      "action": {
+        "card": 32,
+        "position": null,
+        "target": {
+          "Minion": 30
+        },
+        "type": "PlayCard"
+      },
+      "action_id": 7,
+      "actor": "Two",
+      "revision": "83"
+    },
+    {
+      "action": {
+        "attacker": {
+          "Minion": 30
+        },
+        "defender": {
+          "Hero": "One"
+        },
+        "type": "Attack"
+      },
+      "action_id": 5,
+      "actor": "Two",
+      "revision": "84"
+    },
+    {
+      "action": {
+        "type": "EndTurn"
+      },
+      "action_id": 5,
+      "actor": "Two",
+      "revision": "85"
+    },
+    {
+      "action": {
+        "attacker": {
+          "Minion": 24
+        },
+        "defender": {
+          "Minion": 31
+        },
+        "type": "Attack"
+      },
+      "action_id": 26,
+      "actor": "One",
+      "revision": "86"
+    },
+    {
+      "action": {
+        "card": 34,
+        "position": null,
+        "target": null,
+        "type": "PlayCard"
+      },
+      "action_id": 17,
+      "actor": "One",
+      "revision": "87"
+    },
+    {
+      "action": {
+        "attacker": {
+          "Minion": 26
+        },
+        "defender": {
+          "Hero": "Two"
+        },
+        "type": "Attack"
+      },
+      "action_id": 18,
+      "actor": "One",
+      "revision": "88"
+    },
+    {
+      "action": {
+        "card": 32,
+        "position": 1,
+        "target": null,
+        "type": "PlayCard"
+      },
+      "action_id": 12,
+      "actor": "One",
+      "revision": "89"
+    },
+    {
+      "action": {
+        "card": 33,
+        "position": null,
+        "target": {
+          "Minion": 32
+        },
+        "type": "PlayCard"
+      },
+      "action_id": 8,
+      "actor": "One",
+      "revision": "90"
+    },
+    {
+      "action": {
+        "card": 9,
+        "choice": "NEW1_007b",
+        "position": null,
+        "target": {
+          "Minion": 22
+        },
+        "type": "PlayCard"
+      },
+      "action_id": 5,
+      "actor": "One",
+      "revision": "91"
+    },
+    {
+      "action": {
+        "attacker": {
+          "Hero": "One"
+        },
+        "defender": {
+          "Hero": "Two"
+        },
+        "type": "Attack"
+      },
+      "action_id": 1,
+      "actor": "One",
+      "revision": "92"
+    },
+    {
+      "action": {
+        "type": "EndTurn"
+      },
+      "action_id": 1,
+      "actor": "One",
+      "revision": "93"
+    },
+    {
+      "action": {
+        "card": 13,
+        "position": null,
+        "target": {
+          "Minion": 35
+        },
+        "type": "PlayCard"
+      },
+      "action_id": 2,
+      "actor": "Two",
+      "revision": "94"
+    },
+    {
+      "action": {
+        "card": 36,
+        "position": null,
+        "target": null,
+        "type": "PlayCard"
+      },
+      "action_id": 3,
+      "actor": "Two",
+      "revision": "95"
+    },
+    {
+      "action": {
+        "card": 34,
+        "position": null,
+        "target": null,
+        "type": "PlayCard"
+      },
+      "action_id": 2,
+      "actor": "Two",
+      "revision": "96"
+    },
+    {
+      "action": {
+        "card": 39,
+        "position": null,
+        "target": {
+          "Minion": 37
+        },
+        "type": "PlayCard"
+      },
+      "action_id": 8,
+      "actor": "Two",
+      "revision": "97"
+    },
+    {
+      "action": {
+        "type": "EndTurn"
+      },
+      "action_id": 5,
+      "actor": "Two",
+      "revision": "98"
+    },
+    {
+      "action": {
+        "card": 35,
+        "position": null,
+        "target": {
+          "Minion": 32
+        },
+        "type": "PlayCard"
+      },
+      "action_id": 9,
+      "actor": "One",
+      "revision": "99"
+    }
+  ]
+}

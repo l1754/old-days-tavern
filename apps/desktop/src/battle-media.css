@@ -1,0 +1,222 @@
+.battle-fx {
+  position: fixed;
+  translate: -50% -50%;
+  pointer-events: none;
+  user-select: none;
+  z-index: 10;
+  font:
+    900 34px/1.2 "Microsoft YaHei",
+    sans-serif;
+  white-space: nowrap;
+  color: #fff1b7;
+  text-shadow:
+    0 2px 3px #100900,
+    0 0 7px #100900;
+}
+.fx-halo {
+  width: 94px;
+  height: 76px;
+  border-radius: 50%;
+  border: 2px solid #bcffdc;
+  box-shadow:
+    0 0 12px #63ffbf,
+    inset 0 0 14px #76ffc8;
+}
+.fx-sparks {
+  width: 110px;
+  height: 110px;
+  border-radius: 50%;
+  background: repeating-conic-gradient(
+    from 6deg,
+    #fff3bf 0deg,
+    #ffb64f 4deg,
+    transparent 5deg 36deg
+  );
+  mask-image: radial-gradient(
+    circle,
+    transparent 26%,
+    black 45%,
+    transparent 71%
+  );
+}
+.fx-embers {
+  width: 5px;
+  height: 5px;
+  border-radius: 50%;
+  color: #ffe3a2;
+  box-shadow:
+    -34px -18px 1px,
+    -20px 21px 0 -1px,
+    -14px -31px 1px,
+    3px 15px 1px,
+    15px -15px 0 -1px,
+    30px 23px 1px,
+    40px -6px 0 -1px,
+    2px -39px 1px;
+}
+.fx-hit {
+  color: #fff3cf;
+  background: radial-gradient(
+    ellipse,
+    #99301c 8%,
+    #76170dde 43%,
+    transparent 71%
+  );
+  padding: 11px 20px;
+  -webkit-text-stroke: 1px #46140b;
+  text-shadow:
+    0 3px 0 #361207,
+    0 0 10px #ff9a38;
+}
+.fx-heal {
+  color: #ceffab;
+  text-shadow:
+    0 2px 2px #0f381e,
+    0 0 9px #258749;
+}
+.fx-dust {
+  width: 116px;
+  height: 74px;
+  border-radius: 50%;
+  background: radial-gradient(
+    ellipse,
+    transparent 46%,
+    #ffc5677d 54%,
+    transparent 69%
+  );
+}
+.fx-dust::before {
+  content: "";
+  position: absolute;
+  left: 50%;
+  top: 50%;
+  width: 4px;
+  height: 4px;
+  border-radius: 50%;
+  color: #ffdf91;
+  box-shadow:
+    -52px 7px 2px,
+    -36px -24px 1px,
+    -24px 32px 1px,
+    4px -34px 1px,
+    22px 26px 0 -1px,
+    43px -17px 0,
+    58px 9px 2px,
+    19px -38px 2px;
+}
+.fx-strike {
+  width: 124px;
+  height: 12px;
+  background: linear-gradient(90deg, transparent, #ffc75c 65%, #fffde6 90%);
+  clip-path: polygon(0 50%, 82% 0, 100% 50%, 82% 100%);
+}
+.fx-small,
+.fx-turn,
+.fx-death {
+  font-size: 17px;
+  padding: 7px 17px;
+  border-radius: 22px;
+  background: #132721ed;
+  border: 1px solid #b89c64;
+}
+.fx-turn {
+  --ribbon: #914020;
+  --edge: #461b10;
+  font:
+    bold 24px/1.35 "Microsoft YaHei",
+    sans-serif;
+  letter-spacing: 5px;
+  padding: 10px 36px 10px 41px;
+  color: #fff1b1;
+  border: 2px solid #edba62;
+  border-radius: 9px;
+  transform-origin: 50% -20px;
+  background:
+    radial-gradient(ellipse at 50% 0%, #ffad493d, transparent 72%),
+    repeating-linear-gradient(
+      177deg,
+      #210e0321 0 1px,
+      transparent 2px 5px,
+      #ffd58a0f 6px 7px
+    ),
+    linear-gradient(180deg, var(--ribbon), var(--edge));
+  box-shadow:
+    inset 0 0 0 3px #371605b3,
+    inset 0 0 0 4px #ffdf894d,
+    0 5px 0 #331609,
+    0 9px 17px #100701b5,
+    0 0 32px #ffa22a66;
+  text-shadow:
+    0 2px 1px #310e04,
+    0 0 8px #fbc3555e;
+}
+.fx-turn::before,
+.fx-turn::after {
+  content: "✦";
+  position: absolute;
+  top: 50%;
+  width: 55px;
+  font-size: 19px;
+  line-height: 40px;
+  text-align: center;
+  letter-spacing: 0;
+  color: #ffdf91;
+  background: linear-gradient(
+    #ffcf76 4%,
+    var(--edge) 5%,
+    var(--ribbon) 60%,
+    var(--edge) 95%,
+    #edb554 96%
+  );
+  clip-path: polygon(0 0, 100% 0, 100% 100%, 0 100%, 23% 50%);
+}
+.fx-turn::before {
+  right: 100%;
+  transform: translateY(-42%);
+}
+.fx-turn::after {
+  left: 100%;
+  transform: translateY(-42%) scaleX(-1);
+}
+.fx-turn.fx-rival {
+  --ribbon: #385572;
+  --edge: #16273a;
+}
+.fx-death {
+  color: #dcd6d1;
+  background: #322934;
+}
+.replay-panel.media-panel {
+  width: min(440px, 100%);
+  text-align: left;
+}
+.media-panel label,
+.media-panel .media-actions {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+  margin: 20px 0;
+}
+.media-panel select {
+  margin-left: auto;
+}
+.media-panel input[type="range"] {
+  flex: 1;
+  min-width: 40px;
+  accent-color: #e5ba76;
+}
+.media-panel output {
+  min-width: 46px;
+  text-align: right;
+  font-variant-numeric: tabular-nums;
+}
+.media-panel .media-actions {
+  flex-wrap: wrap;
+  gap: 8px;
+}
+.media-panel p {
+  font-size: 13px;
+  color: #c4cdb8;
+  line-height: 1.6;
+  margin: 0;
+}

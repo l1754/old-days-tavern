@@ -1,0 +1,28 @@
+{
+  "baseline_wins": 49,
+  "decision_max_us": 17974,
+  "decision_mean_us": 5130,
+  "draws": 0,
+  "elapsed_ms": 22092,
+  "expanded_nodes": 1158928,
+  "fallback_decisions": 100,
+  "games": 100,
+  "max_nodes_per_decision": 512,
+  "method": "alternating seats and classes; observation-only guesses; heuristic baseline; timing excludes IPC/display delay",
+  "release": {
+    "content_digest": "sha256:3a40000047aea46b05c44951b67df547a5985d0a603586896fea504f6c06988b",
+    "release_id": "classic-4944-poisonous-v1",
+    "rng_version": "splitmix64-v1",
+    "ruleset_id": "classic-slice-rules-v11"
+  },
+  "search_config": {
+    "beam": 6,
+    "depth": 3,
+    "node_budget": 512,
+    "samples": 3
+  },
+  "search_decisions": 4276,
+  "search_wins": 51,
+  "seed_start": 0,
+  "total_actions": 8447
+}

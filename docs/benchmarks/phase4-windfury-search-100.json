@@ -1,0 +1,28 @@
+{
+  "baseline_wins": 40,
+  "decision_max_us": 17282,
+  "decision_mean_us": 5678,
+  "draws": 0,
+  "elapsed_ms": 28282,
+  "expanded_nodes": 1380020,
+  "fallback_decisions": 100,
+  "games": 100,
+  "max_nodes_per_decision": 512,
+  "method": "alternating seats and classes; observation-only guesses; heuristic baseline; timing excludes IPC/display delay",
+  "release": {
+    "content_digest": "sha256:821e3c8e2c390e2b0307219fdd794d12a87d61b99223b1c0266ee620362ece59",
+    "release_id": "classic-4944-windfury-v1",
+    "rng_version": "splitmix64-v1",
+    "ruleset_id": "classic-slice-rules-v6"
+  },
+  "search_config": {
+    "beam": 6,
+    "depth": 3,
+    "node_budget": 512,
+    "samples": 3
+  },
+  "search_decisions": 4950,
+  "search_wins": 60,
+  "seed_start": 0,
+  "total_actions": 9562
+}

@@ -1,0 +1,7 @@
+{
+  "baseline_wins":45,"decision_max_us":27240,"decision_mean_us":4732,"draws":0,"elapsed_ms":19902,
+  "expanded_nodes":1158963,"fallback_decisions":100,"games":100,"max_nodes_per_decision":512,
+  "method":"alternating seats and classes; observation-only guesses; heuristic baseline; timing excludes IPC/display delay",
+  "release":{"content_digest":"sha256:0c87227f72ae5fceae77dfa0b521189239f56901598642064a99a4cb554c632a","release_id":"tgt-9786-battlecry-v1","rng_version":"splitmix64-v1","ruleset_id":"tgt-slice-rules-v3"},
+  "search_config":{"beam":6,"depth":3,"node_budget":512,"samples":3},"search_decisions":4179,"search_wins":55,"seed_start":0,"total_actions":8004
+}

@@ -1,0 +1,1711 @@
+[
+  {
+    "id": "CS2_231",
+    "revision": "4944-r1",
+    "name": "小精灵",
+    "class": "Neutral",
+    "kind": "Minion",
+    "cost": 0,
+    "attack": 1,
+    "health": 1,
+    "durability": 0,
+    "collectible": true,
+    "keywords": [],
+    "effects": []
+  },
+  {
+    "id": "CS2_168",
+    "revision": "4944-r1",
+    "name": "鱼人袭击者",
+    "class": "Neutral",
+    "kind": "Minion",
+    "cost": 1,
+    "attack": 2,
+    "health": 1,
+    "durability": 0,
+    "collectible": true,
+    "keywords": [],
+    "effects": []
+  },
+  {
+    "id": "CS1_042",
+    "revision": "4944-r1",
+    "name": "闪金镇步兵",
+    "class": "Neutral",
+    "kind": "Minion",
+    "cost": 1,
+    "attack": 1,
+    "health": 2,
+    "durability": 0,
+    "collectible": true,
+    "keywords": [
+      "Taunt"
+    ],
+    "effects": []
+  },
+  {
+    "id": "CS2_171",
+    "revision": "4944-r1",
+    "name": "石牙野猪",
+    "class": "Neutral",
+    "kind": "Minion",
+    "cost": 1,
+    "attack": 1,
+    "health": 1,
+    "durability": 0,
+    "collectible": true,
+    "keywords": [
+      "Charge"
+    ],
+    "effects": []
+  },
+  {
+    "id": "CS2_172",
+    "revision": "4944-r1",
+    "name": "血沼迅猛龙",
+    "class": "Neutral",
+    "kind": "Minion",
+    "cost": 2,
+    "attack": 3,
+    "health": 2,
+    "durability": 0,
+    "collectible": true,
+    "keywords": [],
+    "effects": []
+  },
+  {
+    "id": "CS2_120",
+    "revision": "4944-r1",
+    "name": "淡水鳄",
+    "class": "Neutral",
+    "kind": "Minion",
+    "cost": 2,
+    "attack": 2,
+    "health": 3,
+    "durability": 0,
+    "collectible": true,
+    "keywords": [],
+    "effects": []
+  },
+  {
+    "id": "CS2_125",
+    "revision": "4944-r1",
+    "name": "铁鬃灰熊",
+    "class": "Neutral",
+    "kind": "Minion",
+    "cost": 3,
+    "attack": 3,
+    "health": 3,
+    "durability": 0,
+    "collectible": true,
+    "keywords": [
+      "Taunt"
+    ],
+    "effects": []
+  },
+  {
+    "id": "CS2_124",
+    "revision": "4944-r1",
+    "name": "狼骑兵",
+    "class": "Neutral",
+    "kind": "Minion",
+    "cost": 3,
+    "attack": 3,
+    "health": 1,
+    "durability": 0,
+    "collectible": true,
+    "keywords": [
+      "Charge"
+    ],
+    "effects": []
+  },
+  {
+    "id": "CS2_182",
+    "revision": "4944-r1",
+    "name": "冰风雪人",
+    "class": "Neutral",
+    "kind": "Minion",
+    "cost": 4,
+    "attack": 4,
+    "health": 5,
+    "durability": 0,
+    "collectible": true,
+    "keywords": [],
+    "effects": []
+  },
+  {
+    "id": "CS2_179",
+    "revision": "4944-r1",
+    "name": "森金持盾卫士",
+    "class": "Neutral",
+    "kind": "Minion",
+    "cost": 4,
+    "attack": 3,
+    "health": 5,
+    "durability": 0,
+    "collectible": true,
+    "keywords": [
+      "Taunt"
+    ],
+    "effects": []
+  },
+  {
+    "id": "CS2_200",
+    "revision": "4944-r1",
+    "name": "石拳食人魔",
+    "class": "Neutral",
+    "kind": "Minion",
+    "cost": 6,
+    "attack": 6,
+    "health": 7,
+    "durability": 0,
+    "collectible": true,
+    "keywords": [],
+    "effects": []
+  },
+  {
+    "id": "CS2_189",
+    "revision": "4944-r1",
+    "name": "精灵弓箭手",
+    "class": "Neutral",
+    "kind": "Minion",
+    "cost": 1,
+    "attack": 1,
+    "health": 1,
+    "durability": 0,
+    "collectible": true,
+    "keywords": [],
+    "effects": [
+      {
+        "op": "Damage",
+        "amount": 1,
+        "target": "Chosen"
+      }
+    ]
+  },
+  {
+    "id": "EX1_011",
+    "revision": "4944-r1",
+    "name": "巫医",
+    "class": "Neutral",
+    "kind": "Minion",
+    "cost": 1,
+    "attack": 2,
+    "health": 1,
+    "durability": 0,
+    "collectible": true,
+    "keywords": [],
+    "effects": [
+      {
+        "op": "Heal",
+        "amount": 2,
+        "target": "Chosen"
+      }
+    ]
+  },
+  {
+    "id": "CS2_029",
+    "revision": "4944-r1",
+    "name": "火球术",
+    "class": "Mage",
+    "kind": "Spell",
+    "cost": 4,
+    "attack": 0,
+    "health": 0,
+    "durability": 0,
+    "collectible": true,
+    "keywords": [],
+    "effects": [
+      {
+        "op": "Damage",
+        "amount": 6,
+        "target": "Chosen"
+      }
+    ]
+  },
+  {
+    "id": "CS2_023",
+    "revision": "4944-r1",
+    "name": "奥术智慧",
+    "class": "Mage",
+    "kind": "Spell",
+    "cost": 3,
+    "attack": 0,
+    "health": 0,
+    "durability": 0,
+    "collectible": true,
+    "keywords": [],
+    "effects": [
+      {
+        "op": "Draw",
+        "count": 2
+      }
+    ]
+  },
+  {
+    "id": "CS2_106",
+    "revision": "4944-r1",
+    "name": "炽炎战斧",
+    "class": "Warrior",
+    "kind": "Weapon",
+    "cost": 2,
+    "attack": 3,
+    "health": 0,
+    "durability": 2,
+    "collectible": true,
+    "keywords": [],
+    "effects": []
+  },
+  {
+    "id": "EX1_606",
+    "revision": "4944-r1",
+    "name": "盾牌格挡",
+    "class": "Warrior",
+    "kind": "Spell",
+    "cost": 3,
+    "attack": 0,
+    "health": 0,
+    "durability": 0,
+    "collectible": true,
+    "keywords": [],
+    "effects": [
+      {
+        "op": "Armor",
+        "amount": 5
+      },
+      {
+        "op": "Draw",
+        "count": 1
+      }
+    ]
+  },
+  {
+    "id": "GAME_005",
+    "revision": "4944-r1",
+    "name": "幸运币",
+    "class": "Neutral",
+    "kind": "Spell",
+    "cost": 0,
+    "attack": 0,
+    "health": 0,
+    "durability": 0,
+    "collectible": false,
+    "keywords": [],
+    "effects": [
+      {
+        "op": "TemporaryMana",
+        "amount": 1
+      }
+    ]
+  },
+  {
+    "id": "CS2_034",
+    "revision": "4944-r1",
+    "name": "火焰冲击",
+    "class": "Mage",
+    "kind": "HeroPower",
+    "cost": 2,
+    "attack": 0,
+    "health": 0,
+    "durability": 0,
+    "collectible": false,
+    "keywords": [],
+    "effects": [
+      {
+        "op": "Damage",
+        "amount": 1,
+        "target": "Chosen"
+      }
+    ]
+  },
+  {
+    "id": "CS2_102",
+    "revision": "4944-r1",
+    "name": "全副武装！",
+    "class": "Warrior",
+    "kind": "HeroPower",
+    "cost": 2,
+    "attack": 0,
+    "health": 0,
+    "durability": 0,
+    "collectible": false,
+    "keywords": [],
+    "effects": [
+      {
+        "op": "Armor",
+        "amount": 2
+      }
+    ]
+  },
+  {
+    "id": "EX1_015",
+    "revision": "4944-r1",
+    "name": "工程师学徒",
+    "class": "Neutral",
+    "kind": "Minion",
+    "cost": 2,
+    "attack": 1,
+    "health": 1,
+    "durability": 0,
+    "collectible": true,
+    "keywords": [],
+    "effects": [
+      {
+        "op": "Draw",
+        "count": 1
+      }
+    ]
+  },
+  {
+    "id": "CS2_147",
+    "revision": "4944-r1",
+    "name": "侏儒发明家",
+    "class": "Neutral",
+    "kind": "Minion",
+    "cost": 4,
+    "attack": 2,
+    "health": 4,
+    "durability": 0,
+    "collectible": true,
+    "keywords": [],
+    "effects": [
+      {
+        "op": "Draw",
+        "count": 1
+      }
+    ]
+  },
+  {
+    "id": "CS2_213",
+    "revision": "4944-r1",
+    "name": "鲁莽火箭兵",
+    "class": "Neutral",
+    "kind": "Minion",
+    "cost": 6,
+    "attack": 5,
+    "health": 2,
+    "durability": 0,
+    "collectible": true,
+    "keywords": [
+      "Charge"
+    ],
+    "effects": []
+  },
+  {
+    "id": "CS2_187",
+    "revision": "4944-r1",
+    "name": "藏宝海湾保镖",
+    "class": "Neutral",
+    "kind": "Minion",
+    "cost": 5,
+    "attack": 5,
+    "health": 4,
+    "durability": 0,
+    "collectible": true,
+    "keywords": [
+      "Taunt"
+    ],
+    "effects": []
+  },
+  {
+    "id": "EX1_405",
+    "revision": "4944-r1",
+    "name": "持盾卫士",
+    "class": "Neutral",
+    "kind": "Minion",
+    "cost": 1,
+    "attack": 0,
+    "health": 4,
+    "durability": 0,
+    "collectible": true,
+    "keywords": [
+      "Taunt"
+    ],
+    "effects": []
+  },
+  {
+    "id": "CS2_162",
+    "revision": "4944-r1",
+    "name": "竞技场主宰",
+    "class": "Neutral",
+    "kind": "Minion",
+    "cost": 6,
+    "attack": 6,
+    "health": 5,
+    "durability": 0,
+    "collectible": true,
+    "keywords": [
+      "Taunt"
+    ],
+    "effects": []
+  },
+  {
+    "id": "CS2_131",
+    "revision": "4944-r1",
+    "name": "暴风城骑士",
+    "class": "Neutral",
+    "kind": "Minion",
+    "cost": 4,
+    "attack": 2,
+    "health": 5,
+    "durability": 0,
+    "collectible": true,
+    "keywords": [
+      "Charge"
+    ],
+    "effects": []
+  },
+  {
+    "id": "CS2_186",
+    "revision": "4944-r1",
+    "name": "作战傀儡",
+    "class": "Neutral",
+    "kind": "Minion",
+    "cost": 7,
+    "attack": 7,
+    "health": 7,
+    "durability": 0,
+    "collectible": true,
+    "keywords": [],
+    "effects": []
+  },
+  {
+    "id": "CS2_118",
+    "revision": "4944-r1",
+    "name": "岩浆暴怒者",
+    "class": "Neutral",
+    "kind": "Minion",
+    "cost": 3,
+    "attack": 5,
+    "health": 1,
+    "durability": 0,
+    "collectible": true,
+    "keywords": [],
+    "effects": []
+  },
+  {
+    "id": "CS2_201",
+    "revision": "4944-r1",
+    "name": "熔火恶犬",
+    "class": "Neutral",
+    "kind": "Minion",
+    "cost": 7,
+    "attack": 9,
+    "health": 5,
+    "durability": 0,
+    "collectible": true,
+    "keywords": [],
+    "effects": []
+  },
+  {
+    "id": "CS2_121",
+    "revision": "4944-r1",
+    "name": "霜狼步兵",
+    "class": "Neutral",
+    "kind": "Minion",
+    "cost": 2,
+    "attack": 2,
+    "health": 2,
+    "durability": 0,
+    "collectible": true,
+    "keywords": [
+      "Taunt"
+    ],
+    "effects": []
+  },
+  {
+    "id": "CS2_127",
+    "revision": "4944-r1",
+    "name": "银背族长",
+    "class": "Neutral",
+    "kind": "Minion",
+    "cost": 3,
+    "attack": 1,
+    "health": 4,
+    "durability": 0,
+    "collectible": true,
+    "keywords": [
+      "Taunt"
+    ],
+    "effects": []
+  },
+  {
+    "id": "CS2_119",
+    "revision": "4944-r1",
+    "name": "绿洲钳嘴龟",
+    "class": "Neutral",
+    "kind": "Minion",
+    "cost": 4,
+    "attack": 2,
+    "health": 7,
+    "durability": 0,
+    "collectible": true,
+    "keywords": [],
+    "effects": []
+  },
+  {
+    "id": "CS1_069",
+    "revision": "4944-r1",
+    "name": "沼泽爬行者",
+    "class": "Neutral",
+    "kind": "Minion",
+    "cost": 5,
+    "attack": 3,
+    "health": 6,
+    "durability": 0,
+    "collectible": true,
+    "keywords": [
+      "Taunt"
+    ],
+    "effects": []
+  },
+  {
+    "id": "CS2_150",
+    "revision": "4944-r1",
+    "name": "雷矛特种兵",
+    "class": "Neutral",
+    "kind": "Minion",
+    "cost": 5,
+    "attack": 4,
+    "health": 2,
+    "durability": 0,
+    "collectible": true,
+    "keywords": [],
+    "effects": [
+      {
+        "op": "Damage",
+        "amount": 2,
+        "target": "Chosen"
+      }
+    ]
+  },
+  {
+    "id": "CS2_141",
+    "revision": "4944-r1",
+    "name": "铁炉堡火枪手",
+    "class": "Neutral",
+    "kind": "Minion",
+    "cost": 3,
+    "attack": 2,
+    "health": 2,
+    "durability": 0,
+    "collectible": true,
+    "keywords": [],
+    "effects": [
+      {
+        "op": "Damage",
+        "amount": 1,
+        "target": "Chosen"
+      }
+    ]
+  },
+  {
+    "id": "CS2_117",
+    "revision": "4944-r1",
+    "name": "大地之环先知",
+    "class": "Neutral",
+    "kind": "Minion",
+    "cost": 3,
+    "attack": 3,
+    "health": 3,
+    "durability": 0,
+    "collectible": true,
+    "keywords": [],
+    "effects": [
+      {
+        "op": "Heal",
+        "amount": 3,
+        "target": "Chosen"
+      }
+    ]
+  },
+  {
+    "id": "EX1_583",
+    "revision": "4944-r1",
+    "name": "艾露恩的女祭司",
+    "class": "Neutral",
+    "kind": "Minion",
+    "cost": 6,
+    "attack": 5,
+    "health": 4,
+    "durability": 0,
+    "collectible": true,
+    "keywords": [],
+    "effects": [
+      {
+        "op": "Heal",
+        "amount": 4,
+        "target": "ActingHero"
+      }
+    ]
+  },
+  {
+    "id": "CS2_173",
+    "revision": "4944-r1",
+    "name": "蓝腮战士",
+    "class": "Neutral",
+    "kind": "Minion",
+    "cost": 2,
+    "attack": 2,
+    "health": 1,
+    "durability": 0,
+    "collectible": true,
+    "keywords": [
+      "Charge"
+    ],
+    "effects": []
+  },
+  {
+    "id": "CS2_025",
+    "revision": "4944-r1",
+    "name": "魔爆术",
+    "class": "Mage",
+    "kind": "Spell",
+    "cost": 2,
+    "attack": 0,
+    "health": 0,
+    "durability": 0,
+    "collectible": true,
+    "keywords": [],
+    "effects": [
+      {
+        "op": "DamageMinions",
+        "amount": 1,
+        "scope": "Enemy"
+      }
+    ]
+  },
+  {
+    "id": "CS2_032",
+    "revision": "4944-r1",
+    "name": "烈焰风暴",
+    "class": "Mage",
+    "kind": "Spell",
+    "cost": 7,
+    "attack": 0,
+    "health": 0,
+    "durability": 0,
+    "collectible": true,
+    "keywords": [],
+    "effects": [
+      {
+        "op": "DamageMinions",
+        "amount": 4,
+        "scope": "Enemy"
+      }
+    ]
+  },
+  {
+    "id": "EX1_400",
+    "revision": "4944-r1",
+    "name": "旋风斩",
+    "class": "Warrior",
+    "kind": "Spell",
+    "cost": 1,
+    "attack": 0,
+    "health": 0,
+    "durability": 0,
+    "collectible": true,
+    "keywords": [],
+    "effects": [
+      {
+        "op": "DamageMinions",
+        "amount": 1,
+        "scope": "All"
+      }
+    ]
+  },
+  {
+    "id": "EX1_008",
+    "revision": "4944-r1",
+    "name": "银色侍从",
+    "class": "Neutral",
+    "kind": "Minion",
+    "cost": 1,
+    "attack": 1,
+    "health": 1,
+    "durability": 0,
+    "collectible": true,
+    "keywords": [
+      "DivineShield"
+    ],
+    "effects": []
+  },
+  {
+    "id": "EX1_020",
+    "revision": "4944-r1",
+    "name": "血色十字军战士",
+    "class": "Neutral",
+    "kind": "Minion",
+    "cost": 3,
+    "attack": 3,
+    "health": 1,
+    "durability": 0,
+    "collectible": true,
+    "keywords": [
+      "DivineShield"
+    ],
+    "effects": []
+  },
+  {
+    "id": "EX1_023",
+    "revision": "4944-r1",
+    "name": "银月城卫兵",
+    "class": "Neutral",
+    "kind": "Minion",
+    "cost": 4,
+    "attack": 3,
+    "health": 3,
+    "durability": 0,
+    "collectible": true,
+    "keywords": [
+      "DivineShield"
+    ],
+    "effects": []
+  },
+  {
+    "id": "EX1_032",
+    "revision": "4944-r1",
+    "name": "烈日行者",
+    "class": "Neutral",
+    "kind": "Minion",
+    "cost": 6,
+    "attack": 4,
+    "health": 5,
+    "durability": 0,
+    "collectible": true,
+    "keywords": [
+      "DivineShield",
+      "Taunt"
+    ],
+    "effects": []
+  },
+  {
+    "id": "CS2_024",
+    "revision": "4944-r1",
+    "name": "寒冰箭",
+    "class": "Mage",
+    "kind": "Spell",
+    "cost": 2,
+    "attack": 0,
+    "health": 0,
+    "durability": 0,
+    "collectible": true,
+    "keywords": [],
+    "effects": [
+      {
+        "op": "Damage",
+        "amount": 3,
+        "target": "Chosen"
+      },
+      {
+        "op": "Freeze",
+        "target": "Chosen"
+      }
+    ]
+  },
+  {
+    "id": "CS2_026",
+    "revision": "4944-r1",
+    "name": "冰霜新星",
+    "class": "Mage",
+    "kind": "Spell",
+    "cost": 3,
+    "attack": 0,
+    "health": 0,
+    "durability": 0,
+    "collectible": true,
+    "keywords": [],
+    "effects": [
+      {
+        "op": "FreezeMinions",
+        "scope": "Enemy"
+      }
+    ]
+  },
+  {
+    "id": "CS2_028",
+    "revision": "4944-r1",
+    "name": "暴风雪",
+    "class": "Mage",
+    "kind": "Spell",
+    "cost": 6,
+    "attack": 0,
+    "health": 0,
+    "durability": 0,
+    "collectible": true,
+    "keywords": [],
+    "effects": [
+      {
+        "op": "DamageMinions",
+        "amount": 2,
+        "scope": "Enemy"
+      },
+      {
+        "op": "FreezeMinions",
+        "scope": "Enemy"
+      }
+    ]
+  },
+  {
+    "id": "CS2_203",
+    "revision": "4944-r1",
+    "name": "铁喙猫头鹰",
+    "class": "Neutral",
+    "kind": "Minion",
+    "cost": 2,
+    "attack": 2,
+    "health": 1,
+    "durability": 0,
+    "collectible": true,
+    "keywords": [],
+    "effects": [
+      {
+        "op": "Silence"
+      }
+    ],
+    "targeting": {
+      "kind": "Minion",
+      "requirement": "IfAvailable"
+    }
+  },
+  {
+    "id": "EX1_048",
+    "revision": "4944-r1",
+    "name": "破法者",
+    "class": "Neutral",
+    "kind": "Minion",
+    "cost": 4,
+    "attack": 4,
+    "health": 3,
+    "durability": 0,
+    "collectible": true,
+    "keywords": [],
+    "effects": [
+      {
+        "op": "Silence"
+      }
+    ],
+    "targeting": {
+      "kind": "Minion",
+      "requirement": "IfAvailable"
+    }
+  },
+  {
+    "id": "CS2_169",
+    "revision": "4944-r1",
+    "name": "幼龙鹰",
+    "class": "Neutral",
+    "kind": "Minion",
+    "cost": 1,
+    "attack": 1,
+    "health": 1,
+    "durability": 0,
+    "collectible": true,
+    "keywords": [
+      "Windfury"
+    ],
+    "effects": []
+  },
+  {
+    "id": "EX1_021",
+    "revision": "4944-r1",
+    "name": "萨尔玛先知",
+    "class": "Neutral",
+    "kind": "Minion",
+    "cost": 3,
+    "attack": 2,
+    "health": 3,
+    "durability": 0,
+    "collectible": true,
+    "keywords": [
+      "Windfury"
+    ],
+    "effects": []
+  },
+  {
+    "id": "EX1_033",
+    "revision": "4944-r1",
+    "name": "风怒鹰身人",
+    "class": "Neutral",
+    "kind": "Minion",
+    "cost": 6,
+    "attack": 4,
+    "health": 5,
+    "durability": 0,
+    "collectible": true,
+    "keywords": [
+      "Windfury"
+    ],
+    "effects": []
+  },
+  {
+    "id": "EX1_010",
+    "revision": "4944-r1",
+    "name": "狼人渗透者",
+    "class": "Neutral",
+    "kind": "Minion",
+    "cost": 1,
+    "attack": 2,
+    "health": 1,
+    "durability": 0,
+    "collectible": true,
+    "keywords": [
+      "Stealth"
+    ],
+    "effects": []
+  },
+  {
+    "id": "EX1_017",
+    "revision": "4944-r1",
+    "name": "丛林猎豹",
+    "class": "Neutral",
+    "kind": "Minion",
+    "cost": 3,
+    "attack": 4,
+    "health": 2,
+    "durability": 0,
+    "collectible": true,
+    "keywords": [
+      "Stealth"
+    ],
+    "effects": []
+  },
+  {
+    "id": "EX1_028",
+    "revision": "4944-r1",
+    "name": "荆棘谷猛虎",
+    "class": "Neutral",
+    "kind": "Minion",
+    "cost": 5,
+    "attack": 5,
+    "health": 5,
+    "durability": 0,
+    "collectible": true,
+    "keywords": [
+      "Stealth"
+    ],
+    "effects": []
+  },
+  {
+    "id": "CS2_161",
+    "revision": "4944-r1",
+    "name": "拉文霍德刺客",
+    "class": "Neutral",
+    "kind": "Minion",
+    "cost": 7,
+    "attack": 7,
+    "health": 5,
+    "durability": 0,
+    "collectible": true,
+    "keywords": [
+      "Stealth"
+    ],
+    "effects": []
+  },
+  {
+    "id": "CS2_142",
+    "revision": "4944-r1",
+    "name": "狗头人地卜师",
+    "class": "Neutral",
+    "kind": "Minion",
+    "cost": 2,
+    "attack": 2,
+    "health": 2,
+    "durability": 0,
+    "collectible": true,
+    "keywords": [],
+    "effects": [],
+    "spell_damage": 1
+  },
+  {
+    "id": "EX1_582",
+    "revision": "4944-r1",
+    "name": "达拉然法师",
+    "class": "Neutral",
+    "kind": "Minion",
+    "cost": 3,
+    "attack": 1,
+    "health": 4,
+    "durability": 0,
+    "collectible": true,
+    "keywords": [],
+    "effects": [],
+    "spell_damage": 1
+  },
+  {
+    "id": "CS2_197",
+    "revision": "4944-r1",
+    "name": "食人魔法师",
+    "class": "Neutral",
+    "kind": "Minion",
+    "cost": 4,
+    "attack": 4,
+    "health": 4,
+    "durability": 0,
+    "collectible": true,
+    "keywords": [],
+    "effects": [],
+    "spell_damage": 1
+  },
+  {
+    "id": "CS2_155",
+    "revision": "4944-r1",
+    "name": "大法师",
+    "class": "Neutral",
+    "kind": "Minion",
+    "cost": 6,
+    "attack": 4,
+    "health": 7,
+    "durability": 0,
+    "collectible": true,
+    "keywords": [],
+    "effects": [],
+    "spell_damage": 1
+  },
+  {
+    "id": "EX1_284",
+    "revision": "4944-r1",
+    "name": "碧蓝幼龙",
+    "class": "Neutral",
+    "kind": "Minion",
+    "cost": 5,
+    "attack": 4,
+    "health": 4,
+    "durability": 0,
+    "collectible": true,
+    "keywords": [],
+    "effects": [
+      {
+        "op": "Draw",
+        "count": 1
+      }
+    ],
+    "spell_damage": 1
+  },
+  {
+    "id": "NEW1_041",
+    "revision": "4944-r1",
+    "name": "狂奔科多兽",
+    "class": "Neutral",
+    "kind": "Minion",
+    "cost": 5,
+    "attack": 3,
+    "health": 5,
+    "durability": 0,
+    "collectible": true,
+    "keywords": [],
+    "effects": [
+      {
+        "op": "DestroyRandomEnemyMinion",
+        "max_attack": 2
+      }
+    ]
+  },
+  {
+    "id": "EX1_593",
+    "revision": "4944-r1",
+    "name": "夜刃刺客",
+    "class": "Neutral",
+    "kind": "Minion",
+    "cost": 5,
+    "attack": 4,
+    "health": 4,
+    "durability": 0,
+    "collectible": true,
+    "keywords": [],
+    "effects": [
+      {
+        "op": "Damage",
+        "amount": 3,
+        "target": "OpposingHero"
+      }
+    ]
+  },
+  {
+    "id": "EX1_283",
+    "revision": "4944-r1",
+    "name": "冰霜元素",
+    "class": "Neutral",
+    "kind": "Minion",
+    "cost": 6,
+    "attack": 5,
+    "health": 5,
+    "durability": 0,
+    "collectible": true,
+    "keywords": [],
+    "effects": [
+      {
+        "op": "Freeze",
+        "target": "Chosen"
+      }
+    ],
+    "targeting": {
+      "kind": "Character",
+      "requirement": "IfAvailable"
+    }
+  },
+  {
+    "id": "EX1_170",
+    "revision": "4944-r1",
+    "name": "帝王眼镜蛇",
+    "class": "Neutral",
+    "kind": "Minion",
+    "cost": 3,
+    "attack": 2,
+    "health": 3,
+    "durability": 0,
+    "collectible": true,
+    "keywords": [
+      "Poisonous"
+    ],
+    "effects": []
+  },
+  {
+    "id": "EX1_563",
+    "revision": "4944-r1",
+    "name": "玛里苟斯",
+    "class": "Neutral",
+    "kind": "Minion",
+    "cost": 9,
+    "attack": 4,
+    "health": 12,
+    "durability": 0,
+    "collectible": true,
+    "keywords": [],
+    "effects": [],
+    "spell_damage": 5,
+    "rarity": "Legendary"
+  },
+  {
+    "id": "EX1_066",
+    "revision": "4944-r1",
+    "name": "酸性沼泽软泥怪",
+    "class": "Neutral",
+    "kind": "Minion",
+    "cost": 2,
+    "attack": 3,
+    "health": 2,
+    "durability": 0,
+    "collectible": true,
+    "keywords": [],
+    "effects": [
+      {
+        "op": "DestroyOpposingWeapon"
+      }
+    ],
+    "rarity": "Common"
+  },
+  {
+    "id": "EX1_558",
+    "revision": "4944-r1",
+    "name": "哈里森·琼斯",
+    "class": "Neutral",
+    "kind": "Minion",
+    "cost": 5,
+    "attack": 5,
+    "health": 4,
+    "durability": 0,
+    "collectible": true,
+    "keywords": [],
+    "effects": [
+      {
+        "op": "DestroyOpposingWeaponAndDraw"
+      }
+    ],
+    "rarity": "Legendary"
+  },
+  {
+    "id": "EX1_029",
+    "revision": "4944-r1",
+    "name": "麻疯侏儒",
+    "class": "Neutral",
+    "kind": "Minion",
+    "cost": 1,
+    "attack": 2,
+    "health": 1,
+    "durability": 0,
+    "collectible": true,
+    "keywords": [],
+    "effects": [],
+    "deathrattle": [
+      {
+        "op": "Damage",
+        "amount": 2,
+        "target": "OpposingHero"
+      }
+    ],
+    "rarity": "Common"
+  },
+  {
+    "id": "EX1_096",
+    "revision": "4944-r1",
+    "name": "战利品贮藏者",
+    "class": "Neutral",
+    "kind": "Minion",
+    "cost": 2,
+    "attack": 2,
+    "health": 1,
+    "durability": 0,
+    "collectible": true,
+    "keywords": [],
+    "effects": [],
+    "deathrattle": [
+      {
+        "op": "Draw",
+        "count": 1
+      }
+    ],
+    "rarity": "Common"
+  },
+  {
+    "id": "EX1_556",
+    "revision": "4944-r1",
+    "name": "麦田傀儡",
+    "class": "Neutral",
+    "kind": "Minion",
+    "cost": 3,
+    "attack": 2,
+    "health": 3,
+    "durability": 0,
+    "collectible": true,
+    "keywords": [],
+    "effects": [],
+    "deathrattle": [
+      {
+        "op": "SummonToken",
+        "card": "skele21",
+        "count": 1
+      }
+    ],
+    "rarity": "Common"
+  },
+  {
+    "id": "skele21",
+    "revision": "4944-r1",
+    "name": "损坏的傀儡",
+    "class": "Neutral",
+    "kind": "Minion",
+    "cost": 1,
+    "attack": 2,
+    "health": 1,
+    "durability": 0,
+    "collectible": false,
+    "keywords": [],
+    "effects": [],
+    "rarity": "Common"
+  },
+  {
+    "id": "EX1_110",
+    "revision": "4944-r1",
+    "name": "凯恩·血蹄",
+    "class": "Neutral",
+    "kind": "Minion",
+    "cost": 6,
+    "attack": 4,
+    "health": 5,
+    "durability": 0,
+    "collectible": true,
+    "keywords": [],
+    "effects": [],
+    "deathrattle": [
+      {
+        "op": "SummonToken",
+        "card": "EX1_110t",
+        "count": 1
+      }
+    ],
+    "rarity": "Legendary"
+  },
+  {
+    "id": "EX1_110t",
+    "revision": "4944-r1",
+    "name": "贝恩·血蹄",
+    "class": "Neutral",
+    "kind": "Minion",
+    "cost": 4,
+    "attack": 4,
+    "health": 5,
+    "durability": 0,
+    "collectible": false,
+    "keywords": [],
+    "effects": [],
+    "rarity": "Legendary"
+  },
+  {
+    "id": "CS2_022",
+    "revision": "4944-r1",
+    "name": "变形术",
+    "class": "Mage",
+    "kind": "Spell",
+    "cost": 4,
+    "attack": 0,
+    "health": 0,
+    "durability": 0,
+    "collectible": true,
+    "keywords": [],
+    "effects": [
+      {
+        "op": "Transform",
+        "into": "CS2_tk1"
+      }
+    ],
+    "targeting": {
+      "kind": "Minion",
+      "requirement": "Required"
+    }
+  },
+  {
+    "id": "CS2_tk1",
+    "revision": "4944-r1",
+    "name": "绵羊",
+    "class": "Neutral",
+    "kind": "Minion",
+    "cost": 0,
+    "attack": 1,
+    "health": 1,
+    "durability": 0,
+    "collectible": false,
+    "keywords": [],
+    "effects": [],
+    "rarity": "Common"
+  },
+  {
+    "id": "EX1_016",
+    "revision": "4944-r1",
+    "name": "希尔瓦娜斯·风行者",
+    "class": "Neutral",
+    "kind": "Minion",
+    "cost": 6,
+    "attack": 5,
+    "health": 5,
+    "durability": 0,
+    "collectible": true,
+    "keywords": [],
+    "effects": [],
+    "deathrattle": [
+      {
+        "op": "TakeControl"
+      }
+    ],
+    "rarity": "Legendary"
+  },
+  {
+    "id": "NEW1_011",
+    "revision": "4944-r2",
+    "name": "库卡隆精英卫士",
+    "class": "Warrior",
+    "kind": "Minion",
+    "cost": 4,
+    "attack": 4,
+    "health": 3,
+    "durability": 0,
+    "collectible": true,
+    "rarity": "Common",
+    "keywords": [
+      "Charge"
+    ],
+    "effects": []
+  },
+  {
+    "id": "EX1_398",
+    "revision": "4944-r1",
+    "name": "阿拉希武器匠",
+    "class": "Warrior",
+    "kind": "Minion",
+    "cost": 4,
+    "attack": 3,
+    "health": 3,
+    "durability": 0,
+    "collectible": true,
+    "rarity": "Common",
+    "keywords": [],
+    "effects": [
+      {
+        "op": "EquipWeapon",
+        "card": "EX1_398t"
+      }
+    ]
+  },
+  {
+    "id": "EX1_398t",
+    "revision": "4944-r1",
+    "name": "战斧",
+    "class": "Warrior",
+    "kind": "Weapon",
+    "cost": 1,
+    "attack": 2,
+    "health": 0,
+    "durability": 2,
+    "collectible": false,
+    "keywords": [],
+    "effects": []
+  },
+  {
+    "id": "CS2_027",
+    "revision": "4944-r1",
+    "name": "镜像",
+    "class": "Mage",
+    "kind": "Spell",
+    "cost": 1,
+    "attack": 0,
+    "health": 0,
+    "durability": 0,
+    "rarity": "Common",
+    "collectible": true,
+    "keywords": [],
+    "effects": [
+      {
+        "op": "SummonToken",
+        "card": "CS2_mirror",
+        "count": 2
+      }
+    ]
+  },
+  {
+    "id": "CS2_mirror",
+    "revision": "4944-r1",
+    "name": "镜像",
+    "class": "Mage",
+    "kind": "Minion",
+    "cost": 0,
+    "attack": 0,
+    "health": 2,
+    "durability": 0,
+    "rarity": "Common",
+    "collectible": false,
+    "keywords": [
+      "Taunt"
+    ],
+    "effects": []
+  },
+  {
+    "id": "CS2_108",
+    "revision": "4944-r1",
+    "name": "斩杀",
+    "class": "Warrior",
+    "kind": "Spell",
+    "cost": 1,
+    "attack": 0,
+    "health": 0,
+    "durability": 0,
+    "rarity": "Free",
+    "collectible": true,
+    "keywords": [],
+    "effects": [
+      {
+        "op": "DestroyDamagedEnemyMinion"
+      }
+    ],
+    "targeting": {
+      "kind": "Minion",
+      "requirement": "Required"
+    }
+  },
+  {
+    "id": "NEW1_012",
+    "revision": "4944-r1",
+    "name": "法力浮龙",
+    "class": "Mage",
+    "kind": "Minion",
+    "cost": 1,
+    "attack": 1,
+    "health": 3,
+    "durability": 0,
+    "collectible": true,
+    "rarity": "Common",
+    "keywords": [],
+    "effects": [],
+    "spell_cast_attack": 1
+  },
+  {
+    "id": "EX1_608",
+    "revision": "4944-r1",
+    "name": "巫师学徒",
+    "class": "Mage",
+    "kind": "Minion",
+    "cost": 2,
+    "attack": 3,
+    "health": 2,
+    "durability": 0,
+    "collectible": true,
+    "rarity": "Common",
+    "keywords": [],
+    "effects": [],
+    "spell_cost_discount": 1
+  },
+  {
+    "id": "CS2_033",
+    "revision": "4944-r1",
+    "name": "水元素",
+    "class": "Mage",
+    "kind": "Minion",
+    "cost": 4,
+    "attack": 3,
+    "health": 6,
+    "durability": 0,
+    "collectible": true,
+    "rarity": "Common",
+    "keywords": [
+      "FreezeOnDamage"
+    ],
+    "effects": []
+  },
+  {
+    "id": "EX1_279",
+    "revision": "4944-r1",
+    "name": "炎爆术",
+    "class": "Mage",
+    "kind": "Spell",
+    "cost": 10,
+    "attack": 0,
+    "health": 0,
+    "durability": 0,
+    "collectible": true,
+    "rarity": "Epic",
+    "keywords": [],
+    "effects": [
+      {
+        "op": "Damage",
+        "amount": 10,
+        "target": "Chosen"
+      }
+    ]
+  },
+  {
+    "id": "CS2_112",
+    "revision": "4944-r1",
+    "name": "奥金斧",
+    "class": "Warrior",
+    "kind": "Weapon",
+    "cost": 5,
+    "attack": 5,
+    "health": 0,
+    "durability": 2,
+    "collectible": true,
+    "rarity": "Common",
+    "keywords": [],
+    "effects": []
+  },
+  {
+    "id": "CS2_114",
+    "revision": "4944-r1",
+    "name": "顺劈斩",
+    "class": "Warrior",
+    "kind": "Spell",
+    "cost": 2,
+    "attack": 0,
+    "health": 0,
+    "durability": 0,
+    "collectible": true,
+    "rarity": "Common",
+    "keywords": [],
+    "effects": [
+      {
+        "op": "DamageRandomEnemyMinions",
+        "amount": 2,
+        "count": 2
+      }
+    ]
+  },
+  {
+    "id": "EX1_392",
+    "revision": "4944-r1",
+    "name": "战斗怒火",
+    "class": "Warrior",
+    "kind": "Spell",
+    "cost": 2,
+    "attack": 0,
+    "health": 0,
+    "durability": 0,
+    "collectible": true,
+    "rarity": "Common",
+    "keywords": [],
+    "effects": [
+      {
+        "op": "DrawForDamagedFriendlyCharacters"
+      }
+    ]
+  },
+  {
+    "id": "EX1_402",
+    "revision": "4944-r1",
+    "name": "铸甲师",
+    "class": "Warrior",
+    "kind": "Minion",
+    "cost": 2,
+    "attack": 1,
+    "health": 4,
+    "durability": 0,
+    "collectible": true,
+    "rarity": "Rare",
+    "keywords": [],
+    "effects": [],
+    "friendly_minion_damage_armor": 1
+  },
+  {
+    "id": "EX1_604",
+    "revision": "4944-r1",
+    "name": "暴乱狂战士",
+    "class": "Warrior",
+    "kind": "Minion",
+    "cost": 3,
+    "attack": 2,
+    "health": 4,
+    "durability": 0,
+    "collectible": true,
+    "rarity": "Rare",
+    "keywords": [],
+    "effects": [],
+    "minion_damage_attack": 1
+  },
+  {
+    "id": "EX1_410",
+    "revision": "4944-r1",
+    "name": "盾牌猛击",
+    "class": "Warrior",
+    "kind": "Spell",
+    "cost": 1,
+    "attack": 0,
+    "health": 0,
+    "durability": 0,
+    "collectible": true,
+    "rarity": "Epic",
+    "keywords": [],
+    "effects": [
+      {
+        "op": "DamageEqualToArmor"
+      }
+    ],
+    "targeting": {
+      "kind": "Minion",
+      "requirement": "Required"
+    }
+  },
+  {
+    "id": "EX1_408",
+    "revision": "4944-r1",
+    "name": "致死打击",
+    "class": "Warrior",
+    "kind": "Spell",
+    "cost": 4,
+    "attack": 0,
+    "health": 0,
+    "durability": 0,
+    "collectible": true,
+    "rarity": "Rare",
+    "keywords": [],
+    "effects": [
+      {
+        "op": "DamageByHeroHealth",
+        "threshold": 12,
+        "amount": 4,
+        "low_health_amount": 6
+      }
+    ],
+    "targeting": {
+      "kind": "Character",
+      "requirement": "Required"
+    }
+  }
+]

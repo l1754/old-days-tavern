@@ -1,0 +1,26 @@
+{
+  "recorded_date": "2026-10-16",
+  "environment": "Windows 11 x64, Rust 1.99.0 GNU/LLD, Cargo release; local machine",
+  "command": "simulator bench 100 512 classic-4944-expanded-v1",
+  "baseline_wins": 39,
+  "decision_max_us": 14211,
+  "decision_mean_us": 4781,
+  "draws": 0,
+  "elapsed_ms": 22510,
+  "expanded_nodes": 1456976,
+  "fallback_decisions": 100,
+  "games": 100,
+  "max_nodes_per_decision": 512,
+  "method": "alternating seats and classes; observation-only guesses; heuristic baseline; timing excludes IPC/display delay",
+  "release": {
+    "content_digest": "sha256:2311fc2bd6b75843c686e8a2f7fc2f1ed7be01af6c267f2b10e8baa192357210",
+    "release_id": "classic-4944-expanded-v1",
+    "rng_version": "splitmix64-v1",
+    "ruleset_id": "classic-slice-rules-v1"
+  },
+  "search_config": {"beam": 6, "depth": 3, "node_budget": 512, "samples": 3},
+  "search_decisions": 4680,
+  "search_wins": 61,
+  "seed_start": 0,
+  "total_actions": 8933
+}

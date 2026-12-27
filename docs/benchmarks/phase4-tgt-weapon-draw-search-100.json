@@ -1,0 +1,28 @@
+{
+  "baseline_wins": 37,
+  "decision_max_us": 13772,
+  "decision_mean_us": 4048,
+  "draws": 0,
+  "elapsed_ms": 19807,
+  "expanded_nodes": 1378266,
+  "fallback_decisions": 100,
+  "games": 100,
+  "max_nodes_per_decision": 512,
+  "method": "alternating seats and classes; observation-only guesses; heuristic baseline; timing excludes IPC/display delay",
+  "release": {
+    "content_digest": "sha256:24514951a01bb83edb92106da4905ffa525a31234aec4061ae8f943b235a0628",
+    "release_id": "tgt-9786-weapon-draw-v1",
+    "rng_version": "splitmix64-v1",
+    "ruleset_id": "tgt-slice-rules-v7"
+  },
+  "search_config": {
+    "beam": 6,
+    "depth": 3,
+    "node_budget": 512,
+    "samples": 3
+  },
+  "search_decisions": 4861,
+  "search_wins": 63,
+  "seed_start": 0,
+  "total_actions": 9388
+}

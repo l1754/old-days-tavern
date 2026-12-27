@@ -1,0 +1,28 @@
+{
+  "baseline_wins": 35,
+  "decision_max_us": 32670,
+  "decision_mean_us": 7722,
+  "draws": 0,
+  "elapsed_ms": 33716,
+  "expanded_nodes": 1236586,
+  "fallback_decisions": 100,
+  "games": 100,
+  "max_nodes_per_decision": 512,
+  "method": "alternating seats and classes; observation-only guesses; heuristic baseline; timing excludes IPC/display delay",
+  "release": {
+    "content_digest": "sha256:dc4c59a923e648e322532dcc44804a04e8fed6c96d75a1ae68bf7df095d54a00",
+    "release_id": "tgt-9786-spell-trigger-v1",
+    "rng_version": "splitmix64-v1",
+    "ruleset_id": "tgt-slice-rules-v21"
+  },
+  "search_config": {
+    "beam": 6,
+    "depth": 3,
+    "node_budget": 512,
+    "samples": 3
+  },
+  "search_decisions": 4339,
+  "search_wins": 65,
+  "seed_start": 0,
+  "total_actions": 8338
+}

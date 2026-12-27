@@ -1,0 +1,446 @@
+{
+  "active_player": "One",
+  "death_log": [
+    {
+      "card": "EX1_341",
+      "owner": "Two",
+      "turn": 4
+    },
+    {
+      "card": "NEW1_029",
+      "owner": "One",
+      "turn": 9
+    },
+    {
+      "card": "CS2_227",
+      "owner": "One",
+      "turn": 11
+    },
+    {
+      "card": "EX1_335",
+      "owner": "Two",
+      "turn": 12
+    },
+    {
+      "card": "EX1_tk9",
+      "owner": "One",
+      "turn": 14
+    },
+    {
+      "card": "EX1_623",
+      "owner": "Two",
+      "turn": 14
+    },
+    {
+      "card": "EX1_tk9",
+      "owner": "One",
+      "turn": 14
+    },
+    {
+      "card": "EX1_tk9",
+      "owner": "One",
+      "turn": 14
+    },
+    {
+      "card": "EX1_160t",
+      "owner": "One",
+      "turn": 17
+    },
+    {
+      "card": "tt_004",
+      "owner": "One",
+      "turn": 17
+    },
+    {
+      "card": "EX1_573t",
+      "owner": "One",
+      "turn": 21
+    },
+    {
+      "card": "EX1_573t",
+      "owner": "One",
+      "turn": 21
+    },
+    {
+      "card": "EX1_591",
+      "owner": "Two",
+      "turn": 22
+    },
+    {
+      "card": "EX1_080",
+      "owner": "One",
+      "turn": 23
+    },
+    {
+      "card": "CS2_235",
+      "owner": "Two",
+      "turn": 24
+    },
+    {
+      "card": "NEW1_008",
+      "owner": "Two",
+      "turn": 24
+    }
+  ],
+  "died_this_game": [
+    "CS2_227",
+    "CS2_235",
+    "EX1_080",
+    "EX1_160t",
+    "EX1_335",
+    "EX1_341",
+    "EX1_573t",
+    "EX1_591",
+    "EX1_623",
+    "EX1_tk9",
+    "NEW1_008",
+    "NEW1_029",
+    "tt_004"
+  ],
+  "hand": [
+    {
+      "card_id": "EX1_173",
+      "cost": 6,
+      "handle": 7,
+      "name": "\u661f\u706b\u672f"
+    },
+    {
+      "card_id": "EX1_158",
+      "cost": 4,
+      "handle": 25,
+      "name": "\u4e1b\u6797\u4e4b\u9b42"
+    },
+    {
+      "card_id": "PRO_001",
+      "cost": 5,
+      "handle": 37,
+      "name": "\u7cbe\u82f1\u725b\u5934\u4eba\u914b\u957f"
+    }
+  ],
+  "legal_actions": [
+    {
+      "action": {
+        "type": "Concede"
+      },
+      "action_id": 0
+    },
+    {
+      "action": {
+        "card": 7,
+        "position": null,
+        "target": {
+          "Hero": "One"
+        },
+        "type": "PlayCard"
+      },
+      "action_id": 1
+    },
+    {
+      "action": {
+        "card": 7,
+        "position": null,
+        "target": {
+          "Hero": "Two"
+        },
+        "type": "PlayCard"
+      },
+      "action_id": 2
+    },
+    {
+      "action": {
+        "card": 7,
+        "position": null,
+        "target": {
+          "Minion": 26
+        },
+        "type": "PlayCard"
+      },
+      "action_id": 3
+    },
+    {
+      "action": {
+        "card": 7,
+        "position": null,
+        "target": {
+          "Minion": 32
+        },
+        "type": "PlayCard"
+      },
+      "action_id": 4
+    },
+    {
+      "action": {
+        "card": 7,
+        "position": null,
+        "target": {
+          "Minion": 24
+        },
+        "type": "PlayCard"
+      },
+      "action_id": 5
+    },
+    {
+      "action": {
+        "card": 7,
+        "position": null,
+        "target": {
+          "Minion": 36
+        },
+        "type": "PlayCard"
+      },
+      "action_id": 6
+    },
+    {
+      "action": {
+        "card": 25,
+        "position": null,
+        "target": null,
+        "type": "PlayCard"
+      },
+      "action_id": 7
+    },
+    {
+      "action": {
+        "card": 37,
+        "position": 0,
+        "target": null,
+        "type": "PlayCard"
+      },
+      "action_id": 8
+    },
+    {
+      "action": {
+        "card": 37,
+        "position": 1,
+        "target": null,
+        "type": "PlayCard"
+      },
+      "action_id": 9
+    },
+    {
+      "action": {
+        "card": 37,
+        "position": 2,
+        "target": null,
+        "type": "PlayCard"
+      },
+      "action_id": 10
+    },
+    {
+      "action": {
+        "card": 37,
+        "position": 3,
+        "target": null,
+        "type": "PlayCard"
+      },
+      "action_id": 11
+    },
+    {
+      "action": {
+        "target": null,
+        "type": "UseHeroPower"
+      },
+      "action_id": 12
+    },
+    {
+      "action": {
+        "attacker": {
+          "Minion": 26
+        },
+        "defender": {
+          "Minion": 36
+        },
+        "type": "Attack"
+      },
+      "action_id": 13
+    },
+    {
+      "action": {
+        "attacker": {
+          "Minion": 32
+        },
+        "defender": {
+          "Minion": 36
+        },
+        "type": "Attack"
+      },
+      "action_id": 14
+    },
+    {
+      "action": {
+        "attacker": {
+          "Minion": 24
+        },
+        "defender": {
+          "Minion": 36
+        },
+        "type": "Attack"
+      },
+      "action_id": 15
+    },
+    {
+      "action": {
+        "type": "EndTurn"
+      },
+      "action_id": 16
+    }
+  ],
+  "minions_died_this_turn": 0,
+  "outcome": null,
+  "phase": "Playing",
+  "players": [
+    {
+      "armor": 0,
+      "board": [
+        {
+          "attack": 4,
+          "attacks_used": 0,
+          "can_attack": true,
+          "card_id": "EX1_572",
+          "divine_shield": false,
+          "elusive": false,
+          "frozen": false,
+          "handle": 26,
+          "health": 10,
+          "marked_attack_bonus": 0,
+          "marked_attack_reduction": 0,
+          "marked_health_bonus": 0,
+          "marked_health_reduction": 0,
+          "max_health": 12,
+          "name": "\u4f0a\u745f\u62c9",
+          "play_order": 18,
+          "poisonous": false,
+          "silenced": false,
+          "spell_damage": 0,
+          "stealth": false,
+          "summoned_this_turn": false,
+          "summoning_sick": false,
+          "taunt": false,
+          "windfury": false
+        },
+        {
+          "attack": 7,
+          "attacks_used": 0,
+          "can_attack": true,
+          "card_id": "EX1_616",
+          "divine_shield": false,
+          "elusive": false,
+          "frozen": false,
+          "handle": 32,
+          "health": 7,
+          "marked_attack_bonus": 5,
+          "marked_attack_reduction": 0,
+          "marked_health_bonus": 5,
+          "marked_health_reduction": 0,
+          "max_health": 7,
+          "name": "\u6cd5\u529b\u6028\u9b42",
+          "nightmare_casters": [
+            "One"
+          ],
+          "play_order": 19,
+          "poisonous": false,
+          "silenced": true,
+          "spell_damage": 0,
+          "stealth": false,
+          "summoned_this_turn": false,
+          "summoning_sick": false,
+          "taunt": false,
+          "windfury": false
+        },
+        {
+          "attack": 5,
+          "attacks_used": 0,
+          "can_attack": true,
+          "card_id": "EX1_573",
+          "divine_shield": false,
+          "elusive": false,
+          "frozen": false,
+          "handle": 24,
+          "health": 2,
+          "marked_attack_bonus": 0,
+          "marked_attack_reduction": 0,
+          "marked_health_bonus": 0,
+          "marked_health_reduction": 0,
+          "max_health": 8,
+          "name": "\u585e\u7eb3\u7559\u65af",
+          "play_order": 12,
+          "poisonous": false,
+          "silenced": false,
+          "spell_damage": 0,
+          "stealth": false,
+          "summoned_this_turn": false,
+          "summoning_sick": false,
+          "taunt": false,
+          "windfury": false
+        }
+      ],
+      "class": "Druid",
+      "deck_count": 11,
+      "fatigue": 0,
+      "frozen": false,
+      "hand_count": 3,
+      "health": 17,
+      "hero_attacks_used": 0,
+      "hero_power_card_id": "CS2_017",
+      "mana": 10,
+      "max_mana": 10,
+      "power_used": false,
+      "spell_damage": 0,
+      "weapon": null
+    },
+    {
+      "armor": 0,
+      "board": [
+        {
+          "attack": 4,
+          "attacks_used": 0,
+          "can_attack": false,
+          "card_id": "EX1_166",
+          "divine_shield": false,
+          "elusive": false,
+          "frozen": false,
+          "granted_taunt": true,
+          "handle": 36,
+          "health": 6,
+          "marked_attack_bonus": 2,
+          "marked_attack_reduction": 0,
+          "marked_health_bonus": 2,
+          "marked_health_reduction": 0,
+          "max_health": 6,
+          "name": "\u4e1b\u6797\u5b88\u62a4\u8005",
+          "play_order": 20,
+          "poisonous": false,
+          "silenced": false,
+          "spell_damage": 0,
+          "stealth": false,
+          "summoned_this_turn": false,
+          "summoning_sick": false,
+          "taunt": true,
+          "windfury": false
+        }
+      ],
+      "class": "Priest",
+      "deck_count": 10,
+      "fatigue": 0,
+      "frozen": false,
+      "hand_count": 2,
+      "health": 14,
+      "hero_attacks_used": 0,
+      "hero_power_card_id": "CS1h_001",
+      "mana": 0,
+      "max_mana": 10,
+      "power_used": false,
+      "spell_damage": 0,
+      "weapon": null
+    }
+  ],
+  "release": {
+    "content_digest": "sha256:9252b2b848cc3e38ffb01dc7d9d0d2c932f3e11c48437149d4a91d9a670cd3aa",
+    "release_id": "classic-4944-classes-v45",
+    "rng_version": "splitmix64-v1",
+    "ruleset_id": "classic-slice-rules-v107"
+  },
+  "revision": "100",
+  "turn": 26,
+  "viewer": "One"
+}

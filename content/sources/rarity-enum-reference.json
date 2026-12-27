@@ -1,0 +1,18 @@
+{
+  "source_url": "https://raw.githubusercontent.com/HearthSim/python-hearthstone/29888a04a6135c04883552aa57978c2eb9ff6166/hearthstone/enums.py",
+  "commit": "29888a04a6135c04883552aa57978c2eb9ff6166",
+  "date": "2016-12-21T00:21:25Z",
+  "sha256": "bf4635e89d633727a9b2ed1d289cd00e1161ae50d6d30d36dd11c424fa5b9374",
+  "rarity_enum": {
+    "INVALID": 0,
+    "COMMON": 1,
+    "FREE": 2,
+    "RARE": 3,
+    "EPIC": 4,
+    "LEGENDARY": 5
+  },
+  "purpose": "Enum mapping only. This source postdates TGT; historical card rarity is independently cross-checked against fixed 4944 JSON and target-era XML.",
+  "archive": "hearthstone-enums-20161221.py",
+  "license_archive": "python-hearthstone-LICENSE.md",
+  "license_sha256": "8fd54fb1d9484de69b15a7fdc87295cb7b377ff0efa0a7f63db05743a2ffdc7e"
+}

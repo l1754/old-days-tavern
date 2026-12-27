@@ -1,0 +1,500 @@
+{
+  "schema": 1,
+  "release": "naxx-6284-classes-v2",
+  "parent": "naxx-6284-classes-v1",
+  "sha256": {
+    "cards": "4dc74af703df787f3824fb9934bdeb2309324a7cc9c8c6fa4735e5deb8b5f251",
+    "releases": "35bae0d9c940cf03f4d0b8173e58f0d97bdd47000c597bb4881aa59a39ff181e"
+  },
+  "patch": "6284",
+  "ruleset": "naxx-6284-rules-v2",
+  "rng": "splitmix64-v1",
+  "corrections": [],
+  "text_review": {},
+  "matrix": [
+    {
+      "class": "Mage"
+    },
+    {
+      "class": "Warrior"
+    },
+    {
+      "class": "Druid"
+    },
+    {
+      "class": "Hunter"
+    },
+    {
+      "class": "Paladin"
+    },
+    {
+      "class": "Priest"
+    },
+    {
+      "class": "Warlock"
+    },
+    {
+      "class": "Shaman"
+    },
+    {
+      "class": "Rogue"
+    }
+  ],
+  "checkpoints": [
+    {
+      "classes": [
+        "Mage",
+        "Warrior"
+      ],
+      "seed": 62841,
+      "after": 13,
+      "resume": 12
+    },
+    {
+      "classes": [
+        "Warrior",
+        "Druid"
+      ],
+      "seed": 62842,
+      "after": 13,
+      "resume": 12
+    },
+    {
+      "classes": [
+        "Druid",
+        "Hunter"
+      ],
+      "seed": 62843,
+      "after": 13,
+      "resume": 12
+    },
+    {
+      "classes": [
+        "Hunter",
+        "Paladin"
+      ],
+      "seed": 62844,
+      "after": 13,
+      "resume": 12
+    },
+    {
+      "classes": [
+        "Paladin",
+        "Priest"
+      ],
+      "seed": 62845,
+      "after": 13,
+      "resume": 12
+    },
+    {
+      "classes": [
+        "Priest",
+        "Warlock"
+      ],
+      "seed": 62846,
+      "after": 13,
+      "resume": 12
+    },
+    {
+      "classes": [
+        "Warlock",
+        "Shaman"
+      ],
+      "seed": 62847,
+      "after": 13,
+      "resume": 12
+    },
+    {
+      "classes": [
+        "Shaman",
+        "Rogue"
+      ],
+      "seed": 62848,
+      "after": 13,
+      "resume": 12
+    },
+    {
+      "classes": [
+        "Rogue",
+        "Mage"
+      ],
+      "seed": 62849,
+      "after": 13,
+      "resume": 12
+    }
+  ],
+  "changes": [
+    {
+      "id": "FP1_001",
+      "kind": "reuse",
+      "behavior": {
+        "deathrattle": [
+          {
+            "op": "Heal",
+            "amount": 5,
+            "target": "OpposingHero"
+          }
+        ]
+      },
+      "tests": [
+        "expansion_tests::drawbacks"
+      ]
+    },
+    {
+      "id": "FP1_003",
+      "kind": "new",
+      "behavior": {
+        "effects": [
+          {
+            "op": "CopySelfAtTurnEnd"
+          }
+        ]
+      },
+      "tests": [
+        "expansion_tests::echo"
+      ]
+    },
+    {
+      "id": "FP1_004",
+      "kind": "new",
+      "behavior": {
+        "deathrattle": [
+          {
+            "op": "PutSecretFromDeck"
+          }
+        ]
+      },
+      "tests": [
+        "expansion_tests::scientist"
+      ]
+    },
+    {
+      "id": "FP1_005",
+      "kind": "new",
+      "behavior": {
+        "keywords": [
+          "Stealth"
+        ],
+        "start_of_turn": [
+          {
+            "op": "GrowSelf"
+          }
+        ]
+      },
+      "tests": [
+        "expansion_tests::turn_bodies"
+      ]
+    },
+    {
+      "id": "FP1_009",
+      "kind": "reuse",
+      "behavior": {
+        "deathrattle": [
+          {
+            "op": "OpponentSummonsFromDeck"
+          }
+        ],
+        "keywords": [
+          "Taunt"
+        ]
+      },
+      "tests": [
+        "expansion_tests::drawbacks"
+      ]
+    },
+    {
+      "id": "FP1_011",
+      "kind": "new",
+      "behavior": {
+        "deathrattle": [
+          {
+            "op": "CreateRandomBeast"
+          }
+        ]
+      },
+      "tests": [
+        "expansion_tests::beast"
+      ]
+    },
+    {
+      "id": "FP1_013",
+      "kind": "reuse",
+      "behavior": {
+        "end_of_turn": [
+          {
+            "op": "SummonMinionsDiedThisTurn"
+          }
+        ]
+      },
+      "tests": [
+        "expansion_tests::return_dead"
+      ]
+    },
+    {
+      "id": "FP1_014",
+      "kind": "reuse",
+      "behavior": {
+        "deathrattle": [
+          {
+            "op": "SummonTokenIfDied",
+            "card": "FP1_014t",
+            "count": 1,
+            "requires": "FP1_015"
+          }
+        ]
+      },
+      "tests": [
+        "expansion_tests::pair"
+      ]
+    },
+    {
+      "id": "FP1_015",
+      "kind": "reuse",
+      "behavior": {
+        "deathrattle": [
+          {
+            "op": "SummonTokenIfDied",
+            "card": "FP1_014t",
+            "count": 1,
+            "requires": "FP1_014"
+          }
+        ]
+      },
+      "tests": [
+        "expansion_tests::pair"
+      ]
+    },
+    {
+      "id": "FP1_014t",
+      "kind": "plain",
+      "behavior": {},
+      "tests": [
+        "expansion_tests::pair"
+      ]
+    },
+    {
+      "id": "FP1_016",
+      "kind": "new",
+      "behavior": {
+        "effects": [
+          {
+            "op": "SilenceOtherFriends"
+          }
+        ]
+      },
+      "tests": [
+        "expansion_tests::silence_others"
+      ]
+    },
+    {
+      "id": "FP1_017",
+      "kind": "new",
+      "behavior": {
+        "effects": [
+          {
+            "op": "BattlecryTax"
+          }
+        ]
+      },
+      "tests": [
+        "expansion_tests::costs"
+      ]
+    },
+    {
+      "id": "FP1_018",
+      "kind": "new",
+      "behavior": {
+        "secret": {
+          "trigger": "CopyDeadMinion"
+        }
+      },
+      "tests": [
+        "expansion_tests::secret_death"
+      ]
+    },
+    {
+      "id": "FP1_019",
+      "kind": "new",
+      "behavior": {
+        "effects": [
+          {
+            "op": "ReplaceBoards",
+            "card": "FP1_019t"
+          }
+        ]
+      },
+      "tests": [
+        "expansion_tests::seeds"
+      ]
+    },
+    {
+      "id": "FP1_019t",
+      "kind": "plain",
+      "behavior": {},
+      "tests": [
+        "expansion_tests::seeds"
+      ]
+    },
+    {
+      "id": "FP1_020",
+      "kind": "new",
+      "behavior": {
+        "secret": {
+          "trigger": "BuffSurvivor"
+        }
+      },
+      "tests": [
+        "expansion_tests::secret_death"
+      ]
+    },
+    {
+      "id": "FP1_021",
+      "kind": "reuse",
+      "behavior": {
+        "deathrattle": [
+          {
+            "op": "DamageMinions",
+            "amount": 1,
+            "scope": "All"
+          }
+        ]
+      },
+      "tests": [
+        "expansion_tests::weapon"
+      ]
+    },
+    {
+      "id": "FP1_022",
+      "kind": "new",
+      "behavior": {
+        "deathrattle": [
+          {
+            "op": "SummonHandDemon"
+          }
+        ]
+      },
+      "tests": [
+        "expansion_tests::from_hand"
+      ]
+    },
+    {
+      "id": "FP1_023",
+      "kind": "reuse",
+      "behavior": {
+        "deathrattle": [
+          {
+            "op": "BuffRandomFriendlyMinion",
+            "attack": 0,
+            "health": 3
+          }
+        ]
+      },
+      "tests": [
+        "expansion_tests::friends"
+      ]
+    },
+    {
+      "id": "FP1_025",
+      "kind": "new",
+      "behavior": {
+        "effects": [
+          {
+            "op": "Reincarnate"
+          }
+        ],
+        "targeting": {
+          "kind": "Minion",
+          "requirement": "Required"
+        }
+      },
+      "tests": [
+        "expansion_tests::rebirth"
+      ]
+    },
+    {
+      "id": "FP1_026",
+      "kind": "new",
+      "behavior": {
+        "deathrattle": [
+          {
+            "op": "ReturnRandomFriend"
+          }
+        ]
+      },
+      "tests": [
+        "expansion_tests::friends"
+      ]
+    },
+    {
+      "id": "FP1_027",
+      "kind": "new",
+      "behavior": {
+        "start_of_turn": [
+          {
+            "op": "RestoreSelf"
+          }
+        ]
+      },
+      "tests": [
+        "expansion_tests::turn_bodies"
+      ]
+    },
+    {
+      "id": "FP1_028",
+      "kind": "new",
+      "behavior": {
+        "effects": [
+          {
+            "op": "GrowOnDeathrattleSummon"
+          }
+        ]
+      },
+      "tests": [
+        "expansion_tests::rattles"
+      ]
+    },
+    {
+      "id": "FP1_029",
+      "kind": "reuse",
+      "behavior": {
+        "deathrattle": [
+          {
+            "op": "OpponentDraws",
+            "count": 1
+          }
+        ]
+      },
+      "tests": [
+        "expansion_tests::drawbacks"
+      ]
+    },
+    {
+      "id": "FP1_030",
+      "kind": "new",
+      "behavior": {
+        "effects": [
+          {
+            "op": "TaxNextTurnSpells"
+          }
+        ]
+      },
+      "tests": [
+        "expansion_tests::costs"
+      ]
+    },
+    {
+      "id": "FP1_031",
+      "kind": "new",
+      "behavior": {
+        "effects": [
+          {
+            "op": "DoubleDeathrattles"
+          }
+        ]
+      },
+      "tests": [
+        "expansion_tests::rattles"
+      ]
+    }
+  ]
+}

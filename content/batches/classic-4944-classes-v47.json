@@ -1,0 +1,104 @@
+{
+  "schema": 1,
+  "release": "classic-4944-classes-v47",
+  "parent": "classic-4944-classes-v46",
+  "sha256": {
+    "cards": "8265d04ac9cdacf1aaf2930c6db841fa95aee629400bd016cc027d72d08a5d2b",
+    "releases": "ca06a4dbe109bd8d3347f51619b21d1986b401733152e17f047a330daf886fea"
+  },
+  "patch": "4944",
+  "ruleset": "classic-slice-rules-v109",
+  "rng": "splitmix64-v1",
+  "legacy": true,
+  "corrections": [
+    {
+      "id": "CS2_050",
+      "field": "race",
+      "before": null,
+      "after": "Totem"
+    },
+    {
+      "id": "CS2_051",
+      "field": "race",
+      "before": null,
+      "after": "Totem"
+    },
+    {
+      "id": "CS2_052",
+      "field": "race",
+      "before": null,
+      "after": "Totem"
+    },
+    {
+      "id": "NEW1_009",
+      "field": "race",
+      "before": null,
+      "after": "Totem"
+    }
+  ],
+  "matrix": [
+    {
+      "class": "Mage"
+    },
+    {
+      "class": "Warrior"
+    },
+    {
+      "class": "Druid"
+    },
+    {
+      "class": "Hunter"
+    },
+    {
+      "class": "Paladin",
+      "extras": [
+        "CS2_087",
+        "CS2_093",
+        "EX1_363",
+        "EX1_619",
+        "EX1_366"
+      ]
+    },
+    {
+      "class": "Priest",
+      "extras": [
+        "CS2_004",
+        "CS2_234",
+        "EX1_622",
+        "EX1_339",
+        "CS1_112"
+      ]
+    },
+    {
+      "class": "Warlock",
+      "extras": [
+        "CS2_065",
+        "EX1_319",
+        "EX1_302",
+        "EX1_308",
+        "EX1_309"
+      ]
+    },
+    {
+      "class": "Shaman",
+      "extras": [
+        "CS2_045",
+        "EX1_245",
+        "EX1_238",
+        "EX1_248",
+        "EX1_258"
+      ]
+    }
+  ],
+  "checkpoints": [
+    {
+      "classes": [
+        "Shaman",
+        "Mage"
+      ],
+      "seed": 47,
+      "after": 2,
+      "resume": 6
+    }
+  ]
+}

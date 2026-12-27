@@ -1,0 +1,28 @@
+{
+  "baseline_wins": 48,
+  "decision_max_us": 14375,
+  "decision_mean_us": 3799,
+  "draws": 0,
+  "elapsed_ms": 15732,
+  "expanded_nodes": 1114734,
+  "fallback_decisions": 100,
+  "games": 100,
+  "max_nodes_per_decision": 512,
+  "method": "alternating seats and classes; observation-only guesses; heuristic baseline; timing excludes IPC/display delay",
+  "release": {
+    "content_digest": "sha256:09fb873d499341f52eaca3f7e2b936ab483df4a77cc1ca44f08646009c0cdb41",
+    "release_id": "classic-4944-weapon-draw-v1",
+    "rng_version": "splitmix64-v1",
+    "ruleset_id": "classic-slice-rules-v14"
+  },
+  "search_config": {
+    "beam": 6,
+    "depth": 3,
+    "node_budget": 512,
+    "samples": 3
+  },
+  "search_decisions": 4112,
+  "search_wins": 52,
+  "seed_start": 0,
+  "total_actions": 8169
+}

@@ -1,0 +1,23 @@
+{
+  "baseline_wins": 50,
+  "decision_max_us": 27969,
+  "decision_mean_us": 4961,
+  "draws": 0,
+  "elapsed_ms": 18279,
+  "expanded_nodes": 1023681,
+  "fallback_decisions": 100,
+  "games": 100,
+  "max_nodes_per_decision": 512,
+  "method": "alternating seats and classes; observation-only guesses; heuristic baseline; timing excludes IPC/display delay",
+  "release": {
+    "content_digest": "sha256:c5f719e01bb8e9e6406c6a6342756b54bc011043e25508909d8f4b9eecf5bb5c",
+    "release_id": "brm-8416-slice-v1",
+    "rng_version": "splitmix64-v1",
+    "ruleset_id": "brm-slice-rules-v1"
+  },
+  "search_config": { "beam": 6, "depth": 3, "node_budget": 512, "samples": 3 },
+  "search_decisions": 3661,
+  "search_wins": 50,
+  "seed_start": 0,
+  "total_actions": 7110
+}

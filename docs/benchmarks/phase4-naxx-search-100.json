@@ -1,0 +1,23 @@
+{
+  "baseline_wins": 46,
+  "decision_max_us": 29829,
+  "decision_mean_us": 5197,
+  "draws": 0,
+  "elapsed_ms": 23559,
+  "expanded_nodes": 1214218,
+  "fallback_decisions": 100,
+  "games": 100,
+  "max_nodes_per_decision": 512,
+  "method": "alternating seats and classes; observation-only guesses; heuristic baseline; timing excludes IPC/display delay",
+  "release": {
+    "content_digest": "sha256:72f4017b4352d061e02899e6355c42cf6643608a48786cfac35c956e9e279246",
+    "release_id": "naxx-6284-slice-v1",
+    "rng_version": "splitmix64-v1",
+    "ruleset_id": "naxx-slice-rules-v1"
+  },
+  "search_config": { "beam": 6, "depth": 3, "node_budget": 512, "samples": 3 },
+  "search_decisions": 4503,
+  "search_wins": 54,
+  "seed_start": 0,
+  "total_actions": 8926
+}

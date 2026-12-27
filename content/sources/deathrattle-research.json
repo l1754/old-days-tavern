@@ -1,0 +1,40 @@
+{
+  "checked_on": "2026-10-16",
+  "status": "research-only-not-runtime-rules",
+  "simulator_commit": "a2cc6bcbc9ca7a5c889fc0c6f676e41568beab8c",
+  "files": [
+    {
+      "url": "https://raw.githubusercontent.com/jleclanche/fireplace/a2cc6bcbc9ca7a5c889fc0c6f676e41568beab8c/fireplace/game.py",
+      "sha256": "ca40ca0309989d6f770ce0c442969dbd10dea91c73ef3fcf16571a632d8877a7",
+      "bytes": 9836
+    },
+    {
+      "url": "https://raw.githubusercontent.com/jleclanche/fireplace/a2cc6bcbc9ca7a5c889fc0c6f676e41568beab8c/fireplace/actions.py",
+      "sha256": "3e58961412f6feeeb6ca7d78104b843232ab0b6367cbd0f6c086303beb185d23",
+      "bytes": 20026
+    },
+    {
+      "url": "https://raw.githubusercontent.com/jleclanche/fireplace/a2cc6bcbc9ca7a5c889fc0c6f676e41568beab8c/fireplace/player.py",
+      "sha256": "b68856976e299fb09b7230fa22a2c7a9750ea1ae089336747ae653e6d231b884",
+      "bytes": 5247
+    },
+    {
+      "url": "https://raw.githubusercontent.com/jleclanche/fireplace/a2cc6bcbc9ca7a5c889fc0c6f676e41568beab8c/tests/test_mechanics.py",
+      "sha256": "2f8016c33292f4b0dadbdcc1af85ecc462e03165b3ec3ad17a441d916e9cfef5",
+      "bytes": 18478
+    },
+    {
+      "url": "https://raw.githubusercontent.com/jleclanche/fireplace/a2cc6bcbc9ca7a5c889fc0c6f676e41568beab8c/fireplace/cards/classic/neutral_common.py",
+      "sha256": "09a58a4c82b0d12c906bdee1d7b3a37b07bdc151e509ab6130a1b6b650df8f8a",
+      "bytes": 3646
+    }
+  ],
+  "report": {
+    "url": "https://github.com/HearthSim/hs-bugs/issues/29",
+    "api_url": "https://api.github.com/repos/HearthSim/hs-bugs/issues/29",
+    "created_at": "2015-08-23T04:14:31Z",
+    "updated_at": "2018-07-18T17:40:11Z",
+    "body_sha256": "f8f57a1e18a3bd2be43a741d0721a693b958ba5462e24f1bbe38dd0ba0851d0c",
+    "caveat": "Current issue body may have been edited after 2015; creation date does not pin its original text."
+  }
+}

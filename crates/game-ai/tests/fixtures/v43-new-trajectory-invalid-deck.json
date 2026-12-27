@@ -1,0 +1,3103 @@
+[
+  {
+    "action_prefix": [
+      {
+        "action": {
+          "cards": [],
+          "type": "Mulligan"
+        },
+        "actor": "One"
+      },
+      {
+        "action": {
+          "cards": [
+            3
+          ],
+          "type": "Mulligan"
+        },
+        "actor": "Two"
+      },
+      {
+        "action": {
+          "card": 2,
+          "position": 0,
+          "target": null,
+          "type": "PlayCard"
+        },
+        "actor": "One"
+      },
+      {
+        "action": {
+          "type": "EndTurn"
+        },
+        "actor": "One"
+      },
+      {
+        "action": {
+          "card": 6,
+          "position": null,
+          "target": null,
+          "type": "PlayCard"
+        },
+        "actor": "Two"
+      },
+      {
+        "action": {
+          "card": 5,
+          "position": null,
+          "target": null,
+          "type": "PlayCard"
+        },
+        "actor": "Two"
+      },
+      {
+        "action": {
+          "type": "EndTurn"
+        },
+        "actor": "Two"
+      },
+      {
+        "action": {
+          "card": 3,
+          "position": 0,
+          "target": null,
+          "type": "PlayCard"
+        },
+        "actor": "One"
+      },
+      {
+        "action": {
+          "attacker": {
+            "Minion": 2
+          },
+          "defender": {
+            "Hero": "Two"
+          },
+          "type": "Attack"
+        },
+        "actor": "One"
+      },
+      {
+        "action": {
+          "type": "EndTurn"
+        },
+        "actor": "One"
+      },
+      {
+        "action": {
+          "card": 2,
+          "position": null,
+          "target": {
+            "Minion": 9
+          },
+          "type": "PlayCard"
+        },
+        "actor": "Two"
+      },
+      {
+        "action": {
+          "card": 10,
+          "position": null,
+          "target": null,
+          "type": "PlayCard"
+        },
+        "actor": "Two"
+      },
+      {
+        "action": {
+          "card": 1,
+          "position": null,
+          "target": {
+            "Minion": 11
+          },
+          "type": "PlayCard"
+        },
+        "actor": "Two"
+      },
+      {
+        "action": {
+          "target": null,
+          "type": "UseHeroPower"
+        },
+        "actor": "Two"
+      },
+      {
+        "action": {
+          "card": 4,
+          "position": null,
+          "target": null,
+          "type": "PlayCard"
+        },
+        "actor": "Two"
+      },
+      {
+        "action": {
+          "type": "EndTurn"
+        },
+        "actor": "Two"
+      },
+      {
+        "action": {
+          "card": 7,
+          "position": 0,
+          "target": null,
+          "type": "PlayCard"
+        },
+        "actor": "One"
+      },
+      {
+        "action": {
+          "type": "EndTurn"
+        },
+        "actor": "One"
+      },
+      {
+        "action": {
+          "card": 13,
+          "position": 0,
+          "target": null,
+          "type": "PlayCard"
+        },
+        "actor": "Two"
+      },
+      {
+        "action": {
+          "attacker": {
+            "Minion": 11
+          },
+          "defender": {
+            "Hero": "One"
+          },
+          "type": "Attack"
+        },
+        "actor": "Two"
+      },
+      {
+        "action": {
+          "type": "EndTurn"
+        },
+        "actor": "Two"
+      },
+      {
+        "action": {
+          "card": 5,
+          "position": 0,
+          "target": null,
+          "type": "PlayCard"
+        },
+        "actor": "One"
+      },
+      {
+        "action": {
+          "type": "EndTurn"
+        },
+        "actor": "One"
+      },
+      {
+        "action": {
+          "target": null,
+          "type": "UseHeroPower"
+        },
+        "actor": "Two"
+      },
+      {
+        "action": {
+          "type": "EndTurn"
+        },
+        "actor": "Two"
+      },
+      {
+        "action": {
+          "attacker": {
+            "Minion": 5
+          },
+          "defender": {
+            "Hero": "Two"
+          },
+          "type": "Attack"
+        },
+        "actor": "One"
+      },
+      {
+        "action": {
+          "card": 4,
+          "position": 0,
+          "target": null,
+          "type": "PlayCard"
+        },
+        "actor": "One"
+      },
+      {
+        "action": {
+          "type": "EndTurn"
+        },
+        "actor": "One"
+      },
+      {
+        "action": {
+          "card": 17,
+          "position": null,
+          "target": {
+            "Minion": 16
+          },
+          "type": "PlayCard"
+        },
+        "actor": "Two"
+      },
+      {
+        "action": {
+          "type": "EndTurn"
+        },
+        "actor": "Two"
+      },
+      {
+        "action": {
+          "attacker": {
+            "Minion": 4
+          },
+          "defender": {
+            "Hero": "Two"
+          },
+          "type": "Attack"
+        },
+        "actor": "One"
+      },
+      {
+        "action": {
+          "target": {
+            "Hero": "Two"
+          },
+          "type": "UseHeroPower"
+        },
+        "actor": "One"
+      },
+      {
+        "action": {
+          "type": "EndTurn"
+        },
+        "actor": "One"
+      },
+      {
+        "action": {
+          "card": 18,
+          "position": null,
+          "target": null,
+          "type": "PlayCard"
+        },
+        "actor": "Two"
+      },
+      {
+        "action": {
+          "card": 19,
+          "position": 0,
+          "target": null,
+          "type": "PlayCard"
+        },
+        "actor": "Two"
+      },
+      {
+        "action": {
+          "type": "EndTurn"
+        },
+        "actor": "Two"
+      },
+      {
+        "action": {
+          "card": 12,
+          "position": null,
+          "target": {
+            "Minion": 13
+          },
+          "type": "PlayCard"
+        },
+        "actor": "One"
+      },
+      {
+        "action": {
+          "target": {
+            "Minion": 13
+          },
+          "type": "UseHeroPower"
+        },
+        "actor": "One"
+      },
+      {
+        "action": {
+          "attacker": {
+            "Minion": 4
+          },
+          "defender": {
+            "Hero": "Two"
+          },
+          "type": "Attack"
+        },
+        "actor": "One"
+      },
+      {
+        "action": {
+          "type": "EndTurn"
+        },
+        "actor": "One"
+      },
+      {
+        "action": {
+          "card": 8,
+          "position": null,
+          "target": null,
+          "type": "PlayCard"
+        },
+        "actor": "Two"
+      },
+      {
+        "action": {
+          "attacker": {
+            "Hero": "Two"
+          },
+          "defender": {
+            "Minion": 16
+          },
+          "type": "Attack"
+        },
+        "actor": "Two"
+      },
+      {
+        "action": {
+          "type": "EndTurn"
+        },
+        "actor": "Two"
+      },
+      {
+        "action": {
+          "card": 14,
+          "position": 0,
+          "target": null,
+          "type": "PlayCard"
+        },
+        "actor": "One"
+      },
+      {
+        "action": {
+          "target": {
+            "Hero": "Two"
+          },
+          "type": "UseHeroPower"
+        },
+        "actor": "One"
+      },
+      {
+        "action": {
+          "card": 10,
+          "position": 0,
+          "target": null,
+          "type": "PlayCard"
+        },
+        "actor": "One"
+      },
+      {
+        "action": {
+          "type": "EndTurn"
+        },
+        "actor": "One"
+      },
+      {
+        "action": {
+          "card": 24,
+          "position": 0,
+          "target": null,
+          "type": "PlayCard"
+        },
+        "actor": "Two"
+      },
+      {
+        "action": {
+          "attacker": {
+            "Hero": "Two"
+          },
+          "defender": {
+            "Minion": 22
+          },
+          "type": "Attack"
+        },
+        "actor": "Two"
+      },
+      {
+        "action": {
+          "target": null,
+          "type": "UseHeroPower"
+        },
+        "actor": "Two"
+      },
+      {
+        "action": {
+          "card": 21,
+          "position": null,
+          "target": null,
+          "type": "PlayCard"
+        },
+        "actor": "Two"
+      },
+      {
+        "action": {
+          "type": "EndTurn"
+        },
+        "actor": "Two"
+      },
+      {
+        "action": {
+          "card": 16,
+          "position": 0,
+          "target": null,
+          "type": "PlayCard"
+        },
+        "actor": "One"
+      },
+      {
+        "action": {
+          "type": "EndTurn"
+        },
+        "actor": "One"
+      },
+      {
+        "action": {
+          "card": 26,
+          "position": null,
+          "target": {
+            "Minion": 25
+          },
+          "type": "PlayCard"
+        },
+        "actor": "Two"
+      },
+      {
+        "action": {
+          "target": null,
+          "type": "UseHeroPower"
+        },
+        "actor": "Two"
+      },
+      {
+        "action": {
+          "card": 20,
+          "position": null,
+          "target": null,
+          "type": "PlayCard"
+        },
+        "actor": "Two"
+      },
+      {
+        "action": {
+          "type": "EndTurn"
+        },
+        "actor": "Two"
+      },
+      {
+        "action": {
+          "target": {
+            "Minion": 24
+          },
+          "type": "UseHeroPower"
+        },
+        "actor": "One"
+      },
+      {
+        "action": {
+          "card": 19,
+          "position": 1,
+          "target": null,
+          "type": "PlayCard"
+        },
+        "actor": "One"
+      },
+      {
+        "action": {
+          "card": 21,
+          "position": null,
+          "target": null,
+          "type": "PlayCard"
+        },
+        "actor": "One"
+      },
+      {
+        "action": {
+          "card": 18,
+          "position": null,
+          "target": null,
+          "type": "PlayCard"
+        },
+        "actor": "One"
+      }
+    ],
+    "classes": [
+      "Mage",
+      "Hunter"
+    ],
+    "config": {
+      "classes": [
+        "Mage",
+        "Hunter"
+      ],
+      "decks": [
+        [
+          "EX1_612",
+          "EX1_294",
+          "EX1_289",
+          "EX1_295",
+          "EX1_594",
+          "tt_010",
+          "CS2_022",
+          "CS2_032",
+          "NEW1_020",
+          "NEW1_026",
+          "EX1_055",
+          "EX1_298",
+          "EX1_102",
+          "EX1_557",
+          "NEW1_021",
+          "EX1_616",
+          "CS2_227",
+          "EX1_590",
+          "EX1_023",
+          "EX1_001",
+          "EX1_080",
+          "EX1_100",
+          "NEW1_029",
+          "EX1_572",
+          "EX1_083",
+          "PRO_001",
+          "NEW1_030",
+          "EX1_014",
+          "EX1_006",
+          "tt_004"
+        ],
+        [
+          "DS1_175",
+          "NEW1_031",
+          "EX1_538",
+          "EX1_539",
+          "DS1_070",
+          "EX1_537",
+          "EX1_531",
+          "CS2_237",
+          "DS1_178",
+          "CS2_084",
+          "EX1_549",
+          "DS1_188",
+          "DS1_184",
+          "EX1_609",
+          "EX1_610",
+          "EX1_554",
+          "EX1_611",
+          "EX1_544",
+          "EX1_536",
+          "EX1_533",
+          "EX1_080",
+          "EX1_100",
+          "NEW1_029",
+          "EX1_572",
+          "EX1_083",
+          "PRO_001",
+          "NEW1_030",
+          "EX1_014",
+          "EX1_006",
+          "tt_004"
+        ]
+      ],
+      "seed": "4"
+    },
+    "index": 38,
+    "nodes": 0,
+    "observation": {
+      "active_player": "One",
+      "death_log": [
+        {
+          "card": "EX1_001",
+          "owner": "One",
+          "turn": 3
+        },
+        {
+          "card": "NEW1_029",
+          "owner": "One",
+          "turn": 4
+        },
+        {
+          "card": "NEW1_033",
+          "owner": "Two",
+          "turn": 7
+        },
+        {
+          "card": "NEW1_021",
+          "owner": "One",
+          "turn": 7
+        },
+        {
+          "card": "CS2_237",
+          "owner": "Two",
+          "turn": 7
+        },
+        {
+          "card": "EX1_616",
+          "owner": "One",
+          "turn": 9
+        },
+        {
+          "card": "PRO_001",
+          "owner": "Two",
+          "turn": 13
+        },
+        {
+          "card": "CS2_227",
+          "owner": "One",
+          "turn": 14
+        },
+        {
+          "card": "EX1_590",
+          "owner": "One",
+          "turn": 16
+        },
+        {
+          "card": "DS1_070",
+          "owner": "Two",
+          "turn": 17
+        },
+        {
+          "card": "EX1_298",
+          "owner": "One",
+          "turn": 18
+        },
+        {
+          "card": "PRO_001at",
+          "owner": "Two",
+          "turn": 19
+        }
+      ],
+      "died_this_game": [
+        "CS2_227",
+        "CS2_237",
+        "DS1_070",
+        "EX1_001",
+        "EX1_298",
+        "EX1_590",
+        "EX1_616",
+        "NEW1_021",
+        "NEW1_029",
+        "NEW1_033",
+        "PRO_001",
+        "PRO_001at"
+      ],
+      "hand": [
+        {
+          "card_id": "EX1_594",
+          "cost": 3,
+          "handle": 1,
+          "name": "蒸发"
+        },
+        {
+          "card_id": "EX1_289",
+          "cost": 3,
+          "handle": 9,
+          "name": "寒冰护体"
+        },
+        {
+          "card_id": "CS2_032",
+          "cost": 7,
+          "handle": 11,
+          "name": "烈焰风暴"
+        },
+        {
+          "card_id": "tt_010",
+          "cost": 3,
+          "handle": 15,
+          "name": "扰咒术"
+        },
+        {
+          "card_id": "CS2_084",
+          "cost": 0,
+          "handle": 20,
+          "name": "猎人印记"
+        },
+        {
+          "card_id": "EX1_612",
+          "cost": 3,
+          "handle": 27,
+          "name": "肯瑞托法师"
+        }
+      ],
+      "legal_actions": [
+        {
+          "action": {
+            "type": "Concede"
+          },
+          "action_id": 0
+        },
+        {
+          "action": {
+            "card": 20,
+            "position": null,
+            "target": {
+              "Minion": 10
+            },
+            "type": "PlayCard"
+          },
+          "action_id": 1
+        },
+        {
+          "action": {
+            "card": 20,
+            "position": null,
+            "target": {
+              "Minion": 19
+            },
+            "type": "PlayCard"
+          },
+          "action_id": 2
+        },
+        {
+          "action": {
+            "card": 20,
+            "position": null,
+            "target": {
+              "Minion": 28
+            },
+            "type": "PlayCard"
+          },
+          "action_id": 3
+        },
+        {
+          "action": {
+            "card": 20,
+            "position": null,
+            "target": {
+              "Minion": 29
+            },
+            "type": "PlayCard"
+          },
+          "action_id": 4
+        },
+        {
+          "action": {
+            "card": 20,
+            "position": null,
+            "target": {
+              "Minion": 30
+            },
+            "type": "PlayCard"
+          },
+          "action_id": 5
+        },
+        {
+          "action": {
+            "card": 20,
+            "position": null,
+            "target": {
+              "Minion": 31
+            },
+            "type": "PlayCard"
+          },
+          "action_id": 6
+        },
+        {
+          "action": {
+            "card": 20,
+            "position": null,
+            "target": {
+              "Minion": 32
+            },
+            "type": "PlayCard"
+          },
+          "action_id": 7
+        },
+        {
+          "action": {
+            "card": 20,
+            "position": null,
+            "target": {
+              "Minion": 22
+            },
+            "type": "PlayCard"
+          },
+          "action_id": 8
+        },
+        {
+          "action": {
+            "card": 20,
+            "position": null,
+            "target": {
+              "Minion": 23
+            },
+            "type": "PlayCard"
+          },
+          "action_id": 9
+        },
+        {
+          "action": {
+            "card": 20,
+            "position": null,
+            "target": {
+              "Minion": 25
+            },
+            "type": "PlayCard"
+          },
+          "action_id": 10
+        },
+        {
+          "action": {
+            "card": 20,
+            "position": null,
+            "target": {
+              "Minion": 26
+            },
+            "type": "PlayCard"
+          },
+          "action_id": 11
+        },
+        {
+          "action": {
+            "type": "EndTurn"
+          },
+          "action_id": 12
+        }
+      ],
+      "minions_died_this_turn": 1,
+      "outcome": null,
+      "phase": "Playing",
+      "players": [
+        {
+          "armor": 0,
+          "board": [
+            {
+              "attack": 0,
+              "attacks_used": 0,
+              "can_attack": false,
+              "card_id": "EX1_100",
+              "divine_shield": false,
+              "elusive": false,
+              "frozen": false,
+              "handle": 10,
+              "health": 4,
+              "max_health": 4,
+              "name": "游学者周卓",
+              "play_order": 13,
+              "poisonous": false,
+              "silenced": false,
+              "spell_damage": 0,
+              "stealth": false,
+              "summoned_this_turn": false,
+              "summoning_sick": false,
+              "taunt": false,
+              "windfury": false
+            },
+            {
+              "attack": 5,
+              "attacks_used": 0,
+              "can_attack": false,
+              "card_id": "EX1_055",
+              "divine_shield": false,
+              "elusive": false,
+              "frozen": false,
+              "handle": 19,
+              "health": 3,
+              "max_health": 3,
+              "name": "魔瘾者",
+              "play_order": 22,
+              "poisonous": false,
+              "silenced": false,
+              "spell_damage": 0,
+              "stealth": false,
+              "summoned_this_turn": true,
+              "summoning_sick": true,
+              "taunt": false,
+              "temporary_attack_bonus": 4,
+              "windfury": false
+            },
+            {
+              "attack": 1,
+              "attacks_used": 0,
+              "can_attack": false,
+              "card_id": "PRO_001at",
+              "divine_shield": false,
+              "elusive": false,
+              "frozen": false,
+              "handle": 28,
+              "health": 1,
+              "max_health": 1,
+              "name": "鱼人",
+              "play_order": 23,
+              "poisonous": false,
+              "silenced": false,
+              "spell_damage": 0,
+              "stealth": false,
+              "summoned_this_turn": true,
+              "summoning_sick": true,
+              "taunt": false,
+              "windfury": false
+            },
+            {
+              "attack": 1,
+              "attacks_used": 0,
+              "can_attack": false,
+              "card_id": "PRO_001at",
+              "divine_shield": false,
+              "elusive": false,
+              "frozen": false,
+              "handle": 29,
+              "health": 1,
+              "max_health": 1,
+              "name": "鱼人",
+              "play_order": 24,
+              "poisonous": false,
+              "silenced": false,
+              "spell_damage": 0,
+              "stealth": false,
+              "summoned_this_turn": true,
+              "summoning_sick": true,
+              "taunt": false,
+              "windfury": false
+            },
+            {
+              "attack": 1,
+              "attacks_used": 0,
+              "can_attack": false,
+              "card_id": "PRO_001at",
+              "divine_shield": false,
+              "elusive": false,
+              "frozen": false,
+              "handle": 30,
+              "health": 1,
+              "max_health": 1,
+              "name": "鱼人",
+              "play_order": 25,
+              "poisonous": false,
+              "silenced": false,
+              "spell_damage": 0,
+              "stealth": false,
+              "summoned_this_turn": true,
+              "summoning_sick": true,
+              "taunt": false,
+              "windfury": false
+            },
+            {
+              "attack": 1,
+              "attacks_used": 0,
+              "can_attack": false,
+              "card_id": "PRO_001at",
+              "divine_shield": false,
+              "elusive": false,
+              "frozen": false,
+              "handle": 31,
+              "health": 1,
+              "max_health": 1,
+              "name": "鱼人",
+              "play_order": 26,
+              "poisonous": false,
+              "silenced": false,
+              "spell_damage": 0,
+              "stealth": false,
+              "summoned_this_turn": true,
+              "summoning_sick": true,
+              "taunt": false,
+              "windfury": false
+            },
+            {
+              "attack": 1,
+              "attacks_used": 0,
+              "can_attack": false,
+              "card_id": "PRO_001at",
+              "divine_shield": false,
+              "elusive": false,
+              "frozen": false,
+              "handle": 32,
+              "health": 1,
+              "max_health": 1,
+              "name": "鱼人",
+              "play_order": 27,
+              "poisonous": false,
+              "silenced": false,
+              "spell_damage": 0,
+              "stealth": false,
+              "summoned_this_turn": true,
+              "summoning_sick": true,
+              "taunt": false,
+              "windfury": false
+            }
+          ],
+          "class": "Mage",
+          "deck_count": 16,
+          "fatigue": 0,
+          "frozen": false,
+          "hand_count": 6,
+          "health": 18,
+          "hero_attacks_used": 0,
+          "mana": 0,
+          "max_mana": 10,
+          "minions_played_this_turn": 1,
+          "power_used": true,
+          "secrets": [
+            {
+              "card_id": "EX1_609",
+              "play_order": 28
+            }
+          ],
+          "spell_damage": 0,
+          "weapon": null
+        },
+        {
+          "armor": 0,
+          "board": [
+            {
+              "attack": 1,
+              "attacks_used": 0,
+              "can_attack": false,
+              "card_id": "PRO_001at",
+              "divine_shield": false,
+              "elusive": false,
+              "frozen": false,
+              "handle": 22,
+              "health": 1,
+              "max_health": 1,
+              "name": "鱼人",
+              "play_order": 17,
+              "poisonous": false,
+              "silenced": false,
+              "spell_damage": 0,
+              "stealth": false,
+              "summoned_this_turn": false,
+              "summoning_sick": false,
+              "taunt": false,
+              "windfury": false
+            },
+            {
+              "attack": 1,
+              "attacks_used": 0,
+              "can_attack": false,
+              "card_id": "PRO_001at",
+              "divine_shield": false,
+              "elusive": false,
+              "frozen": false,
+              "handle": 23,
+              "health": 1,
+              "max_health": 1,
+              "name": "鱼人",
+              "play_order": 18,
+              "poisonous": false,
+              "silenced": false,
+              "spell_damage": 0,
+              "stealth": false,
+              "summoned_this_turn": false,
+              "summoning_sick": false,
+              "taunt": false,
+              "windfury": false
+            },
+            {
+              "attack": 1,
+              "attacks_used": 0,
+              "can_attack": false,
+              "card_id": "PRO_001at",
+              "divine_shield": false,
+              "elusive": false,
+              "frozen": false,
+              "handle": 25,
+              "health": 1,
+              "max_health": 1,
+              "name": "鱼人",
+              "play_order": 20,
+              "poisonous": false,
+              "silenced": false,
+              "spell_damage": 0,
+              "stealth": false,
+              "summoned_this_turn": false,
+              "summoning_sick": false,
+              "taunt": false,
+              "windfury": false
+            },
+            {
+              "attack": 1,
+              "attacks_used": 0,
+              "can_attack": false,
+              "card_id": "PRO_001at",
+              "divine_shield": false,
+              "elusive": false,
+              "frozen": false,
+              "handle": 26,
+              "health": 1,
+              "max_health": 1,
+              "name": "鱼人",
+              "play_order": 21,
+              "poisonous": false,
+              "silenced": false,
+              "spell_damage": 0,
+              "stealth": false,
+              "summoned_this_turn": false,
+              "summoning_sick": false,
+              "taunt": false,
+              "windfury": false
+            }
+          ],
+          "class": "Hunter",
+          "deck_count": 16,
+          "fatigue": 0,
+          "frozen": false,
+          "hand_count": 3,
+          "health": 14,
+          "hero_attacks_used": 0,
+          "mana": 0,
+          "max_mana": 9,
+          "power_used": true,
+          "spell_damage": 0,
+          "weapon": null
+        }
+      ],
+      "release": {
+        "content_digest": "sha256:0879c383f2c43c624cfecf1e8473ad10d25769bf7823fa5d55bbfe954f3eee8b",
+        "release_id": "classic-4944-classes-v43",
+        "rng_version": "splitmix64-v1",
+        "ruleset_id": "classic-slice-rules-v105"
+      },
+      "revision": "62",
+      "turn": 19,
+      "viewer": "One"
+    },
+    "reason": "ReconstructionFailed(\"InvalidDeck\")",
+    "revision": "62",
+    "samples": 0,
+    "search_player": "One",
+    "seed": 4
+  },
+  {
+    "action_prefix": [
+      {
+        "action": {
+          "cards": [
+            3
+          ],
+          "type": "Mulligan"
+        },
+        "actor": "One"
+      },
+      {
+        "action": {
+          "cards": [
+            3
+          ],
+          "type": "Mulligan"
+        },
+        "actor": "Two"
+      },
+      {
+        "action": {
+          "type": "EndTurn"
+        },
+        "actor": "Two"
+      },
+      {
+        "action": {
+          "card": 1,
+          "position": 0,
+          "target": null,
+          "type": "PlayCard"
+        },
+        "actor": "One"
+      },
+      {
+        "action": {
+          "type": "EndTurn"
+        },
+        "actor": "One"
+      },
+      {
+        "action": {
+          "card": 5,
+          "position": null,
+          "target": null,
+          "type": "PlayCard"
+        },
+        "actor": "Two"
+      },
+      {
+        "action": {
+          "type": "EndTurn"
+        },
+        "actor": "Two"
+      },
+      {
+        "action": {
+          "card": 2,
+          "position": 0,
+          "target": null,
+          "type": "PlayCard"
+        },
+        "actor": "One"
+      },
+      {
+        "action": {
+          "attacker": {
+            "Minion": 1
+          },
+          "defender": {
+            "Hero": "Two"
+          },
+          "type": "Attack"
+        },
+        "actor": "One"
+      },
+      {
+        "action": {
+          "type": "EndTurn"
+        },
+        "actor": "One"
+      },
+      {
+        "action": {
+          "card": 1,
+          "position": null,
+          "target": null,
+          "type": "PlayCard"
+        },
+        "actor": "Two"
+      },
+      {
+        "action": {
+          "type": "EndTurn"
+        },
+        "actor": "Two"
+      },
+      {
+        "action": {
+          "card": 4,
+          "position": 0,
+          "target": null,
+          "type": "PlayCard"
+        },
+        "actor": "One"
+      },
+      {
+        "action": {
+          "card": 6,
+          "position": null,
+          "target": null,
+          "type": "PlayCard"
+        },
+        "actor": "One"
+      },
+      {
+        "action": {
+          "card": 8,
+          "position": null,
+          "target": null,
+          "type": "PlayCard"
+        },
+        "actor": "One"
+      },
+      {
+        "action": {
+          "type": "EndTurn"
+        },
+        "actor": "One"
+      },
+      {
+        "action": {
+          "card": 8,
+          "position": 0,
+          "target": {
+            "Minion": 9
+          },
+          "type": "PlayCard"
+        },
+        "actor": "Two"
+      },
+      {
+        "action": {
+          "attacker": {
+            "Minion": 9
+          },
+          "defender": {
+            "Minion": 10
+          },
+          "type": "Attack"
+        },
+        "actor": "Two"
+      },
+      {
+        "action": {
+          "card": 2,
+          "position": null,
+          "target": null,
+          "type": "PlayCard"
+        },
+        "actor": "Two"
+      },
+      {
+        "action": {
+          "card": 4,
+          "position": null,
+          "target": null,
+          "type": "PlayCard"
+        },
+        "actor": "Two"
+      },
+      {
+        "action": {
+          "type": "EndTurn"
+        },
+        "actor": "Two"
+      },
+      {
+        "action": {
+          "card": 11,
+          "position": null,
+          "target": null,
+          "type": "PlayCard"
+        },
+        "actor": "One"
+      },
+      {
+        "action": {
+          "attacker": {
+            "Minion": 1
+          },
+          "defender": {
+            "Minion": 9
+          },
+          "type": "Attack"
+        },
+        "actor": "One"
+      },
+      {
+        "action": {
+          "type": "EndTurn"
+        },
+        "actor": "One"
+      },
+      {
+        "action": {
+          "card": 7,
+          "position": 2,
+          "target": null,
+          "type": "PlayCard"
+        },
+        "actor": "Two"
+      },
+      {
+        "action": {
+          "attacker": {
+            "Minion": 7
+          },
+          "defender": {
+            "Hero": "One"
+          },
+          "type": "Attack"
+        },
+        "actor": "Two"
+      },
+      {
+        "action": {
+          "attacker": {
+            "Minion": 13
+          },
+          "defender": {
+            "Hero": "One"
+          },
+          "type": "Attack"
+        },
+        "actor": "Two"
+      },
+      {
+        "action": {
+          "attacker": {
+            "Minion": 14
+          },
+          "defender": {
+            "Hero": "One"
+          },
+          "type": "Attack"
+        },
+        "actor": "Two"
+      },
+      {
+        "action": {
+          "attacker": {
+            "Minion": 15
+          },
+          "defender": {
+            "Hero": "One"
+          },
+          "type": "Attack"
+        },
+        "actor": "Two"
+      },
+      {
+        "action": {
+          "type": "EndTurn"
+        },
+        "actor": "Two"
+      },
+      {
+        "action": {
+          "card": 17,
+          "position": 0,
+          "target": null,
+          "type": "PlayCard"
+        },
+        "actor": "One"
+      },
+      {
+        "action": {
+          "attacker": {
+            "Minion": 12
+          },
+          "defender": {
+            "Minion": 13
+          },
+          "type": "Attack"
+        },
+        "actor": "One"
+      },
+      {
+        "action": {
+          "type": "EndTurn"
+        },
+        "actor": "One"
+      },
+      {
+        "action": {
+          "card": 17,
+          "position": null,
+          "target": null,
+          "type": "PlayCard"
+        },
+        "actor": "Two"
+      },
+      {
+        "action": {
+          "card": 16,
+          "position": null,
+          "target": null,
+          "type": "PlayCard"
+        },
+        "actor": "Two"
+      },
+      {
+        "action": {
+          "attacker": {
+            "Minion": 7
+          },
+          "defender": {
+            "Minion": 12
+          },
+          "type": "Attack"
+        },
+        "actor": "Two"
+      },
+      {
+        "action": {
+          "attacker": {
+            "Minion": 14
+          },
+          "defender": {
+            "Hero": "One"
+          },
+          "type": "Attack"
+        },
+        "actor": "Two"
+      },
+      {
+        "action": {
+          "attacker": {
+            "Minion": 21
+          },
+          "defender": {
+            "Hero": "One"
+          },
+          "type": "Attack"
+        },
+        "actor": "Two"
+      },
+      {
+        "action": {
+          "attacker": {
+            "Minion": 22
+          },
+          "defender": {
+            "Minion": 12
+          },
+          "type": "Attack"
+        },
+        "actor": "Two"
+      },
+      {
+        "action": {
+          "attacker": {
+            "Minion": 15
+          },
+          "defender": {
+            "Hero": "One"
+          },
+          "type": "Attack"
+        },
+        "actor": "Two"
+      },
+      {
+        "action": {
+          "type": "EndTurn"
+        },
+        "actor": "Two"
+      },
+      {
+        "action": {
+          "attacker": {
+            "Minion": 17
+          },
+          "defender": {
+            "Minion": 19
+          },
+          "type": "Attack"
+        },
+        "actor": "One"
+      },
+      {
+        "action": {
+          "card": 18,
+          "position": null,
+          "target": null,
+          "type": "PlayCard"
+        },
+        "actor": "One"
+      },
+      {
+        "action": {
+          "card": 5,
+          "position": null,
+          "target": null,
+          "type": "PlayCard"
+        },
+        "actor": "One"
+      },
+      {
+        "action": {
+          "type": "EndTurn"
+        },
+        "actor": "One"
+      },
+      {
+        "action": {
+          "card": 11,
+          "position": 4,
+          "target": null,
+          "type": "PlayCard"
+        },
+        "actor": "Two"
+      },
+      {
+        "action": {
+          "card": 19,
+          "position": null,
+          "target": null,
+          "type": "PlayCard"
+        },
+        "actor": "Two"
+      },
+      {
+        "action": {
+          "card": 25,
+          "type": "ChooseTracking"
+        },
+        "actor": "Two"
+      },
+      {
+        "action": {
+          "attacker": {
+            "Minion": 14
+          },
+          "defender": {
+            "Minion": 18
+          },
+          "type": "Attack"
+        },
+        "actor": "Two"
+      }
+    ],
+    "classes": [
+      "Hunter",
+      "Hunter"
+    ],
+    "config": {
+      "classes": [
+        "Hunter",
+        "Hunter"
+      ],
+      "decks": [
+        [
+          "DS1_175",
+          "NEW1_031",
+          "EX1_538",
+          "EX1_539",
+          "DS1_070",
+          "EX1_537",
+          "EX1_531",
+          "CS2_237",
+          "DS1_178",
+          "CS2_084",
+          "EX1_549",
+          "DS1_188",
+          "DS1_184",
+          "EX1_609",
+          "EX1_610",
+          "EX1_554",
+          "EX1_611",
+          "EX1_544",
+          "EX1_536",
+          "EX1_533",
+          "EX1_080",
+          "EX1_100",
+          "NEW1_029",
+          "EX1_572",
+          "EX1_083",
+          "PRO_001",
+          "NEW1_030",
+          "EX1_014",
+          "EX1_006",
+          "tt_004"
+        ],
+        [
+          "DS1_175",
+          "NEW1_031",
+          "EX1_538",
+          "EX1_539",
+          "DS1_070",
+          "EX1_537",
+          "EX1_531",
+          "CS2_237",
+          "DS1_178",
+          "CS2_084",
+          "EX1_549",
+          "DS1_188",
+          "DS1_184",
+          "EX1_609",
+          "EX1_610",
+          "EX1_554",
+          "EX1_611",
+          "EX1_544",
+          "EX1_536",
+          "EX1_533",
+          "EX1_080",
+          "EX1_100",
+          "NEW1_029",
+          "EX1_572",
+          "EX1_083",
+          "PRO_001",
+          "NEW1_030",
+          "EX1_014",
+          "EX1_006",
+          "tt_004"
+        ]
+      ],
+      "seed": "0"
+    },
+    "index": 91,
+    "nodes": 0,
+    "observation": {
+      "active_player": "Two",
+      "death_log": [
+        {
+          "card": "EX1_531",
+          "owner": "One",
+          "turn": 4
+        },
+        {
+          "card": "DS1_070",
+          "owner": "Two",
+          "turn": 7
+        },
+        {
+          "card": "NEW1_029",
+          "owner": "One",
+          "turn": 7
+        },
+        {
+          "card": "DS1_175",
+          "owner": "One",
+          "turn": 8
+        },
+        {
+          "card": "NEW1_032",
+          "owner": "Two",
+          "turn": 8
+        },
+        {
+          "card": "EX1_554t",
+          "owner": "Two",
+          "turn": 10
+        },
+        {
+          "card": "NEW1_033",
+          "owner": "One",
+          "turn": 11
+        },
+        {
+          "card": "EX1_538t",
+          "owner": "Two",
+          "turn": 11
+        },
+        {
+          "card": "EX1_390",
+          "owner": "Two",
+          "turn": 12
+        }
+      ],
+      "died_this_game": [
+        "DS1_070",
+        "DS1_175",
+        "EX1_390",
+        "EX1_531",
+        "EX1_538t",
+        "EX1_554t",
+        "NEW1_029",
+        "NEW1_032",
+        "NEW1_033"
+      ],
+      "hand": [
+        {
+          "card_id": "DS1_188",
+          "cost": 7,
+          "handle": 24,
+          "name": "角斗士的长弓"
+        },
+        {
+          "card_id": "NEW1_030",
+          "cost": 10,
+          "handle": 25,
+          "name": "死亡之翼"
+        },
+        {
+          "card_id": "EX1_554t",
+          "cost": 2,
+          "cost_increase": 2,
+          "handle": 14,
+          "name": "蛇"
+        }
+      ],
+      "legal_actions": [
+        {
+          "action": {
+            "type": "Concede"
+          },
+          "action_id": 0
+        },
+        {
+          "action": {
+            "card": 14,
+            "position": 0,
+            "target": null,
+            "type": "PlayCard"
+          },
+          "action_id": 1
+        },
+        {
+          "action": {
+            "card": 14,
+            "position": 1,
+            "target": null,
+            "type": "PlayCard"
+          },
+          "action_id": 2
+        },
+        {
+          "action": {
+            "card": 14,
+            "position": 2,
+            "target": null,
+            "type": "PlayCard"
+          },
+          "action_id": 3
+        },
+        {
+          "action": {
+            "card": 14,
+            "position": 3,
+            "target": null,
+            "type": "PlayCard"
+          },
+          "action_id": 4
+        },
+        {
+          "action": {
+            "card": 14,
+            "position": 4,
+            "target": null,
+            "type": "PlayCard"
+          },
+          "action_id": 5
+        },
+        {
+          "action": {
+            "target": null,
+            "type": "UseHeroPower"
+          },
+          "action_id": 6
+        },
+        {
+          "action": {
+            "attacker": {
+              "Minion": 7
+            },
+            "defender": {
+              "Hero": "One"
+            },
+            "type": "Attack"
+          },
+          "action_id": 7
+        },
+        {
+          "action": {
+            "attacker": {
+              "Minion": 7
+            },
+            "defender": {
+              "Minion": 18
+            },
+            "type": "Attack"
+          },
+          "action_id": 8
+        },
+        {
+          "action": {
+            "attacker": {
+              "Minion": 7
+            },
+            "defender": {
+              "Minion": 23
+            },
+            "type": "Attack"
+          },
+          "action_id": 9
+        },
+        {
+          "action": {
+            "attacker": {
+              "Minion": 15
+            },
+            "defender": {
+              "Hero": "One"
+            },
+            "type": "Attack"
+          },
+          "action_id": 10
+        },
+        {
+          "action": {
+            "attacker": {
+              "Minion": 15
+            },
+            "defender": {
+              "Minion": 18
+            },
+            "type": "Attack"
+          },
+          "action_id": 11
+        },
+        {
+          "action": {
+            "attacker": {
+              "Minion": 15
+            },
+            "defender": {
+              "Minion": 23
+            },
+            "type": "Attack"
+          },
+          "action_id": 12
+        },
+        {
+          "action": {
+            "attacker": {
+              "Minion": 21
+            },
+            "defender": {
+              "Hero": "One"
+            },
+            "type": "Attack"
+          },
+          "action_id": 13
+        },
+        {
+          "action": {
+            "attacker": {
+              "Minion": 21
+            },
+            "defender": {
+              "Minion": 18
+            },
+            "type": "Attack"
+          },
+          "action_id": 14
+        },
+        {
+          "action": {
+            "attacker": {
+              "Minion": 21
+            },
+            "defender": {
+              "Minion": 23
+            },
+            "type": "Attack"
+          },
+          "action_id": 15
+        },
+        {
+          "action": {
+            "type": "EndTurn"
+          },
+          "action_id": 16
+        }
+      ],
+      "minions_died_this_turn": 0,
+      "outcome": null,
+      "phase": "Playing",
+      "players": [
+        {
+          "armor": 0,
+          "board": [
+            {
+              "attack": 5,
+              "attacks_used": 0,
+              "can_attack": false,
+              "card_id": "PRO_001",
+              "divine_shield": false,
+              "elusive": false,
+              "frozen": false,
+              "handle": 18,
+              "health": 3,
+              "max_health": 5,
+              "name": "精英牛头人酋长",
+              "play_order": 15,
+              "poisonous": false,
+              "silenced": false,
+              "spell_damage": 0,
+              "stealth": false,
+              "summoned_this_turn": false,
+              "summoning_sick": false,
+              "taunt": false,
+              "windfury": false
+            },
+            {
+              "attack": 4,
+              "attacks_used": 0,
+              "can_attack": false,
+              "card_id": "EX1_110",
+              "divine_shield": false,
+              "elusive": false,
+              "frozen": false,
+              "handle": 23,
+              "health": 5,
+              "max_health": 5,
+              "name": "凯恩·血蹄",
+              "play_order": 19,
+              "poisonous": false,
+              "silenced": false,
+              "spell_damage": 0,
+              "stealth": false,
+              "summoned_this_turn": false,
+              "summoning_sick": false,
+              "taunt": false,
+              "windfury": false
+            }
+          ],
+          "class": "Hunter",
+          "deck_count": 20,
+          "fatigue": 0,
+          "frozen": false,
+          "hand_count": 4,
+          "health": 22,
+          "hero_attacks_used": 0,
+          "mana": 0,
+          "max_mana": 6,
+          "power_used": false,
+          "spell_damage": 0,
+          "weapon": null
+        },
+        {
+          "armor": 0,
+          "board": [
+            {
+              "attack": 2,
+              "attacks_used": 0,
+              "can_attack": true,
+              "card_id": "DS1_178",
+              "divine_shield": false,
+              "elusive": false,
+              "frozen": false,
+              "handle": 7,
+              "health": 3,
+              "max_health": 5,
+              "name": "苔原犀牛",
+              "play_order": 14,
+              "poisonous": false,
+              "silenced": false,
+              "spell_damage": 0,
+              "stealth": false,
+              "summoned_this_turn": false,
+              "summoning_sick": false,
+              "taunt": false,
+              "windfury": false
+            },
+            {
+              "attack": 1,
+              "attacks_used": 0,
+              "can_attack": true,
+              "card_id": "EX1_554t",
+              "divine_shield": false,
+              "elusive": false,
+              "frozen": false,
+              "handle": 15,
+              "health": 1,
+              "max_health": 1,
+              "name": "蛇",
+              "play_order": 13,
+              "poisonous": false,
+              "silenced": false,
+              "spell_damage": 0,
+              "stealth": false,
+              "summoned_this_turn": false,
+              "summoning_sick": false,
+              "taunt": false,
+              "windfury": false
+            },
+            {
+              "attack": 1,
+              "attacks_used": 0,
+              "can_attack": true,
+              "card_id": "EX1_538t",
+              "divine_shield": false,
+              "elusive": false,
+              "frozen": false,
+              "handle": 21,
+              "health": 1,
+              "max_health": 1,
+              "name": "猎犬",
+              "play_order": 17,
+              "poisonous": false,
+              "silenced": false,
+              "spell_damage": 0,
+              "stealth": false,
+              "summoned_this_turn": false,
+              "summoning_sick": false,
+              "taunt": false,
+              "windfury": false
+            },
+            {
+              "attack": 0,
+              "attacks_used": 0,
+              "can_attack": false,
+              "card_id": "EX1_100",
+              "divine_shield": false,
+              "elusive": false,
+              "frozen": false,
+              "handle": 11,
+              "health": 4,
+              "max_health": 4,
+              "name": "游学者周卓",
+              "play_order": 21,
+              "poisonous": false,
+              "silenced": false,
+              "spell_damage": 0,
+              "stealth": false,
+              "summoned_this_turn": true,
+              "summoning_sick": true,
+              "taunt": false,
+              "windfury": false
+            }
+          ],
+          "class": "Hunter",
+          "deck_count": 17,
+          "fatigue": 0,
+          "frozen": false,
+          "hand_count": 3,
+          "health": 29,
+          "hero_attacks_used": 0,
+          "mana": 4,
+          "max_mana": 7,
+          "minions_played_this_turn": 1,
+          "power_used": false,
+          "secrets": [
+            {
+              "card_id": "EX1_533",
+              "play_order": 8
+            }
+          ],
+          "spell_damage": 0,
+          "weapon": null
+        }
+      ],
+      "release": {
+        "content_digest": "sha256:0879c383f2c43c624cfecf1e8473ad10d25769bf7823fa5d55bbfe954f3eee8b",
+        "release_id": "classic-4944-classes-v43",
+        "rng_version": "splitmix64-v1",
+        "ruleset_id": "classic-slice-rules-v105"
+      },
+      "revision": "49",
+      "turn": 13,
+      "viewer": "Two"
+    },
+    "reason": "ReconstructionFailed(\"InvalidDeck\")",
+    "revision": "49",
+    "samples": 0,
+    "search_player": "Two",
+    "seed": 0
+  },
+  {
+    "action_prefix": [
+      {
+        "action": {
+          "cards": [
+            3
+          ],
+          "type": "Mulligan"
+        },
+        "actor": "One"
+      },
+      {
+        "action": {
+          "cards": [
+            3
+          ],
+          "type": "Mulligan"
+        },
+        "actor": "Two"
+      },
+      {
+        "action": {
+          "type": "EndTurn"
+        },
+        "actor": "Two"
+      },
+      {
+        "action": {
+          "card": 1,
+          "position": 0,
+          "target": null,
+          "type": "PlayCard"
+        },
+        "actor": "One"
+      },
+      {
+        "action": {
+          "type": "EndTurn"
+        },
+        "actor": "One"
+      },
+      {
+        "action": {
+          "card": 5,
+          "position": null,
+          "target": null,
+          "type": "PlayCard"
+        },
+        "actor": "Two"
+      },
+      {
+        "action": {
+          "type": "EndTurn"
+        },
+        "actor": "Two"
+      },
+      {
+        "action": {
+          "card": 2,
+          "position": 0,
+          "target": null,
+          "type": "PlayCard"
+        },
+        "actor": "One"
+      },
+      {
+        "action": {
+          "attacker": {
+            "Minion": 1
+          },
+          "defender": {
+            "Hero": "Two"
+          },
+          "type": "Attack"
+        },
+        "actor": "One"
+      },
+      {
+        "action": {
+          "type": "EndTurn"
+        },
+        "actor": "One"
+      },
+      {
+        "action": {
+          "card": 1,
+          "position": null,
+          "target": null,
+          "type": "PlayCard"
+        },
+        "actor": "Two"
+      },
+      {
+        "action": {
+          "type": "EndTurn"
+        },
+        "actor": "Two"
+      },
+      {
+        "action": {
+          "card": 4,
+          "position": 0,
+          "target": null,
+          "type": "PlayCard"
+        },
+        "actor": "One"
+      },
+      {
+        "action": {
+          "card": 6,
+          "position": null,
+          "target": null,
+          "type": "PlayCard"
+        },
+        "actor": "One"
+      },
+      {
+        "action": {
+          "card": 8,
+          "position": null,
+          "target": null,
+          "type": "PlayCard"
+        },
+        "actor": "One"
+      },
+      {
+        "action": {
+          "type": "EndTurn"
+        },
+        "actor": "One"
+      },
+      {
+        "action": {
+          "card": 8,
+          "position": 0,
+          "target": {
+            "Minion": 9
+          },
+          "type": "PlayCard"
+        },
+        "actor": "Two"
+      },
+      {
+        "action": {
+          "attacker": {
+            "Minion": 9
+          },
+          "defender": {
+            "Minion": 10
+          },
+          "type": "Attack"
+        },
+        "actor": "Two"
+      },
+      {
+        "action": {
+          "card": 2,
+          "position": null,
+          "target": null,
+          "type": "PlayCard"
+        },
+        "actor": "Two"
+      },
+      {
+        "action": {
+          "card": 4,
+          "position": null,
+          "target": null,
+          "type": "PlayCard"
+        },
+        "actor": "Two"
+      },
+      {
+        "action": {
+          "type": "EndTurn"
+        },
+        "actor": "Two"
+      },
+      {
+        "action": {
+          "card": 11,
+          "position": null,
+          "target": null,
+          "type": "PlayCard"
+        },
+        "actor": "One"
+      },
+      {
+        "action": {
+          "attacker": {
+            "Minion": 1
+          },
+          "defender": {
+            "Minion": 9
+          },
+          "type": "Attack"
+        },
+        "actor": "One"
+      },
+      {
+        "action": {
+          "type": "EndTurn"
+        },
+        "actor": "One"
+      },
+      {
+        "action": {
+          "card": 7,
+          "position": 2,
+          "target": null,
+          "type": "PlayCard"
+        },
+        "actor": "Two"
+      },
+      {
+        "action": {
+          "attacker": {
+            "Minion": 7
+          },
+          "defender": {
+            "Hero": "One"
+          },
+          "type": "Attack"
+        },
+        "actor": "Two"
+      },
+      {
+        "action": {
+          "attacker": {
+            "Minion": 13
+          },
+          "defender": {
+            "Hero": "One"
+          },
+          "type": "Attack"
+        },
+        "actor": "Two"
+      },
+      {
+        "action": {
+          "attacker": {
+            "Minion": 14
+          },
+          "defender": {
+            "Hero": "One"
+          },
+          "type": "Attack"
+        },
+        "actor": "Two"
+      },
+      {
+        "action": {
+          "attacker": {
+            "Minion": 15
+          },
+          "defender": {
+            "Hero": "One"
+          },
+          "type": "Attack"
+        },
+        "actor": "Two"
+      },
+      {
+        "action": {
+          "type": "EndTurn"
+        },
+        "actor": "Two"
+      },
+      {
+        "action": {
+          "card": 17,
+          "position": 0,
+          "target": null,
+          "type": "PlayCard"
+        },
+        "actor": "One"
+      },
+      {
+        "action": {
+          "attacker": {
+            "Minion": 12
+          },
+          "defender": {
+            "Minion": 13
+          },
+          "type": "Attack"
+        },
+        "actor": "One"
+      },
+      {
+        "action": {
+          "type": "EndTurn"
+        },
+        "actor": "One"
+      },
+      {
+        "action": {
+          "card": 17,
+          "position": null,
+          "target": null,
+          "type": "PlayCard"
+        },
+        "actor": "Two"
+      },
+      {
+        "action": {
+          "card": 16,
+          "position": null,
+          "target": null,
+          "type": "PlayCard"
+        },
+        "actor": "Two"
+      },
+      {
+        "action": {
+          "attacker": {
+            "Minion": 7
+          },
+          "defender": {
+            "Minion": 12
+          },
+          "type": "Attack"
+        },
+        "actor": "Two"
+      },
+      {
+        "action": {
+          "attacker": {
+            "Minion": 14
+          },
+          "defender": {
+            "Hero": "One"
+          },
+          "type": "Attack"
+        },
+        "actor": "Two"
+      },
+      {
+        "action": {
+          "attacker": {
+            "Minion": 21
+          },
+          "defender": {
+            "Hero": "One"
+          },
+          "type": "Attack"
+        },
+        "actor": "Two"
+      },
+      {
+        "action": {
+          "attacker": {
+            "Minion": 22
+          },
+          "defender": {
+            "Minion": 12
+          },
+          "type": "Attack"
+        },
+        "actor": "Two"
+      },
+      {
+        "action": {
+          "attacker": {
+            "Minion": 15
+          },
+          "defender": {
+            "Hero": "One"
+          },
+          "type": "Attack"
+        },
+        "actor": "Two"
+      },
+      {
+        "action": {
+          "type": "EndTurn"
+        },
+        "actor": "Two"
+      },
+      {
+        "action": {
+          "attacker": {
+            "Minion": 17
+          },
+          "defender": {
+            "Minion": 19
+          },
+          "type": "Attack"
+        },
+        "actor": "One"
+      },
+      {
+        "action": {
+          "card": 18,
+          "position": null,
+          "target": null,
+          "type": "PlayCard"
+        },
+        "actor": "One"
+      },
+      {
+        "action": {
+          "card": 5,
+          "position": null,
+          "target": null,
+          "type": "PlayCard"
+        },
+        "actor": "One"
+      },
+      {
+        "action": {
+          "type": "EndTurn"
+        },
+        "actor": "One"
+      },
+      {
+        "action": {
+          "card": 11,
+          "position": 4,
+          "target": null,
+          "type": "PlayCard"
+        },
+        "actor": "Two"
+      },
+      {
+        "action": {
+          "card": 19,
+          "position": null,
+          "target": null,
+          "type": "PlayCard"
+        },
+        "actor": "Two"
+      },
+      {
+        "action": {
+          "card": 25,
+          "type": "ChooseTracking"
+        },
+        "actor": "Two"
+      },
+      {
+        "action": {
+          "attacker": {
+            "Minion": 14
+          },
+          "defender": {
+            "Minion": 18
+          },
+          "type": "Attack"
+        },
+        "actor": "Two"
+      },
+      {
+        "action": {
+          "attacker": {
+            "Minion": 7
+          },
+          "defender": {
+            "Hero": "One"
+          },
+          "type": "Attack"
+        },
+        "actor": "Two"
+      }
+    ],
+    "classes": [
+      "Hunter",
+      "Hunter"
+    ],
+    "config": {
+      "classes": [
+        "Hunter",
+        "Hunter"
+      ],
+      "decks": [
+        [
+          "DS1_175",
+          "NEW1_031",
+          "EX1_538",
+          "EX1_539",
+          "DS1_070",
+          "EX1_537",
+          "EX1_531",
+          "CS2_237",
+          "DS1_178",
+          "CS2_084",
+          "EX1_549",
+          "DS1_188",
+          "DS1_184",
+          "EX1_609",
+          "EX1_610",
+          "EX1_554",
+          "EX1_611",
+          "EX1_544",
+          "EX1_536",
+          "EX1_533",
+          "EX1_080",
+          "EX1_100",
+          "NEW1_029",
+          "EX1_572",
+          "EX1_083",
+          "PRO_001",
+          "NEW1_030",
+          "EX1_014",
+          "EX1_006",
+          "tt_004"
+        ],
+        [
+          "DS1_175",
+          "NEW1_031",
+          "EX1_538",
+          "EX1_539",
+          "DS1_070",
+          "EX1_537",
+          "EX1_531",
+          "CS2_237",
+          "DS1_178",
+          "CS2_084",
+          "EX1_549",
+          "DS1_188",
+          "DS1_184",
+          "EX1_609",
+          "EX1_610",
+          "EX1_554",
+          "EX1_611",
+          "EX1_544",
+          "EX1_536",
+          "EX1_533",
+          "EX1_080",
+          "EX1_100",
+          "NEW1_029",
+          "EX1_572",
+          "EX1_083",
+          "PRO_001",
+          "NEW1_030",
+          "EX1_014",
+          "EX1_006",
+          "tt_004"
+        ]
+      ],
+      "seed": "0"
+    },
+    "index": 91,
+    "nodes": 0,
+    "observation": {
+      "active_player": "Two",
+      "death_log": [
+        {
+          "card": "EX1_531",
+          "owner": "One",
+          "turn": 4
+        },
+        {
+          "card": "DS1_070",
+          "owner": "Two",
+          "turn": 7
+        },
+        {
+          "card": "NEW1_029",
+          "owner": "One",
+          "turn": 7
+        },
+        {
+          "card": "DS1_175",
+          "owner": "One",
+          "turn": 8
+        },
+        {
+          "card": "NEW1_032",
+          "owner": "Two",
+          "turn": 8
+        },
+        {
+          "card": "EX1_554t",
+          "owner": "Two",
+          "turn": 10
+        },
+        {
+          "card": "NEW1_033",
+          "owner": "One",
+          "turn": 11
+        },
+        {
+          "card": "EX1_538t",
+          "owner": "Two",
+          "turn": 11
+        },
+        {
+          "card": "EX1_390",
+          "owner": "Two",
+          "turn": 12
+        }
+      ],
+      "died_this_game": [
+        "DS1_070",
+        "DS1_175",
+        "EX1_390",
+        "EX1_531",
+        "EX1_538t",
+        "EX1_554t",
+        "NEW1_029",
+        "NEW1_032",
+        "NEW1_033"
+      ],
+      "hand": [
+        {
+          "card_id": "DS1_188",
+          "cost": 7,
+          "handle": 24,
+          "name": "角斗士的长弓"
+        },
+        {
+          "card_id": "NEW1_030",
+          "cost": 10,
+          "handle": 25,
+          "name": "死亡之翼"
+        },
+        {
+          "card_id": "EX1_554t",
+          "cost": 2,
+          "cost_increase": 2,
+          "handle": 14,
+          "name": "蛇"
+        }
+      ],
+      "legal_actions": [
+        {
+          "action": {
+            "type": "Concede"
+          },
+          "action_id": 0
+        },
+        {
+          "action": {
+            "card": 14,
+            "position": 0,
+            "target": null,
+            "type": "PlayCard"
+          },
+          "action_id": 1
+        },
+        {
+          "action": {
+            "card": 14,
+            "position": 1,
+            "target": null,
+            "type": "PlayCard"
+          },
+          "action_id": 2
+        },
+        {
+          "action": {
+            "card": 14,
+            "position": 2,
+            "target": null,
+            "type": "PlayCard"
+          },
+          "action_id": 3
+        },
+        {
+          "action": {
+            "card": 14,
+            "position": 3,
+            "target": null,
+            "type": "PlayCard"
+          },
+          "action_id": 4
+        },
+        {
+          "action": {
+            "card": 14,
+            "position": 4,
+            "target": null,
+            "type": "PlayCard"
+          },
+          "action_id": 5
+        },
+        {
+          "action": {
+            "target": null,
+            "type": "UseHeroPower"
+          },
+          "action_id": 6
+        },
+        {
+          "action": {
+            "attacker": {
+              "Minion": 15
+            },
+            "defender": {
+              "Hero": "One"
+            },
+            "type": "Attack"
+          },
+          "action_id": 7
+        },
+        {
+          "action": {
+            "attacker": {
+              "Minion": 15
+            },
+            "defender": {
+              "Minion": 18
+            },
+            "type": "Attack"
+          },
+          "action_id": 8
+        },
+        {
+          "action": {
+            "attacker": {
+              "Minion": 15
+            },
+            "defender": {
+              "Minion": 23
+            },
+            "type": "Attack"
+          },
+          "action_id": 9
+        },
+        {
+          "action": {
+            "attacker": {
+              "Minion": 21
+            },
+            "defender": {
+              "Hero": "One"
+            },
+            "type": "Attack"
+          },
+          "action_id": 10
+        },
+        {
+          "action": {
+            "attacker": {
+              "Minion": 21
+            },
+            "defender": {
+              "Minion": 18
+            },
+            "type": "Attack"
+          },
+          "action_id": 11
+        },
+        {
+          "action": {
+            "attacker": {
+              "Minion": 21
+            },
+            "defender": {
+              "Minion": 23
+            },
+            "type": "Attack"
+          },
+          "action_id": 12
+        },
+        {
+          "action": {
+            "type": "EndTurn"
+          },
+          "action_id": 13
+        }
+      ],
+      "minions_died_this_turn": 0,
+      "outcome": null,
+      "phase": "Playing",
+      "players": [
+        {
+          "armor": 0,
+          "board": [
+            {
+              "attack": 5,
+              "attacks_used": 0,
+              "can_attack": false,
+              "card_id": "PRO_001",
+              "divine_shield": false,
+              "elusive": false,
+              "frozen": false,
+              "handle": 18,
+              "health": 3,
+              "max_health": 5,
+              "name": "精英牛头人酋长",
+              "play_order": 15,
+              "poisonous": false,
+              "silenced": false,
+              "spell_damage": 0,
+              "stealth": false,
+              "summoned_this_turn": false,
+              "summoning_sick": false,
+              "taunt": false,
+              "windfury": false
+            },
+            {
+              "attack": 4,
+              "attacks_used": 0,
+              "can_attack": false,
+              "card_id": "EX1_110",
+              "divine_shield": false,
+              "elusive": false,
+              "frozen": false,
+              "handle": 23,
+              "health": 5,
+              "max_health": 5,
+              "name": "凯恩·血蹄",
+              "play_order": 19,
+              "poisonous": false,
+              "silenced": false,
+              "spell_damage": 0,
+              "stealth": false,
+              "summoned_this_turn": false,
+              "summoning_sick": false,
+              "taunt": false,
+              "windfury": false
+            }
+          ],
+          "class": "Hunter",
+          "deck_count": 20,
+          "fatigue": 0,
+          "frozen": false,
+          "hand_count": 4,
+          "health": 20,
+          "hero_attacks_used": 0,
+          "mana": 0,
+          "max_mana": 6,
+          "power_used": false,
+          "spell_damage": 0,
+          "weapon": null
+        },
+        {
+          "armor": 0,
+          "board": [
+            {
+              "attack": 2,
+              "attacks_used": 1,
+              "can_attack": false,
+              "card_id": "DS1_178",
+              "divine_shield": false,
+              "elusive": false,
+              "frozen": false,
+              "handle": 7,
+              "health": 3,
+              "max_health": 5,
+              "name": "苔原犀牛",
+              "play_order": 14,
+              "poisonous": false,
+              "silenced": false,
+              "spell_damage": 0,
+              "stealth": false,
+              "summoned_this_turn": false,
+              "summoning_sick": false,
+              "taunt": false,
+              "windfury": false
+            },
+            {
+              "attack": 1,
+              "attacks_used": 0,
+              "can_attack": true,
+              "card_id": "EX1_554t",
+              "divine_shield": false,
+              "elusive": false,
+              "frozen": false,
+              "handle": 15,
+              "health": 1,
+              "max_health": 1,
+              "name": "蛇",
+              "play_order": 13,
+              "poisonous": false,
+              "silenced": false,
+              "spell_damage": 0,
+              "stealth": false,
+              "summoned_this_turn": false,
+              "summoning_sick": false,
+              "taunt": false,
+              "windfury": false
+            },
+            {
+              "attack": 1,
+              "attacks_used": 0,
+              "can_attack": true,
+              "card_id": "EX1_538t",
+              "divine_shield": false,
+              "elusive": false,
+              "frozen": false,
+              "handle": 21,
+              "health": 1,
+              "max_health": 1,
+              "name": "猎犬",
+              "play_order": 17,
+              "poisonous": false,
+              "silenced": false,
+              "spell_damage": 0,
+              "stealth": false,
+              "summoned_this_turn": false,
+              "summoning_sick": false,
+              "taunt": false,
+              "windfury": false
+            },
+            {
+              "attack": 0,
+              "attacks_used": 0,
+              "can_attack": false,
+              "card_id": "EX1_100",
+              "divine_shield": false,
+              "elusive": false,
+              "frozen": false,
+              "handle": 11,
+              "health": 4,
+              "max_health": 4,
+              "name": "游学者周卓",
+              "play_order": 21,
+              "poisonous": false,
+              "silenced": false,
+              "spell_damage": 0,
+              "stealth": false,
+              "summoned_this_turn": true,
+              "summoning_sick": true,
+              "taunt": false,
+              "windfury": false
+            }
+          ],
+          "class": "Hunter",
+          "deck_count": 17,
+          "fatigue": 0,
+          "frozen": false,
+          "hand_count": 3,
+          "health": 29,
+          "hero_attacks_used": 0,
+          "mana": 4,
+          "max_mana": 7,
+          "minions_played_this_turn": 1,
+          "power_used": false,
+          "secrets": [
+            {
+              "card_id": "EX1_533",
+              "play_order": 8
+            }
+          ],
+          "spell_damage": 0,
+          "weapon": null
+        }
+      ],
+      "release": {
+        "content_digest": "sha256:0879c383f2c43c624cfecf1e8473ad10d25769bf7823fa5d55bbfe954f3eee8b",
+        "release_id": "classic-4944-classes-v43",
+        "rng_version": "splitmix64-v1",
+        "ruleset_id": "classic-slice-rules-v105"
+      },
+      "revision": "50",
+      "turn": 13,
+      "viewer": "Two"
+    },
+    "reason": "ReconstructionFailed(\"InvalidDeck\")",
+    "revision": "50",
+    "samples": 0,
+    "search_player": "Two",
+    "seed": 0
+  }
+]

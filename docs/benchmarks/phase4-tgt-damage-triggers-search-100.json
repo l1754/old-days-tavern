@@ -1,0 +1,28 @@
+{
+  "baseline_wins": 34,
+  "decision_max_us": 24655,
+  "decision_mean_us": 6323,
+  "draws": 0,
+  "elapsed_ms": 27725,
+  "expanded_nodes": 1234793,
+  "fallback_decisions": 100,
+  "games": 100,
+  "max_nodes_per_decision": 512,
+  "method": "alternating seats and classes; observation-only guesses; heuristic baseline; timing excludes IPC/display delay",
+  "release": {
+    "content_digest": "sha256:f9adb2546aba7c45a74249d75ad429b8e68c1f5de7416e8a50923a58d74faa94",
+    "release_id": "tgt-9786-damage-triggers-v1",
+    "rng_version": "splitmix64-v1",
+    "ruleset_id": "tgt-slice-rules-v26"
+  },
+  "search_config": {
+    "beam": 6,
+    "depth": 3,
+    "node_budget": 512,
+    "samples": 3
+  },
+  "search_decisions": 4347,
+  "search_wins": 66,
+  "seed_start": 0,
+  "total_actions": 8271
+}

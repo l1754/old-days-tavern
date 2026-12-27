@@ -1,0 +1,27 @@
+// Requires prepare_battlecry's accepted-action checkpoint in the backed-up QA slot.
+import{assertTarget}from'./qa_target.mjs';
+import{createRequire}from'node:module';import{resolve}from'node:path';import{writeFile}from'node:fs/promises';import{isDeepStrictEqual}from'node:util';
+const require=createRequire(resolve('apps/desktop/package.json'));const{chromium}=require('@playwright/test');const browser=await chromium.connectOverCDP('http://127.0.0.1:9223');
+try{
+ const page=browser.contexts().flatMap(c=>c.pages()).find(p=>p.url().includes('tauri.localhost'));await assertTarget(page);const errors=[];page.on('pageerror',e=>errors.push(e.message));
+ const invoke=(name,args)=>page.evaluate(({name,args})=>window.__TAURI_INTERNALS__.invoke(name,args),{name,args});const snap=()=>invoke('get_snapshot');const click=async name=>{if(['保存对局','读取存档','恢复上一份','导出回放','观看回放'].includes(name)){const s=page.locator('details.battle-menu:not([open])>summary');if(await s.count())await s.click();}await page.getByRole('button',{name,exact:true}).click();};
+ async function stable(predicate){for(let i=0;i<100;i++){const s=await snap();if(s&&!s.computer_pending&&predicate(s)){await page.locator(`.table[data-game-id="${s.game_id}"][data-revision="${s.observation.revision}"]`).waitFor();return s;}await page.waitForTimeout(100);}throw Error('State did not stabilize');}
+ async function play(id,target=null){const before=await snap(),v=before.observation,c=v.hand.find(c=>c.card_id===id);const a=v.legal_actions.find(({action:a})=>a.type==='PlayCard'&&a.card===c?.handle&&isDeepStrictEqual(a.target,target))?.action;if(!a)throw Error(`Missing legal ${id}`);await page.locator(`.hand-card[data-handle="${c.handle}"]`).click();if(target)await page.locator(`.minion[data-handle="${target.Minion}"]`).and(page.locator('.targetable')).click();if(a.position!==null&&(await snap()).observation.revision===v.revision)await page.locator(`.insert[data-position="${a.position}"]`).click();return stable(s=>BigInt(s.observation.revision)>BigInt(v.revision));}
+ await click('读取存档');await page.locator('.file-toolbar').getByText('存档已恢复',{exact:false}).waitFor();const before=await stable(s=>s.observation.release.release_id==='tgt-9786-battlecry-v1'),v=before.observation;
+ const protectedUnit=v.players[1].board.find(m=>m.card_id==='GVG_091'&&m.elusive&&!m.frozen);if(!protectedUnit||v.players[0].mana!==10)throw Error('Wrong battlecry checkpoint');
+ const night=v.hand.find(c=>c.card_id==='EX1_593');if(!night||v.legal_actions.some(({action:a})=>a.type==='PlayCard'&&a.card===night.handle&&a.target!==null))throw Error('Automatic battlecry requested a target');
+ let after=await play('EX1_593');const enemyBefore=v.players[1],enemyAfter=after.observation.players[1];if(enemyBefore.health+enemyBefore.armor-enemyAfter.health-enemyAfter.armor!==3||after.observation.players[0].mana!==5)throw Error('Automatic opposing hero damage differs');
+ if(!after.log.at(-1).events.some(e=>e.Damaged?.target?.Hero==='Two'&&e.Damaged.amount===3))throw Error('Automatic damage event differs');
+ after=await play('GAME_005');if(after.observation.players[0].mana!==6)throw Error('Coin after spending differs');
+ const frost=after.observation.hand.find(c=>c.card_id==='EX1_283');const target={Minion:protectedUnit.handle};
+ if(!after.observation.legal_actions.some(({action:a})=>a.type==='PlayCard'&&a.card===frost?.handle&&isDeepStrictEqual(a.target,target)))throw Error('Freeze battlecry cannot target protected unit');
+ await page.locator('.power').click();if(await page.locator(`.minion[data-handle="${protectedUnit.handle}"].targetable`).count())throw Error('Protected power target highlighted');await page.keyboard.press('Escape');
+ after=await play('EX1_283',target);const unit=after.observation.players[1].board.find(m=>m.handle===protectedUnit.handle);
+ if(!unit?.frozen||!unit.elusive||!unit.taunt||unit.health!==protectedUnit.health||after.observation.players[0].mana!==0)throw Error('Freeze battlecry changed protection or health');
+ if(after.log.at(-1).events.some(e=>e.Damaged)||!after.log.at(-1).events.some(e=>isDeepStrictEqual(e.Frozen?.target,target)))throw Error('Freeze confused with damage');
+ await page.screenshot({path:resolve('artifacts/desktop-battlecry-freeze.png'),fullPage:true});
+ await click('保存对局');await page.locator('.file-toolbar').getByText('已保存：',{exact:false}).waitFor();await click('读取存档');const restored=await stable(s=>s.game_id!==after.game_id);
+ if(!isDeepStrictEqual(restored.observation,after.observation)||!isDeepStrictEqual(restored.log,after.log))throw Error('Battlecry restore drift');
+ await invoke('export_replay');await click('观看回放');await page.getByRole('dialog',{name:'全信息单机回放'}).waitFor();const frame=await invoke('seek_replay',{position:Number(after.observation.revision),viewer:'One'});if(!isDeepStrictEqual(frame.observation,{...after.observation,legal_actions:[]}))throw Error('Battlecry replay drift');await click('返回牌桌');
+ if(errors.length)throw Error(errors.join('\n'));const report={release:v.release.release_id,revision:after.observation.revision,checks:['automatic enemy hero battlecry','no target requested','coin after spending','battlecry freezes protected unit','protection and health retained','save/load observations and logs','full replay endpoint'],errors};await writeFile(resolve('artifacts/desktop-battlecry-qa.json'),JSON.stringify(report,null,2));console.log('Native battlecry QA passed:',JSON.stringify(report));
+}finally{await browser.close();}

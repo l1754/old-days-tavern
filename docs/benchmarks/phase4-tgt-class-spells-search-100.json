@@ -1,0 +1,28 @@
+{
+  "baseline_wins": 44,
+  "decision_max_us": 42966,
+  "decision_mean_us": 6217,
+  "draws": 0,
+  "elapsed_ms": 25538,
+  "expanded_nodes": 1153079,
+  "fallback_decisions": 100,
+  "games": 100,
+  "max_nodes_per_decision": 512,
+  "method": "alternating seats and classes; observation-only guesses; heuristic baseline; timing excludes IPC/display delay",
+  "release": {
+    "content_digest": "sha256:1abc958d368ec9166dfdeb496e7515db061167142d390fe27c3dec1dcd646126",
+    "release_id": "tgt-9786-class-spells-v1",
+    "rng_version": "splitmix64-v1",
+    "ruleset_id": "tgt-slice-rules-v20"
+  },
+  "search_config": {
+    "beam": 6,
+    "depth": 3,
+    "node_budget": 512,
+    "samples": 3
+  },
+  "search_decisions": 4082,
+  "search_wins": 56,
+  "seed_start": 0,
+  "total_actions": 7890
+}

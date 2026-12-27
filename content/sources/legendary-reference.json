@@ -1,0 +1,12 @@
+{
+  "checked_on": "2026-10-16",
+  "scope": "historical simulator reference for constructed deck limits, not arena or in-play uniqueness",
+  "url": "https://raw.githubusercontent.com/jleclanche/fireplace/a2cc6bcbc9ca7a5c889fc0c6f676e41568beab8c/fireplace/deck.py",
+  "sha256": "13cd89e72c5e7b5ebe444260c0ffd4e1ae5a1eb3d03bfe2c741b7819446a2295",
+  "bytes": 291,
+  "limits": {
+    "deck_size": 30,
+    "nonlegendary": 2,
+    "legendary": 1
+  }
+}

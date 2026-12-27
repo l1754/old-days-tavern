@@ -1,0 +1,101 @@
+import { assertTarget } from './qa_target.mjs';
+import { createRequire } from 'node:module';
+import { resolve } from 'node:path';
+import { mkdir, writeFile } from 'node:fs/promises';
+import { isDeepStrictEqual } from 'node:util';
+const root=resolve(import.meta.dirname,'..'), out=resolve(root,process.env.TAVERN_QA_ARTIFACT_DIR??'.tools/artifacts/v31-druid-2');
+const require=createRequire(resolve(root,'apps/desktop/package.json'));
+const { chromium }=require('@playwright/test');
+await mkdir(out,{recursive:true});
+const report={origin:null,checks:[],branch_ui:'not reached: native CDP/match precondition',errors:[]};
+let browser;
+try {
+  for(let attempt=0;attempt<30;attempt++){try{browser=await chromium.connectOverCDP('http://127.0.0.1:'+(process.env.DSH_WEBVIEW_PORT??'9223'));break;}catch(e){if(attempt===29)throw e;await new Promise(resolve=>setTimeout(resolve,250));}}
+  const page=browser.contexts().flatMap(c=>c.pages()).find(p=>p.url().startsWith('http://tauri.localhost/'));
+  if(!page)throw Error('No offline tauri.localhost WebView2 target');
+  report.origin=await page.evaluate(()=>location.origin);
+  if(report.origin!=='http://tauri.localhost')throw Error('Unexpected WebView origin: '+report.origin);
+  report.checks.push('offline tauri.localhost origin');
+  page.on('pageerror',e=>report.errors.push(e.message));
+  const boot=await assertTarget(page);
+  const release=boot.releases.find(r=>r.id==='classic-4944-classes-v31');
+  if(!release)throw Error('v31 release absent from native bootstrap');
+  const druid=release.cards.filter(c=>c.class==='Druid'&&c.collectible);
+  if(druid.length!==25)throw Error('Expected Druid 25/25, got '+druid.length);
+  if(release.presets.length!==9)throw Error('Expected nine class presets');
+  const cenarius=release.cards.find(c=>c.id==='EX1_573');
+  if(!cenarius||cenarius.name!=='塞纳留斯'||cenarius.cost!==9||cenarius.attack!==5||cenarius.health!==8||!cenarius.collectible||cenarius.class!=='Druid')throw Error('Cenarius metadata mismatch');
+  report.cards=release.cards.length;report.druid=druid.length;report.cenarius=cenarius;
+  report.checks.push('native v31 bootstrap: Druid 25/25 and nine presets','Cenarius metadata 9 mana 5/8 collectible');
+  await page.getByRole('heading',{name:'旧日炉石',exact:true}).waitFor();
+  await page.getByRole('button',{name:'⚙ 开局设置'}).click();
+  await page.locator('#release-id').selectOption(release.id);
+  await page.locator('#hero-class').selectOption('Druid');
+  if(await page.locator('#release-id').inputValue()!==release.id)throw Error('Release UI selection did not stick');
+  const editDeck=page.getByRole('button',{name:/编辑当前卡组|编辑开局牌组|自定义牌组/});
+  if(await editDeck.isEnabled())await editDeck.click();
+  else {report.deck_entry='new deck: no saved Druid deck in fresh QA data';await page.getByRole('button',{name:'新建卡组'}).click();}
+  const card=page.locator('.deck-card[data-card-id="EX1_573"]');
+  const text=await card.innerText();
+  if(!text.includes('塞纳留斯')||!text.includes('随从 · 5 / 8')||!text.includes('抉择'))throw Error('Cenarius deck UI mismatch: '+text);
+  for(const id of ['EX1_154','EX1_164'])if(!await page.locator('.deck-card[data-card-id="'+id+'"]').count())throw Error('Wrath/Nourish absent from Druid deck UI: '+id);
+  await card.screenshot({path:resolve(out,'cenarius.png')});
+  await page.screenshot({path:resolve(out,'druid-deck.png'),fullPage:true});
+  report.checks.push('v31/Druid selected in native UI','Cenarius visible in deck builder','Wrath and Nourish visible in deck builder');
+  if(report.deck_entry){
+    await page.getByRole('textbox',{name:'卡组名称'}).fill('v31 隔离验收德鲁伊');
+    await page.getByRole('button',{name:'保存到我的卡组'}).click();
+    await page.getByText('可以开始对局。',{exact:false}).waitFor();
+    report.checks.push('isolated preset Druid deck saved for match');
+  }else await page.getByRole('button',{name:'返回牌桌'}).click();
+  const snap=()=>page.evaluate(()=>window.__TAURI_INTERNALS__.invoke('get_snapshot'));
+  const click=async name=>{if(['保存对局','读取存档','导出回放','观看回放'].includes(name)){const menu=page.locator('details.battle-menu:not([open])>summary');if(await menu.count())await menu.click();}await page.getByRole('button',{name,exact:true}).click();};
+  await click((await snap())?'重新开始':'开始对局');
+  await page.waitForFunction(async()=>{const s=await window.__TAURI_INTERNALS__.invoke('get_snapshot');return s&&s.observation.release.release_id==='classic-4944-classes-v31'&&s.observation.players[0].class==='Druid'},{timeout:20000});
+  await page.locator('.table').waitFor();
+  await page.screenshot({path:resolve(out,'druid-start.png'),fullPage:true});
+  report.checks.push('v31 Druid match started in native WebView');
+  await page.getByRole('button',{name:/确认换牌/}).click();
+  await page.waitForFunction(async()=>{const s=await window.__TAURI_INTERNALS__.invoke('get_snapshot');return s?.observation.phase==='Playing'&&s.observation.active_player==='One'&&!s.computer_pending},{timeout:20000});
+  let before=await snap();
+  report.branch_ui='not exercised: no playable Wrath/Nourish in opening hand';
+  const choiceCard=before.observation.hand.find(c=>['EX1_154','EX1_164'].includes(c.card_id)&&before.observation.legal_actions.some(a=>a.action.type==='PlayCard'&&a.action.card===c.handle&&a.action.choice));
+  if(choiceCard){
+    await page.locator('.hand-card[data-handle="'+choiceCard.handle+'"]').click();
+    const branch=page.getByRole('group',{name:'抉择分支'});
+    await branch.waitFor();
+    if(await branch.getByRole('button').count()!==2)throw Error('Expected two native choice branches');
+    report.branch_ui='passed: '+choiceCard.card_id+' displayed two choices';
+    report.checks.push('playable Wrath/Nourish exposed two native choice buttons');
+    await page.screenshot({path:resolve(out,'choice-branches.png'),fullPage:true});
+    await page.keyboard.press('Escape');
+  }
+  await click('保存对局');
+  await page.locator('.file-toolbar').getByText('已保存：',{exact:false}).waitFor();
+  before=await snap();
+  await click('读取存档');
+  await page.locator('.file-toolbar').getByText('存档已恢复',{exact:false}).waitFor();
+  const restored=await snap();
+  if(!isDeepStrictEqual(before.observation,restored.observation))throw Error('v31 native save/load observation drift');
+  report.checks.push('native v31 save/load observation equality');
+  await click('导出回放');
+  await page.locator('.file-toolbar').getByText('已导出全信息回放',{exact:false}).waitFor();
+  await click('观看回放');
+  const dialog=page.getByRole('dialog',{name:'全信息单机回放'});
+  await dialog.waitFor();
+  await dialog.getByRole('button',{name:'跳到结尾'}).click();
+  await page.waitForFunction(()=>{const t=document.querySelector('[data-testid="replay-position"]')?.textContent??'';const [at,total]=t.split('/').map(s=>Number(s.trim()));return Number.isFinite(at)&&Number.isFinite(total)&&total>0&&at===total;},null,{timeout:10000});
+  const position=await dialog.getByTestId('replay-position').innerText();
+  const [at,total]=position.split('/').map(s=>Number(s.trim()));
+  if(!Number.isFinite(at)||at!==total||total<1)throw Error('Replay did not reach end: '+position);
+  await page.screenshot({path:resolve(out,'druid-replay.png'),fullPage:true});
+  await dialog.getByRole('button',{name:'返回牌桌'}).click();
+  const afterReplay=(await snap()).observation;
+  if(!isDeepStrictEqual(afterReplay,restored.observation)){await writeFile(resolve(out,'replay-observation-diff.json'),JSON.stringify({before:restored.observation,after:afterReplay},null,2));throw Error('Replay changed live v31 game; see replay-observation-diff.json');}
+  report.replay_steps=total;
+  report.checks.push('native v31 replay exported and reached end','replay left live game unchanged');
+  if(report.errors.length)throw Error('WebView page errors: '+report.errors.join('; '));
+  report.passed=true;
+  console.log('v31 native WebView2 QA passed:',JSON.stringify(report));
+} catch(e){report.passed=false;report.failure=String(e?.stack??e);console.error(report.failure);process.exitCode=1;}
+finally {await writeFile(resolve(out,'report.json'),JSON.stringify(report,null,2));if(browser)await browser.close();}

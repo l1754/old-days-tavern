@@ -1,0 +1,28 @@
+{
+  "baseline_wins": 36,
+  "decision_max_us": 23505,
+  "decision_mean_us": 6488,
+  "draws": 0,
+  "elapsed_ms": 27267,
+  "expanded_nodes": 1177971,
+  "fallback_decisions": 100,
+  "games": 100,
+  "max_nodes_per_decision": 512,
+  "method": "alternating seats and classes; observation-only guesses; heuristic baseline; timing excludes IPC/display delay",
+  "release": {
+    "content_digest": "sha256:37f775ac4d6788d535105a26447bf9fd50ab4513322629ee5854add1882f1688",
+    "release_id": "tgt-9786-water-elemental-v1",
+    "rng_version": "splitmix64-v1",
+    "ruleset_id": "tgt-slice-rules-v23"
+  },
+  "search_config": {
+    "beam": 6,
+    "depth": 3,
+    "node_budget": 512,
+    "samples": 3
+  },
+  "search_decisions": 4171,
+  "search_wins": 64,
+  "seed_start": 0,
+  "total_actions": 7994
+}

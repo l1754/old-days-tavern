@@ -8,6 +8,14 @@
 
 [![地精大战侏儒第 6 回合，机械法对阵术士，右侧为对局记录](docs/screenshots/battle.png)](docs/screenshots/battle.png)
 
+### 对局界面
+
+| 起手换牌 | 对局进行中 |
+| :---: | :---: |
+| [![经典版动物园对猎人起手换牌](docs/screenshots/match-mulligan.png)](docs/screenshots/match-mulligan.png) | [![经典版动物园对猎人第 4 回合](docs/screenshots/match-start.png)](docs/screenshots/match-start.png) |
+
+[![选择随从站位，右侧显示卡牌详情](docs/screenshots/match-placement.png)](docs/screenshots/match-placement.png)
+
 ## 版本与卡组
 
 在首页切换版本。三个版本均支持九个职业，共有 63 套预设卡组。

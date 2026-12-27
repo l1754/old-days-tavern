@@ -6,6 +6,8 @@
 
 单文件版可直接运行，首次启动需要约 1 GB 缓存空间。程序未签名，Windows 可能显示安全提示。
 
+[![地精大战侏儒第 6 回合，机械法对阵术士，右侧为对局记录](docs/screenshots/battle.png)](docs/screenshots/battle.png)
+
 ## 版本与卡组
 
 在首页切换版本。三个版本均支持九个职业，共有 63 套预设卡组。
@@ -24,6 +26,14 @@
 - **历史战绩**　可按卡组查看胜率、净胜场和近期走势，也可按对手职业查看交手记录。
 
 大模型功能需要自行配置。相关对局信息、组牌文字或截图会发送给所选服务商，可能产生费用。
+
+## 界面截图
+
+| 首页与版本选择 | 卡组库与费用曲线 |
+| :---: | :---: |
+| [![选择地精大战侏儒和机械法卡组](docs/screenshots/home.png)](docs/screenshots/home.png) | [![卡组库中的零件法牌表与费用分布](docs/screenshots/library.png)](docs/screenshots/library.png) |
+| **编辑卡组** | **历史战绩（示例数据）** |
+| [![编辑机械法卡组，查看已选卡牌](docs/screenshots/builder.png)](docs/screenshots/builder.png) | [![按卡组查看场次、胜率和净胜场](docs/screenshots/records.png)](docs/screenshots/records.png) |
 
 ## 在 Windows 上开发
 

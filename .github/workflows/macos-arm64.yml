@@ -52,7 +52,7 @@ jobs:
           app="${apps[0]}"
           executable=$(/usr/libexec/PlistBuddy -c 'Print CFBundleExecutable' "$app/Contents/Info.plist")
           file "$app/Contents/MacOS/$executable"
-          lipo -verify_arch arm64 "$app/Contents/MacOS/$executable"
+          lipo "$app/Contents/MacOS/$executable" -verify_arch arm64
       - uses: actions/upload-artifact@v4
         with:
           name: old-days-tavern-macos-arm64

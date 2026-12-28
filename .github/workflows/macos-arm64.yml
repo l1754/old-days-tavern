@@ -29,10 +29,12 @@ jobs:
           npm ci
           npm test
           npm run build
-      - name: Native platform tests
-        run: cargo test --locked --manifest-path apps/desktop/src-tauri/Cargo.toml --lib
       - name: Create macOS icon
         run: bash scripts/macos_icon.sh
+      - name: Native platform tests
+        env:
+          RUST_MIN_STACK: 16777216
+        run: cargo test --locked --manifest-path apps/desktop/src-tauri/Cargo.toml --lib
       - name: Build ARM64 application and disk image
         working-directory: apps/desktop
         run: npm run tauri -- build --target aarch64-apple-darwin --bundles dmg --config src-tauri/tauri.macos.conf.json -- --locked

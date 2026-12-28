@@ -1,5 +1,21 @@
 import type { CardDef } from "./types";
 import { displayCardText } from "./cardText";
+import { raceLabel } from "./cards";
+
+export function DeckCardName({
+  name,
+  race,
+}: {
+  name: string;
+  race?: CardDef["race"];
+}) {
+  return (
+    <>
+      {name}
+      {race && <span className="deck-tribe">{raceLabel(race)}</span>}
+    </>
+  );
+}
 
 export function summarizeDeck(deck: string[], cardMap: Map<string, CardDef>) {
   const counts = new Map<string, number>();
@@ -11,6 +27,7 @@ export function summarizeDeck(deck: string[], cardMap: Map<string, CardDef>) {
         id,
         count,
         cost: card?.cost,
+        race: card?.kind === "Minion" ? card.race : undefined,
         name: card ? displayCardText(card.name) : id,
       };
     })

@@ -1,5 +1,7 @@
 import { expect, test } from "vitest";
 import type { ReactElement } from "react";
+import { renderToStaticMarkup } from "react-dom/server";
+import { DeckCardName, summarizeDeck } from "./DeckSummary";
 import { CardWatermark, RaceBadge } from "./CardArt";
 import { keywordChips, raceLabel, raceShortLabel } from "./cards";
 import type { CardDef } from "./types";
@@ -20,6 +22,8 @@ test("every card kind and tribe gets a 24x24 watermark", () => {
     ["Minion", "Pirate"],
     ["Minion", "Dragon"],
     ["Minion", "Totem"],
+    ["Minion", "Mech"],
+    ["Minion", "Demon"],
     ["Spell", undefined],
     ["Weapon", undefined],
   ] as const) {
@@ -27,6 +31,37 @@ test("every card kind and tribe gets a 24x24 watermark", () => {
     expect(element.type).toBe("svg");
     expect(element.props.viewBox).toBe("0 0 24 24");
     expect(element.props.children).toBeTruthy();
+  }
+});
+
+test("seven tribes and untyped minions have distinct emblems", () => {
+  const races = [
+    undefined,
+    "Mech",
+    "Demon",
+    "Totem",
+    "Beast",
+    "Murloc",
+    "Pirate",
+    "Dragon",
+  ] as const;
+  expect(
+    new Set(
+      races.map((race) =>
+        renderToStaticMarkup(<CardWatermark kind="Minion" race={race} />),
+      ),
+    ).size,
+  ).toBe(8);
+});
+
+test("deck rows take the full tribe from the selected version", () => {
+  for (const race of [undefined, "Mech"] as const) {
+    const card = { kind: "Minion", name: "麦田傀儡", race } as CardDef;
+    const row = summarizeDeck(["a", "a"], new Map([["a", card]])).selected[0];
+    expect(row.count).toBe(2);
+    const text = renderToStaticMarkup(<DeckCardName {...row} />);
+    if (race) expect(text).toContain("机械");
+    else expect(text).toBe("麦田傀儡");
   }
 });
 

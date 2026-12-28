@@ -1,6 +1,6 @@
 [package]
 name = "classic-desktop"
-version = "0.60.26"
+version = "0.60.27"
 edition = "2021"
 publish = false
 

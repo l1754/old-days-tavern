@@ -1203,7 +1203,14 @@ select {
   padding: 18px 0;
   text-align: center;
 }
-.deck-picked span:nth-child(2) {
+.deck-tribe {
+  display: inline-block;
+  margin-inline-start: 0.45em;
+  color: #b2d9c4;
+  font-size: 0.9em;
+  white-space: nowrap;
+}
+.deck-picked li > span:nth-child(2) {
   overflow-wrap: anywhere;
 }
 .deck-picked b {

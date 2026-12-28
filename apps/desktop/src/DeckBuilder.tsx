@@ -1,5 +1,5 @@
 import { CardTip, useCardTip } from "./CardTip";
-import { ManaCurve, summarizeDeck } from "./DeckSummary";
+import { DeckCardName, ManaCurve, summarizeDeck } from "./DeckSummary";
 import { useEffect, useMemo, useRef, useState } from "react";
 import { bridge } from "./bridge";
 import { displayCardText } from "./cardText";
@@ -405,7 +405,7 @@ export function DeckBuilder({
               {selected.length === 0 && (
                 <li className="deck-empty">从卡池中加入卡牌</li>
               )}
-              {selected.map(({ id, count, name, cost }) => (
+              {selected.map(({ id, count, name, cost, race }) => (
                 <li
                   key={id}
                   onMouseMove={(e) => {
@@ -422,7 +422,7 @@ export function DeckBuilder({
                       tip?.id === id ? "picked-details" : undefined
                     }
                   >
-                    {name}
+                    <DeckCardName name={name} race={race} />
                   </span>
                   <b>×{count}</b>
                   <button

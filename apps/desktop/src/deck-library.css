@@ -304,6 +304,7 @@
   border: 1px solid #588bb1;
 }
 .library-cards small {
+  flex: none;
   margin-left: auto;
   color: #f5dc9c;
 }

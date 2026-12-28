@@ -8,7 +8,7 @@ import {
   groupDecks,
   selectableDeck,
 } from "./deckLibrary";
-import { ManaCurve, summarizeDeck } from "./DeckSummary";
+import { DeckCardName, ManaCurve, summarizeDeck } from "./DeckSummary";
 import type { Bootstrap, DeckLibraryEntry, SavedDeckView } from "./types";
 
 export type BrowseProps = {
@@ -347,7 +347,9 @@ export function DeckBrowser({
                   onMouseLeave={() => setTip(undefined)}
                 >
                   <b>{c.cost ?? "?"}</b>
-                  <span>{c.name}</span>
+                  <span>
+                    <DeckCardName name={c.name} race={c.race} />
+                  </span>
                   <small>×{c.count}</small>
                 </li>
               ),

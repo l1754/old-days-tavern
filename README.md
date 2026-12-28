@@ -2,7 +2,7 @@
 
 旧日酒馆是一款 Windows 单机卡牌游戏，按《炉石传说》的历史版本提供卡池和对战规则。默认使用本地 AI，无需联网或登录。
 
-[下载 Windows x64 单文件版（456 MB）](https://github.com/l1754/old-days-tavern/releases/download/v0.60.26/Old-Days-Tavern-0.60.26-win-x64.exe) · [ZIP 版与校验值](https://github.com/l1754/old-days-tavern/releases/tag/v0.60.26) · [0.60.26 更新说明](docs/RELEASE_06026.md)
+[下载 Windows x64 单文件版（456 MB）](https://github.com/l1754/old-days-tavern/releases/download/v0.60.27/Old-Days-Tavern-0.60.27-win-x64.exe) · [Windows ZIP、Mac M 系列版与校验值](https://github.com/l1754/old-days-tavern/releases/tag/v0.60.27) · [0.60.27 更新说明](docs/RELEASE_06027.md)
 
 单文件版可直接运行，首次启动需要约 1 GB 缓存空间。程序未签名，Windows 可能显示安全提示。
 

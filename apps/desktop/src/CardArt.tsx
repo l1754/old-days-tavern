@@ -43,6 +43,31 @@ export function CardWatermark({
         </g>
       </svg>
     );
+  if (race === "Mech")
+    return (
+      <svg {...common}>
+        {strokePath(
+          "M10 2h4l.5 2.8 2.4 1.4 2.7-.9 2 3.4-2.2 1.9v2.8l2.2 1.9-2 3.4-2.7-.9-2.4 1.4L14 22h-4l-.5-2.8-2.4-1.4-2.7.9-2-3.4 2.2-1.9v-2.8L2.4 8.7l2-3.4 2.7.9 2.4-1.4z",
+        )}
+        <circle cx="12" cy="12" r="3.5" />
+      </svg>
+    );
+  if (race === "Demon")
+    return (
+      <svg {...common}>
+        {strokePath("M3 3q3 5 9 4 6 1 9-4 0 6-3 8v5l-6 5-6-5v-5Q3 9 3 3z")}
+        {strokePath("M8.5 12l2 1.5m5-1.5-2 1.5M12 17v3")}
+      </svg>
+    );
+  if (race === "Totem")
+    return (
+      <svg {...common}>
+        {strokePath(
+          "M7 4h10v12l-5 3-5-3zM5 21h14M7 8 2 6l1 5 4 2m10-5 5-2-1 5-4 2",
+        )}
+        {strokePath("M9 9l3 2 3-2m-3 2v4")}
+      </svg>
+    );
   if (race === "Beast")
     return (
       <svg {...common} className="filled">

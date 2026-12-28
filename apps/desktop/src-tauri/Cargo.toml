@@ -29,6 +29,11 @@ game-storage = { path = "../../../crates/game-storage" }
 [target.'cfg(windows)'.dependencies]
 windows-sys = { version = "0.61.2", features = ["Win32_Networking_WinHttp", "Win32_Security_Cryptography", "Win32_UI_Shell", "Win32_UI_WindowsAndMessaging"] }
 
+[target.'cfg(target_os = "macos")'.dependencies]
+reqwest = { version = "0.12", default-features = false, features = ["blocking", "rustls-tls"] }
+security-framework = "3"
+ring = "0.17"
+
 [features]
 custom-protocol = ["tauri/custom-protocol"]
 

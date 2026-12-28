@@ -385,7 +385,19 @@ pub(super) fn open_deck_library_directory(state: tauri::State<'_, AppState>) -> 
             })?;
         Ok(())
     }
-    #[cfg(not(windows))]
+    #[cfg(target_os = "macos")]
+    {
+        let status = std::process::Command::new("/usr/bin/open")
+            .arg(&store.store.directory)
+            .status()
+            .map_err(|_| "无法打开卡组库目录")?;
+        if status.success() {
+            Ok(())
+        } else {
+            Err("无法打开卡组库目录".into())
+        }
+    }
+    #[cfg(not(any(windows, target_os = "macos")))]
     Err("当前平台不支持打开资源管理器，请使用显示的卡组库目录".into())
 }
 

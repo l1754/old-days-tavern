@@ -198,7 +198,17 @@ fn signature(n: &[u8], e: &[u8], data: &[u8], sig: &[u8]) -> bool {
         valid
     }
 }
-#[cfg(not(windows))]
+#[cfg(target_os = "macos")]
+fn signature(n: &[u8], e: &[u8], data: &[u8], sig: &[u8]) -> bool {
+    if !(256..=1024).contains(&n.len()) || sig.len() != n.len() || !(1..=8).contains(&e.len()) {
+        return false;
+    }
+    ring::signature::RsaPublicKeyComponents { n, e }
+        .verify(&ring::signature::RSA_PKCS1_2048_8192_SHA256, data, sig)
+        .is_ok()
+}
+
+#[cfg(not(any(windows, target_os = "macos")))]
 fn signature(_: &[u8], _: &[u8], _: &[u8], _: &[u8]) -> bool {
     false
 }
@@ -327,7 +337,23 @@ fn browser(url: &Url) -> Res<()> {
     }
     Ok(())
 }
-#[cfg(not(windows))]
+#[cfg(target_os = "macos")]
+fn browser(url: &Url) -> Res<()> {
+    if url.scheme() != "https" {
+        return Err("授权地址无效".into());
+    }
+    let status = std::process::Command::new("/usr/bin/open")
+        .arg(url.as_str())
+        .status()
+        .map_err(|_| "无法打开浏览器")?;
+    if status.success() {
+        Ok(())
+    } else {
+        Err("无法打开浏览器".into())
+    }
+}
+
+#[cfg(not(any(windows, target_os = "macos")))]
 fn browser(_: &Url) -> Res<()> {
     Err("需要 Windows 客户端".into())
 }

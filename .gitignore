@@ -9,13 +9,4 @@ apps/desktop/dist/
 apps/desktop/src-tauri/target*/
 *.tsbuildinfo
 
-.env
-.env.*
-*.pem
-*.pfx
-*.key
-*.tavern.json
-/.harness/
-/%SystemDrive%/
-/Microsoft/
-/Game*.tools*/
+/apps/desktop/src-tauri/icons/icon.icns

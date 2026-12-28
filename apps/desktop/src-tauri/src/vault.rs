@@ -54,13 +54,15 @@ fn protect(bytes: &mut [u8], encrypt: bool) -> Result<Vec<u8>, String> {
         Ok(data)
     }
 }
-#[cfg(not(windows))]
+#[cfg(not(any(windows, target_os = "macos")))]
 fn protect(_: &mut [u8], _: bool) -> Result<Vec<u8>, String> {
     Err(ERROR.into())
 }
+#[cfg(not(target_os = "macos"))]
 fn file(slot: &str) -> Result<PathBuf, String> {
     Ok(ROOT.get().ok_or(ERROR)?.join(format!("{slot}.bin")))
 }
+#[cfg(not(target_os = "macos"))]
 fn store(path: &Path, bytes: Option<Vec<u8>>) -> Result<(), String> {
     let _guard = WRITE.lock().map_err(|_| ERROR)?;
     let Some(mut raw) = bytes else {
@@ -77,14 +79,40 @@ fn store(path: &Path, bytes: Option<Vec<u8>>) -> Result<(), String> {
         .and_then(|_| fs::rename(&temp, path))
         .map_err(|_| ERROR.to_owned())
 }
+#[cfg(not(target_os = "macos"))]
 pub fn save(slot: &str, bytes: Option<Vec<u8>>) -> Result<(), String> {
     store(&file(slot)?, bytes)
 }
+#[cfg(not(target_os = "macos"))]
 pub fn read(slot: &str) -> Result<Option<Vec<u8>>, String> {
     match fs::read(file(slot)?) {
         Ok(mut b) => protect(&mut b, false).map(Some),
         Err(e) if e.kind() == std::io::ErrorKind::NotFound => Ok(None),
         _ => Err(ERROR.into()),
+    }
+}
+// Generic passwords are stored in the user's login Keychain.
+#[cfg(target_os = "macos")]
+const SERVICE: &str = "local.olddays.hearthstone.model-access";
+#[cfg(target_os = "macos")]
+pub fn save(slot: &str, bytes: Option<Vec<u8>>) -> Result<(), String> {
+    use security_framework::passwords::{delete_generic_password, set_generic_password};
+    let _guard = WRITE.lock().map_err(|_| ERROR)?;
+    match bytes {
+        Some(raw) => set_generic_password(SERVICE, slot, &raw).map_err(|_| ERROR.into()),
+        None => match delete_generic_password(SERVICE, slot) {
+            Ok(()) => Ok(()),
+            Err(e) if e.code() == -25300 => Ok(()), // errSecItemNotFound
+            Err(_) => Err(ERROR.into()),
+        },
+    }
+}
+#[cfg(target_os = "macos")]
+pub fn read(slot: &str) -> Result<Option<Vec<u8>>, String> {
+    match security_framework::passwords::get_generic_password(SERVICE, slot) {
+        Ok(bytes) => Ok(Some(bytes)),
+        Err(e) if e.code() == -25300 => Ok(None),
+        Err(_) => Err(ERROR.into()),
     }
 }
 #[tauri::command]

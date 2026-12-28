@@ -19,7 +19,7 @@ fn state_and_issued_client_are_required() {
 }
 
 // Self-contained synthetic public key and signed fixture. No private key or account.
-#[cfg(windows)]
+#[cfg(any(windows, target_os = "macos"))]
 #[test]
 fn verify_signed_id_and_reject_wrong_nonce_audience_and_signature() {
     let jwks = json!({"keys":[{"kid":"test","kty":"RSA","n":"y9AQBYUYx0SuO20564FcuHN6Tf1bK_SG-KRxxZ0DT4HqVteA8tujhGEjBD5rvLQ9BegRq9sGSY2pmqdZHCGn83El6HcZUKBfTNQHD8zk60xg5htcCI2oAcnCP5gSeg3-4_8uNFMcMrbjasYKdeKA0SOHIykLX_R-tK3T7ItvHblc1XO8NHJYms_HkGOGQY2C85UEoXklJnAA6efO63QNcxPRgG_MJE9liu0rWAu9QHG-CYMuHkVaW1UB6hZStWb86HgTpObpzl-fI5Wkp0BZsmT0h-2z3fVKQI8y-b_peDxt6ICXOTqxQ6Wd62HEDIIf_oFKLQSLutlccGDRi_CUFw","e":"AQAB"}]});

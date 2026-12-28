@@ -198,7 +198,7 @@ fn decode_reply(raw: &[u8], usage: &mut Value) -> Result<Value, String> {
     Ok(value)
 }
 
-#[cfg(not(windows))]
+#[cfg(not(any(windows, target_os = "macos")))]
 pub(super) fn http(
     _: &Url,
     _: &str,
@@ -209,6 +209,96 @@ pub(super) fn http(
     _: &Progress,
 ) -> Result<Vec<u8>, String> {
     Err("需要 Windows 客户端".into())
+}
+
+#[cfg(target_os = "macos")]
+pub(super) fn http(
+    url: &Url,
+    key: &str,
+    body: &[u8],
+    timeout_ms: i32,
+    method: &str,
+    content_type: &str,
+    progress: &Progress,
+) -> Result<Vec<u8>, String> {
+    use std::io::Read;
+    use std::time::Duration;
+    if !key.bytes().all(|b| b.is_ascii_graphic()) || timeout_ms <= 0 {
+        return Err("凭据或超时参数无效".into());
+    }
+    progress.mark(Stage::Connecting);
+    let mut builder = reqwest::blocking::Client::builder()
+        .redirect(reqwest::redirect::Policy::none())
+        .connect_timeout(Duration::from_secs(10))
+        .timeout(Duration::from_millis(timeout_ms as u64));
+    if matches!(url.host_str(), Some("localhost" | "127.0.0.1" | "[::1]")) {
+        builder = builder.no_proxy();
+    }
+    let client = builder.build().map_err(|_| "无法初始化模型网络连接")?;
+    let verb = reqwest::Method::from_bytes(method.as_bytes()).map_err(|_| "请求方法无效")?;
+    let mut request = client
+        .request(verb, url.clone())
+        .header(reqwest::header::CONTENT_TYPE, content_type)
+        .body(body.to_vec());
+    if !key.is_empty() {
+        request = request.bearer_auth(key);
+    }
+    progress.mark(Stage::Waiting);
+    let classify = |e: reqwest::Error| {
+        if e.is_timeout() {
+            format!("模型响应超时（{} 秒）", timeout_ms / 1000)
+        } else if e.is_connect() {
+            "无法连接模型接口，请检查网络或 TLS".into()
+        } else {
+            "模型网络请求失败".into()
+        }
+    };
+    let mut response = request.send().map_err(classify)?;
+    let status = response.status().as_u16();
+    let limit = if status == 200 {
+        4 * 1024 * 1024
+    } else {
+        16384
+    };
+    let mut out = Vec::new();
+    let mut buf = [0u8; 8192];
+    loop {
+        let n = response
+            .read(&mut buf)
+            .map_err(|_| format!("模型响应读取失败或超时（{} 秒）", timeout_ms / 1000))?;
+        if n == 0 {
+            break;
+        }
+        progress.received(&buf[..n]);
+        if out.len() + n > limit {
+            if status != 200 {
+                break;
+            }
+            return Err("模型响应过长".into());
+        }
+        out.extend_from_slice(&buf[..n]);
+    }
+    if status != 200 {
+        let detail = serde_json::from_slice(&out)
+            .ok()
+            .as_ref()
+            .and_then(service_error);
+        let reason = detail.unwrap_or(match status {
+            400 | 422 => "模型请求参数不受支持",
+            401 => "模型认证失败，请检查密钥或登录状态",
+            402 => "模型账户余额不足",
+            403 => "模型访问受限",
+            404 => "未找到接口或模型",
+            408 | 504 => "模型服务响应超时",
+            413 => "请求内容过长",
+            429 => "模型请求受限，请稍后重试",
+            500..=599 => "模型服务暂时不可用",
+            _ => "模型请求失败，请检查模型和接口",
+        });
+        return Err(format!("{reason}（HTTP {status}）"));
+    }
+    progress.mark(Stage::Checking);
+    Ok(out)
 }
 
 #[cfg(windows)]

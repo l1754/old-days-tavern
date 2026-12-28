@@ -40,12 +40,19 @@ jobs:
         run: npm run tauri -- build --target aarch64-apple-darwin --bundles dmg --config src-tauri/tauri.macos.conf.json -- --locked
       - name: Verify executable architecture
         run: |
-          app="apps/desktop/src-tauri/target/aarch64-apple-darwin/release/bundle/macos/旧日酒馆.app"
-          test -d "$app"
+          set -euo pipefail
+          dmg=$(find apps/desktop/src-tauri/target/aarch64-apple-darwin/release/bundle/dmg -name '*.dmg' -print -quit)
+          test -f "$dmg"
+          mount=$(mktemp -d)
+          hdiutil attach "$dmg" -readonly -nobrowse -mountpoint "$mount"
+          trap 'hdiutil detach "$mount"; rmdir "$mount"' EXIT
+          shopt -s nullglob
+          apps=("$mount"/*.app)
+          test "${#apps[@]}" -eq 1
+          app="${apps[0]}"
           executable=$(/usr/libexec/PlistBuddy -c 'Print CFBundleExecutable' "$app/Contents/Info.plist")
           file "$app/Contents/MacOS/$executable"
           lipo -verify_arch arm64 "$app/Contents/MacOS/$executable"
-          find apps/desktop/src-tauri/target/aarch64-apple-darwin/release/bundle/dmg -name '*.dmg' -print -quit | grep .
       - uses: actions/upload-artifact@v4
         with:
           name: old-days-tavern-macos-arm64

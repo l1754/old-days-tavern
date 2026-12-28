@@ -10,6 +10,14 @@ use game_storage::{
 use serde::Serialize;
 use std::path::{Path, PathBuf};
 
+fn roaming_data_dir() -> Option<PathBuf> {
+    let override_dir = std::env::var_os("APPDATA").map(PathBuf::from);
+    #[cfg(target_os = "macos")]
+    return override_dir.or_else(dirs::data_dir);
+    #[cfg(not(target_os = "macos"))]
+    override_dir
+}
+
 /// Capture before prepare_data_dir mutates WebView/OLDAYS environment.
 pub(super) fn capture_library(identifier: &str) -> Result<DeckLibrary, String> {
     let mut roots = vec![];
@@ -31,14 +39,12 @@ pub(super) fn capture_library(identifier: &str) -> Result<DeckLibrary, String> {
         }
     }
     roots.push(std::env::temp_dir().join(identifier));
-    resolve_library(std::env::var_os("APPDATA").map(PathBuf::from), roots)
+    resolve_library(roaming_data_dir(), roots)
 }
 fn folders(state: &AppState, requested: Option<&str>) -> Result<DeckFolders, String> {
     let old = state.deck_library.as_ref().map_err(Clone::clone)?;
     // An isolated APPDATA must never lead a test into the real Documents folder.
-    let roaming = std::env::var_os("APPDATA")
-        .map(PathBuf::from)
-        .ok_or("缺少 APPDATA")?;
+    let roaming = roaming_data_dir().ok_or("无法定位应用数据目录")?;
     let docs = if dirs::data_dir().as_deref() == Some(roaming.as_path()) {
         dirs::document_dir().ok_or("无法定位我的文档")?
     } else {

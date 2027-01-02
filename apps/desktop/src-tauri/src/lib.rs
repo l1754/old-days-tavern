@@ -1351,6 +1351,7 @@ pub fn run() {
         .invoke_handler(tauri::generate_handler![
             vault::model_preferences,
             battle_ai::battle_history,
+            battle_ai::duel_view,
             chatgpt::plan_status,
             chatgpt::plan_login,
             chatgpt::plan_logout,

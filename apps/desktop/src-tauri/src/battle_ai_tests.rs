@@ -39,6 +39,36 @@ fn setup(mode: Mode, base: String) -> Setup {
     }
 }
 #[test]
+fn duel_view_is_read_only_seat_scoped_and_rejects_takeover() {
+    let (_, session) = game();
+    let mut ai = Match::new(Some(setup(Mode::Duel, String::new())));
+    for viewer in [PlayerId::One, PlayerId::Two] {
+        ai.history.push(Entry {
+            turn: 1,
+            viewer,
+            model: "test".into(),
+            messages: json!({"prompt":"private"}),
+            answer: json!({"action_id":2,"reason":format!("{viewer:?}"),"plan":"留牌","private":"secret"}),
+        });
+    }
+    assert!(ai.spectator_view(&session, "old", PlayerId::One).is_err());
+    for viewer in [PlayerId::One, PlayerId::Two] {
+        let view = ai.spectator_view(&session, "test", viewer).unwrap();
+        let mut expected = session.snapshot(viewer).observation;
+        expected.legal_actions.clear();
+        assert_eq!(view.snapshot.observation, expected);
+        assert_eq!(
+            view.notes,
+            vec![json!({"turn":1,"model":"test","lines":[format!("{viewer:?}"),"留牌"]})]
+        );
+    }
+    ai.setup = Some(setup(Mode::Hybrid, String::new()));
+    assert!(ai.spectator_view(&session, "test", PlayerId::Two).is_err());
+    ai.setup = None;
+    assert!(ai.spectator_view(&session, "test", PlayerId::Two).is_err());
+}
+
+#[test]
 fn hybrid_filters_search_choices_and_limits_calls() {
     let (_, mut session) = game();
     let mut ai = Match::new(Some(setup(Mode::Hybrid, "http://127.0.0.1:1/v1".into())));

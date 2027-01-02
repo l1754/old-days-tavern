@@ -3,6 +3,7 @@ import { Modal } from "./Modal";
 import { BattleEffects, matchResult, type Frame } from "./battleEffects";
 import { BattleSound, theme } from "./battleSound";
 import "./battle-media.css";
+import { useTableTheme } from "./themes/ThemePicker";
 
 const key = "old-days.media.v1";
 function settings() {
@@ -61,6 +62,7 @@ export function BattleMedia({
     }
   >;
 }) {
+  const themePicker = useTableTheme();
   const [prefs, setPrefs] = useState(settings);
   const [open, setOpen] = useState(false);
   const [listen, setListen] = useState(false);
@@ -156,7 +158,7 @@ export function BattleMedia({
           hero: actor?.class,
           spell: card?.kind === "Spell" ? card.name : undefined,
           weapon:
-            !!actor?.weapon &&
+            (!!actor?.weapon || f.brokenOnSwing === true) &&
             !!f.attacker &&
             typeof f.attacker === "object" &&
             "Hero" in f.attacker,
@@ -199,17 +201,18 @@ export function BattleMedia({
       <button
         className="header-settings"
         onClick={() => setOpen(true)}
-        aria-label="动效与声音"
+        aria-label="设置"
       >
-        ♫ 影音
+        ⚙ 设置
       </button>
       {open && (
-        <Modal label="动效与声音" onClose={close}>
+        <Modal label="设置" onClose={close}>
           <section className="replay-panel media-panel">
             <header>
-              <h2>动效与声音</h2>
+              <h2>设置</h2>
               <button onClick={close}>完成</button>
             </header>
+            {themePicker}
             <label>
               动作动画
               <select

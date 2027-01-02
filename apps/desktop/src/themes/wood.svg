@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="512" height="512">
+<filter id="w">
+<feTurbulence baseFrequency=".005 .018" numOctaves="3" stitchTiles="stitch" result="noise"/>
+<feTurbulence type="fractalNoise" baseFrequency=".003 .18" numOctaves="3" stitchTiles="stitch"/>
+<feDisplacementMap in2="noise" scale="32" xChannelSelector="R" yChannelSelector="G"/>
+<feColorMatrix type="saturate" values="0"/>
+</filter>
+<rect width="100%" height="100%" filter="url(#w)" opacity=".85"/>
+</svg>

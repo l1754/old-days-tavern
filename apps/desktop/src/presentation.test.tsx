@@ -77,6 +77,8 @@ vi.mock("./bridge", () => ({
     bootstrap: vi.fn(() => new Promise(() => {})),
     snapshot: vi.fn(async () => null),
     pollTimer: vi.fn(async () => null),
+    duelView: vi.fn(),
+    battleControl: vi.fn(),
     submit: vi.fn(),
     listDecks: vi.fn(),
     save: vi.fn(),
@@ -100,6 +102,7 @@ vi.mock("./DeckBuilder", () => ({
 import v46Cards from "../../../content/cards/classic-4944-classes-v46.json";
 import v47Cards from "../../../content/cards/classic-4944-classes-v47.json";
 import { App } from "./App";
+import { Tactics } from "./DuelView";
 import { BattleModels, initialSettings } from "./BattleModels";
 import { PublicEvidencePanel } from "./PublicEvidencePanel";
 import { DeckLibraryPanel } from "./DeckLibraryPanel";
@@ -1622,6 +1625,7 @@ test("duel sends both models only on start and disables manual play", async () =
   state.observation.legal_actions = [
     { action_id: 1, action: { type: "EndTurn" } },
   ];
+  vi.mocked(bridge.duelView).mockResolvedValue({ snapshot: state, notes: [] });
   vi.mocked(bridge.start).mockResolvedValueOnce(state);
   find((n) => n.props.className === "tavern-play").props.onClick();
   await flush();
@@ -1631,7 +1635,61 @@ test("duel sends both models only on start and disables manual play", async () =
     one: { model: "A" },
     two: { model: "B" },
   });
-  expect(text(tree)).toContain("内战观战");
+  expect(text(tree)).toContain("一号位视角");
+  expect(bridge.duelView).toHaveBeenCalledWith(state.game_id, "One");
+  const panelButton = (label: string) =>
+    find((n) => n.type === "button" && text(n) === label);
+  expect(panelButton("AI 思考").props["aria-pressed"]).toBe(true);
+  expect(find((n) => n.type === Tactics).props.viewer).toBe("One");
+  panelButton("对局记录").props.onClick();
+  render();
+  expect(panelButton("对局记录").props["aria-pressed"]).toBe(true);
+  expect(nodes(tree).some((n) => n.type === Tactics)).toBe(false);
+  const other = structuredClone(state);
+  other.observation.viewer = "Two";
+  other.observation.hand[0].name = "二号位专属手牌";
+  other.observation.legal_actions = [];
+  const notes = [{ turn: 1, model: "B", lines: ["保留手牌"] }];
+  vi.mocked(bridge.duelView).mockResolvedValue({ snapshot: other, notes });
+  find((n) => n.props.title === "切换观战视角").props.onClick();
+  render();
+  await flush();
+  expect(bridge.duelView).toHaveBeenCalledWith(state.game_id, "Two");
+  expect(text(tree)).toContain("二号位专属手牌");
+  expect(
+    nodes(tree)
+      .filter((n) => n.props.className === "hero")
+      .map((n) => n.props["data-player"]),
+  ).toEqual(["One", "Two"]);
+  find((n) => n.type === "button" && text(n) === "AI 思考").props.onClick();
+  render();
+  await flush();
+  expect(find((n) => n.type === Tactics).props).toMatchObject({
+    viewer: "Two",
+    notes,
+  });
+  panelButton("AI 思考").props.onClick();
+  render();
+  expect(panelButton("AI 思考").props["aria-pressed"]).toBe(true);
+  vi.mocked(bridge.duelView).mockResolvedValue({ snapshot: state, notes: [] });
+  state.observation.turn += 2;
+  render();
+  await flush();
+  expect(find((n) => n.type === Tactics).props.viewer).toBe("One");
+  expect(text(tree)).not.toContain("二号位专属手牌");
+  state.observation.turn++;
+  state.observation.active_player = "Two";
+  other.observation.turn = state.observation.turn;
+  other.observation.active_player = "Two";
+  vi.mocked(bridge.duelView).mockResolvedValue({ snapshot: other, notes });
+  render();
+  await flush();
+  expect(find((n) => n.type === Tactics).props.viewer).toBe("Two");
+  expect(text(tree)).toContain("二号位专属手牌");
   expect(nodes(tree).some((n) => n.props.className === "end-turn")).toBe(false);
+  find((n) => n.type === "button" && text(n) === "接管对局").props.onClick();
+  await flush();
+  expect(text(tree)).not.toContain("二号位专属手牌");
+  expect(nodes(tree).some((n) => n.type === Tactics)).toBe(false);
   expect(bridge.submit).not.toHaveBeenCalled();
 });

@@ -4,9 +4,9 @@
   overflow: auto;
   padding: 22px;
   display: block;
-  color: #ebe5cc;
-  background: #132921;
-  border: 1px solid #7e8254;
+  color: var(--fg);
+  background: var(--panel);
+  border: 1px solid var(--line);
   border-radius: 16px;
 }
 .assistant header,
@@ -22,7 +22,7 @@
   margin: 0;
 }
 .assistant header span {
-  color: #b0c5b7;
+  color: var(--muted);
 }
 .assistant header button,
 .assistant-controls button:last-child {
@@ -49,8 +49,8 @@
   width: 100%;
   min-width: 0;
   padding: 10px;
-  background: #0f201c;
-  color: #f4ebd3;
+  background: var(--canvas);
+  color: var(--fg);
   border: 1px solid #49634f;
   border-radius: 7px;
   font: inherit;
@@ -69,7 +69,7 @@
   max-height: 120px;
   margin: 14px 0;
   line-height: 1.8;
-  color: #b0c5b7;
+  color: var(--muted);
   overflow-wrap: anywhere;
 }
 .assistant-controls img {
@@ -81,7 +81,7 @@
   display: flex;
   flex-direction: column;
   gap: 12px;
-  background: #0f211b;
+  background: var(--canvas);
   border-radius: 10px;
   padding: 16px;
   min-height: 280px;
@@ -99,7 +99,7 @@
   padding-right: 10px;
 }
 .assistant-preview strong {
-  color: #e7c480;
+  color: var(--gold);
 }
 .assistant [role="alert"] {
   color: #ffb194;
@@ -137,7 +137,7 @@
   display: grid;
   grid-template-columns: repeat(4, minmax(0, 1fr));
   gap: 5px;
-  background: #0b1c17;
+  background: var(--canvas);
   padding: 5px;
   border-radius: 11px;
 }
@@ -147,15 +147,15 @@
 .model-dialog nav button[aria-pressed="false"] {
   background: transparent;
   border-color: transparent;
-  color: #bcd2c4;
+  color: var(--muted);
 }
 .model-dialog nav button[aria-pressed="false"]:hover {
-  background: #233f33;
-  color: #fff4db;
+  background: var(--control);
+  color: var(--fg);
 }
 .model-dialog nav button[aria-pressed="true"] {
-  color: #ffe1a0;
-  background: #51482e;
+  color: var(--gold);
+  background: var(--selection);
   border-color: #c8a65a;
 }
 .model-scroll {
@@ -172,7 +172,7 @@
 }
 .model-seats > section {
   border: 1px solid #43604e;
-  background: #10241d;
+  background: var(--canvas);
   padding: var(--form-gap);
   border-radius: 12px;
   min-width: 0;
@@ -180,7 +180,7 @@
 }
 .model-seats > section > header {
   align-items: center;
-  color: #e5c685;
+  color: var(--gold);
   margin-bottom: 12px;
 }
 .model-dialog .assistant-config,
@@ -200,7 +200,7 @@
   min-width: 0;
   font-size: 14px;
   line-height: 1.35;
-  color: #c4d7c9;
+  color: var(--muted);
 }
 .model-dialog label:last-child:nth-child(odd) {
   grid-column: 1/-1;
@@ -210,10 +210,10 @@
   height: 39px;
   padding: 7px 10px;
   font-size: 15px;
-  color: #f4ebd3;
+  color: var(--fg);
 }
 .model-dialog label input {
-  background: #0b1b16;
+  background: var(--canvas);
 }
 .model-dialog label input[aria-invalid="true"] {
   border-color: #ec977b;
@@ -228,7 +228,7 @@
 }
 .model-dialog footer small {
   font-size: 13px;
-  color: #b2c9bb;
+  color: var(--muted);
   line-height: 1.5;
   margin-right: auto;
 }
@@ -265,7 +265,7 @@
 }
 .model-dialog p,
 .model-live small {
-  color: #b5c9b9;
+  color: var(--muted);
 }
 .model-live {
   padding: 10px 14px;
@@ -296,7 +296,7 @@
   z-index: 110;
   padding: 18px;
   border: 1px solid #d2b775;
-  background: #112920;
+  background: var(--panel);
   box-shadow: 0 10px 32px #0007;
   border-radius: 14px;
 }
@@ -309,7 +309,7 @@
 }
 .battle-notes summary {
   cursor: pointer;
-  color: #e2c687;
+  color: var(--gold);
 }
 
 .setup-bar .start-game {
@@ -329,7 +329,7 @@
 }
 .plan-access small {
   flex-basis: 100%;
-  color: #b5c9b9;
+  color: var(--muted);
 }
 .assistant .continue-chatgpt {
   background: white;

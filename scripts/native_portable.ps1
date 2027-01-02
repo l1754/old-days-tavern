@@ -121,7 +121,7 @@ foreach($cold in @($false,$true)){
     }
     if($handle -eq [IntPtr]::Zero){throw 'Window missing'}
     $window=[Windows.Automation.AutomationElement]::FromHandle($handle)
-    Invoke-Button '动效与声音'
+    Invoke-Button '设置'
     Invoke-Button '全部静音'
     Invoke-Button '完成'
     Invoke-Button '卡组库'

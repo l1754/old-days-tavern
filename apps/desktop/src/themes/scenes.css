@@ -1,0 +1,103 @@
+/* Scene artwork is decorative. Keep game controls and hit areas in the same places. */
+:root[data-theme] {
+  --surface:
+    linear-gradient(
+      color-mix(in srgb, var(--mid) 48%, transparent),
+      color-mix(in srgb, var(--edge) 56%, transparent)
+    ),
+    var(--scene) center/cover, var(--sky);
+  --home: var(--scene) center/cover, var(--sky);
+}
+:root:is(
+  [data-theme="A"],
+  [data-theme="B"],
+  [data-theme="C"],
+  [data-theme="D"]
+) {
+  --wood: url("./wood.svg") center/100% 100%;
+  --grain: url("./felt.svg");
+  --surface:
+    var(--grain), radial-gradient(ellipse at 50% 44%, #32695a, #0e312d 90%);
+  --home: var(--surface);
+  --blend: soft-light, normal;
+  --tile:
+    url("./hide.svg"), linear-gradient(140deg, var(--control), var(--canvas));
+  --card-stock:
+    url("./paper.svg"),
+    radial-gradient(ellipse at 52% 40%, #fff2d2, #ebd1a1 73%, #cea26c);
+  --back: linear-gradient(140deg, #375375, #17273c);
+  --highlight: linear-gradient(#ffe1a1, #dda75b);
+  --ink: #885725;
+}
+:root[data-theme="A"],
+:root[data-theme="D"] {
+  --home: var(--wood), radial-gradient(ellipse at 50% 40%, #98653e, #351e14);
+}
+:root[data-theme="A"] {
+  --surface: var(--home);
+}
+:root[data-theme="D"] .app-shell {
+  background: var(--wood), linear-gradient(110deg, #61432e, #261814);
+  background-blend-mode: soft-light;
+}
+:root[data-theme="C"] {
+  --surface: url("./pattern.svg"), radial-gradient(ellipse, #42587c, #142138);
+  --blend: normal;
+}
+:root:is([data-theme="A"], [data-theme="B"], [data-theme="C"], [data-theme="D"])
+  .tavern
+  :is(.tavern-versions, .tavern-pair)
+  button {
+  background-blend-mode: soft-light;
+}
+:root:not([data-theme="A"], [data-theme="B"], [data-theme="D"]) .tavern-frame {
+  opacity: 0;
+}
+:root:is([data-theme="E"], [data-theme="J"]) {
+  --back: var(--gold);
+}
+:is([data-theme="E"], [data-theme="J"])
+  .tavern-versions
+  button:not([aria-current])
+  svg {
+  color: var(--ink);
+  filter: none;
+}
+
+:is([data-theme="E"], [data-theme="J"])
+  .game-layout
+  .hero-vitals
+  :is(.health, .health b, .health small) {
+  color: #992a29;
+}
+:is([data-theme="E"], [data-theme="J"]) .game-layout .hero-vitals .attack {
+  color: #805213;
+}
+:is([data-theme="E"], [data-theme="J"]) .game-layout .hero-mana {
+  background: var(--soft);
+}
+:root[data-theme="F"] .tavern-heading h2 {
+  color: var(--gold);
+}
+:root[data-theme="G"] .tavern-heading h2 {
+  text-shadow:
+    3px 3px #d65b87,
+    5px 5px #21183d;
+}
+:root[data-theme="H"] .tavern-heading h2 {
+  color: #55281c;
+}
+[data-theme="I"] .tavern-versions button:not([aria-current]) {
+  background: linear-gradient(#a180db55, #20102edb);
+}
+:root[data-theme="I"] .tavern-heading h2 {
+  color: #ffedcf;
+  text-shadow: 0 0 22px #ebccff;
+}
+:root[data-theme="I"] {
+  --highlight: linear-gradient(110deg, #f7d8a2, #e2b7ff);
+}
+:root[data-theme="K"] .tavern-heading h2 {
+  color: #173729;
+  text-shadow: 0 1px 6px #fff9cfbf;
+}

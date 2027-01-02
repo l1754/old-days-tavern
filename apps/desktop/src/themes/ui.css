@@ -1,0 +1,293 @@
+@import "./palette.css";
+@import "./scenes.css";
+
+:root[data-theme] {
+  --selection: color-mix(in srgb, var(--gold) 15%, var(--panel));
+  --accent: var(--gold);
+  --line: color-mix(in srgb, var(--fg) 18%, transparent);
+  --table-dark: var(--canvas);
+  --table-panel: var(--panel);
+  --hover: color-mix(in srgb, var(--control), var(--fg) 12%);
+  --soft: color-mix(in srgb, var(--canvas) 75%, transparent);
+  --on-accent: var(--canvas);
+
+  --log-who: var(--fg);
+  --log-card: var(--gold);
+  background: var(--canvas);
+  color: var(--fg);
+}
+:root:is([data-theme="E"], [data-theme="J"]) {
+  --on-accent: white;
+  --back-fg: white;
+  --soft: color-mix(in srgb, var(--panel) 92%, transparent);
+  --log-damage: #a12823;
+  --log-life: #8a3b1f;
+  --log-heal: #116443;
+  --log-armor: #79541a;
+  --log-buff: #135886;
+  --log-keyword: #753891;
+  --log-freeze: #09617c;
+  --log-silence: #505457;
+  --log-death: #a12823;
+  --log-draw: #245790;
+  --log-burn: #964124;
+  --log-secret: #753891;
+}
+[data-theme] .topbar {
+  border: 0;
+}
+[data-theme] .topbar button:not(.primary, .quiet),
+[data-theme] .model-live button,
+[data-theme] .tavern .tavern-mode,
+[data-theme] .media-panel :is(select, button) {
+  background: var(--control);
+  color: var(--fg);
+  border: 1px solid transparent;
+  box-shadow: none;
+}
+[data-theme]
+  :is(.topbar, .media-panel, .model-live)
+  button:hover:not(:disabled),
+[data-theme] .tavern button.tavern-mode:hover:not(:disabled) {
+  background: var(--hover);
+  border-color: var(--line);
+}
+[data-theme]
+  :is(
+    .brand h1,
+    .brand-mark,
+    .tavern .tavern-mode strong,
+    .tavern-pair svg,
+    .duel-notes strong
+  ) {
+  color: var(--gold);
+}
+[data-theme] .replay-overlay {
+  background: color-mix(in srgb, var(--canvas) 88%, transparent);
+}
+[data-theme] .replay-overlay::backdrop {
+  background: #08080955;
+}
+[data-theme] .replay-overlay:has(.media-panel) {
+  background: transparent;
+}
+[data-theme] .replay-overlay .replay-panel,
+[data-theme] .setup-bar.open,
+[data-theme] .pause-overlay > div,
+[data-theme] .result-overlay > div {
+  background: var(--panel);
+  color: var(--fg);
+  border: 1px solid var(--line);
+  box-shadow: 0 8px 35px #0004;
+}
+[data-theme] .media-panel p {
+  color: var(--muted);
+}
+[data-theme] .media-panel input[type="range"] {
+  accent-color: var(--gold);
+}
+[data-theme] .tavern,
+[data-theme] .game-layout .table {
+  background: var(--surface);
+  background-blend-mode: var(--blend, normal);
+  border: 0;
+  box-shadow: inset 0 2px 12px #0002;
+}
+[data-theme] .tavern {
+  --brass: var(--gold);
+  --cream: var(--fg);
+  background: var(--home, var(--surface));
+  background-blend-mode: var(--home-blend, var(--blend, normal));
+}
+[data-theme] .tavern-frame {
+  border: 0;
+}
+[data-theme] .tavern-heading i,
+[data-theme] .tavern-versions button[aria-current]:after {
+  display: none;
+}
+[data-theme] .tavern-heading h2 {
+  color: var(--fg);
+  text-shadow: 0 3px 12px #0002;
+}
+[data-theme] .tavern-versions button,
+[data-theme] .tavern-pair button {
+  border: 0;
+  background: var(--tile, var(--panel));
+  color: var(--fg);
+  box-shadow: 0 4px 12px #0003;
+}
+[data-theme] .tavern-versions button[aria-current],
+[data-theme] .tavern button.tavern-play,
+[data-theme] .game-layout .duel-tabs button[aria-pressed="true"] {
+  color: var(--on-accent);
+  background: var(--highlight, var(--gold));
+  box-shadow: 0 3px 10px #0002;
+  text-shadow: none;
+  border: none;
+}
+[data-theme] .tavern-versions button[aria-current] svg {
+  color: inherit;
+  filter: none;
+}
+[data-theme] .tavern-pair i {
+  border: 0;
+  box-shadow: none;
+  color: var(--gold);
+  background: var(--control);
+}
+[data-theme] .tavern-pair strong {
+  color: var(--fg);
+}
+[data-theme] .tavern-pair small {
+  color: var(--muted);
+}
+[data-theme] .tavern button:hover:not(:disabled) {
+  filter: brightness(1.1);
+  transform: translateY(-2px);
+}
+[data-theme] .game-layout {
+  padding-bottom: 8px;
+}
+[data-theme] .game-layout .table {
+  padding-block: 20px;
+}
+[data-theme] .game-layout .sidebar {
+  border: none;
+  background: var(--panel);
+  color: var(--fg);
+  box-shadow: 0 4px 18px #0001;
+}
+[data-theme] .game-layout .duel-tabs {
+  background: var(--canvas);
+  border: none;
+}
+[data-theme] .game-layout .duel-tabs button[aria-pressed="false"] {
+  color: var(--muted);
+}
+[data-theme] .game-layout .duel-tabs button[aria-pressed="false"]:hover {
+  background: var(--hover);
+}
+[data-theme] .game-layout .turn-tally {
+  background: transparent;
+  color: var(--muted);
+  border: none;
+  margin-top: 5px;
+}
+[data-theme] .game-layout .duel-notes {
+  scrollbar-color: var(--control) transparent;
+}
+[data-theme] .game-layout .duel-notes article {
+  background: none;
+  border: 0;
+  padding: 12px 0;
+}
+[data-theme] .game-layout .duel-notes p {
+  color: var(--fg);
+  line-height: 1.74;
+}
+[data-theme] .game-layout .turn-bar,
+[data-theme] .game-layout .hero-stock,
+[data-theme] .game-layout .power-slot .power:not(.selected),
+[data-theme]
+  .game-layout
+  .hero-plate:not(.targetable, .selected, .ready, .frozen)
+  .hero {
+  background: var(--soft);
+  color: var(--fg);
+  border: 1px solid transparent;
+  box-shadow: none;
+}
+[data-theme] .game-layout .turn-bar:not(.choosing) {
+  background: linear-gradient(
+    90deg,
+    transparent,
+    var(--soft) 16%,
+    var(--soft) 84%,
+    transparent
+  );
+}
+[data-theme]
+  .game-layout
+  .hero-plate:not(.targetable, .selected, .ready, .frozen)
+  .hero:hover:not(:disabled),
+[data-theme]
+  .game-layout
+  .power-slot
+  .power:not(.selected):hover:not(:disabled) {
+  background: var(--hover);
+  border-color: var(--gold);
+}
+[data-theme]
+  .game-layout
+  :is(
+    .turn-actions .quiet,
+    .turn-bar .turn-timer,
+    .hero-identity strong,
+    .hero-identity small,
+    .stock-item,
+    .stock-item small,
+    .hero-stock:not(.exhausted) .stock-item b,
+    .power-name,
+    .power-cost,
+    .hero-mana,
+    .mana-count,
+    .mana-count i,
+    .resource-label,
+    .turn-info span,
+    .model-live small,
+    .aside-footer
+  ) {
+  color: var(--fg);
+  text-shadow: none;
+}
+[data-theme] .game-layout .hero-emblem {
+  background: #315683;
+  border: 0;
+  color: #ffe3ab;
+}
+[data-theme] .game-layout .hero-row.enemy .hero-emblem {
+  background: #8a4337;
+}
+[data-theme] .game-layout .card-back {
+  background: var(--back, var(--control));
+  color: var(--back-fg, var(--gold));
+  box-shadow: 0 2px 6px #0004;
+  border: 1px solid var(--line);
+}
+[data-theme] .table .hand-card:disabled {
+  opacity: 0.96;
+}
+[data-theme]
+  .table
+  .card-face:not(
+    .selected,
+    .targetable,
+    .replacing,
+    .frozen,
+    .playable,
+    .ready,
+    .divine-shield,
+    .taunt,
+    .stealthed
+  ):not(:hover) {
+  background: var(
+    --card-stock,
+    linear-gradient(155deg, var(--paper), var(--shade))
+  );
+  background-blend-mode: soft-light;
+  border-color: transparent;
+  box-shadow: 0 3px 8px #0004;
+}
+[data-theme] .table .card-face .card-art {
+  color: var(--ink);
+  background: none;
+}
+[data-theme] .table .card-face .card-art svg {
+  opacity: 0.78;
+  height: 80%;
+}
+[data-theme] .table .card-face strong {
+  color: #252322;
+  text-shadow: none;
+}

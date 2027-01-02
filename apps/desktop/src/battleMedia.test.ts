@@ -227,3 +227,56 @@ test("nine powers have distinct phrases", async () => {
   const { powers } = await import("./battleSound");
   expect(new Set(Object.values(powers).map((p) => p.join(","))).size).toBe(9);
 });
+test("last swing keeps the weapon cue only for the same player and action", () => {
+  const attack = { Attacked: { player: "One", attacker: { Hero: "One" } } };
+  const broken = { WeaponBroken: { player: "One" } };
+  const effects = newEffects(frame("1"), {
+    ...frame("4"),
+    log: [
+      ...frame("2", [attack]).log!,
+      ...frame("3", [attack, { WeaponBroken: { player: "Two" } }]).log!,
+      ...frame("4", [attack, broken]).log!,
+    ],
+  });
+  expect(
+    effects
+      .filter((e) => e.cue === "Attacked")
+      .map((e) => e.fields.brokenOnSwing),
+  ).toEqual([undefined, undefined, true]);
+});
+test("group damage, healing and deaths remain audible at normal speed", () => {
+  vi.useFakeTimers();
+  vi.stubGlobal("document", {
+    hidden: false,
+    querySelector: () => ({
+      querySelectorAll: () => [],
+      getBoundingClientRect: () => ({
+        left: 0,
+        top: 0,
+        width: 800,
+        height: 500,
+      }),
+    }),
+  });
+  vi.stubGlobal("window", { setTimeout, clearTimeout });
+  try {
+    const fx = new BattleEffects(),
+      play = vi.fn();
+    const names = ["Damaged", "Damaged", "Healed", "Healed", "Died", "Died"];
+    fx.update(frame("1"), new Map(), 1, play);
+    fx.update(
+      frame(
+        "2",
+        names.map((name) => ({ [name]: {} })),
+      ),
+      new Map(),
+      1,
+      play,
+    );
+    vi.runAllTimers();
+    expect(play.mock.calls.map(([cue]) => cue)).toEqual(names);
+  } finally {
+    vi.useRealTimers();
+    vi.unstubAllGlobals();
+  }
+});

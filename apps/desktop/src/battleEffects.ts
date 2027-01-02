@@ -76,7 +76,21 @@ export function newEffects(old: Frame | undefined, next: Frame): Effect[] {
       const { name, fields } = parsed;
       if (!Object.prototype.hasOwnProperty.call(spacing, name)) continue;
       const cue = name as EventCue;
-      result.push({ cue, fields, delay: elapsed });
+      // The post-action snapshot no longer has a weapon on its final swing.
+      const brokenOnSwing =
+        cue === "Attacked" &&
+        batch.events.some((item) => {
+          const other = readEvent(item);
+          return (
+            other?.name === "WeaponBroken" &&
+            other.fields.player === fields.player
+          );
+        });
+      result.push({
+        cue,
+        fields: brokenOnSwing ? { ...fields, brokenOnSwing } : fields,
+        delay: elapsed,
+      });
       elapsed += spacing[cue];
     }
   }
@@ -317,7 +331,9 @@ export class BattleEffects {
         );
       }
       const audible =
-        cue === "Finished" || at - (lastSoundAt.get(cue) ?? -Infinity) >= 110;
+        cue === "Finished" ||
+        at - (lastSoundAt.get(cue) ?? -Infinity) >=
+          (cue === "Damaged" || cue === "Healed" || cue === "Died" ? 36 : 110);
       if (audible) lastSoundAt.set(cue, at);
       const timer = window.setTimeout(() => {
         this.timers.delete(timer);

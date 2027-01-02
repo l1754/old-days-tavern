@@ -621,6 +621,82 @@ describe.runIf(browserEnabled)("synthetic deck library browser", () => {
       await page.close();
     }
   }, 60000);
+  test("settings switch every theme live and restore the last choice", async () => {
+    const page = await open("many");
+    try {
+      await page.setViewportSize({ width: 1180, height: 700 });
+      const home = async () => {
+        await idle(page);
+        await page.evaluate(() => (window as any).harness.home());
+        await page.locator(".tavern").waitFor();
+      };
+      await page.evaluate(() =>
+        localStorage.setItem("old-days.theme.v1", "invalid"),
+      );
+      await home();
+      const root = page.locator("html");
+      expect(await root.getAttribute("data-theme")).toBe("D");
+      await page.getByRole("button", { name: "设置", exact: true }).click();
+      const picker = page.getByLabel("界面主题");
+      const surfaces = new Set<string>();
+      const layouts = new Set<string>();
+      for (const id of "ABCDEFGHIJK") {
+        await picker.selectOption(id);
+        await page.waitForFunction(
+          (key) => document.documentElement.dataset.theme === key,
+          id,
+        );
+        layouts.add(
+          await page.evaluate(() =>
+            JSON.stringify(
+              Array.from(
+                document.querySelectorAll(
+                  ".topbar button, .tavern h2, .tavern button, .tavern svg, .media-panel, .media-panel select",
+                ),
+                (el) => {
+                  const { x, y, width, height } = el.getBoundingClientRect();
+                  const { borderRadius, clipPath, font, writingMode } =
+                    getComputedStyle(el);
+                  return [
+                    x,
+                    y,
+                    width,
+                    height,
+                    borderRadius,
+                    clipPath,
+                    font,
+                    writingMode,
+                  ];
+                },
+              ),
+            ),
+          ),
+        );
+        surfaces.add(
+          await page
+            .locator(".tavern")
+            .evaluate((el) => getComputedStyle(el).backgroundImage),
+        );
+        expect(
+          await page
+            .locator(".tavern")
+            .evaluate(
+              (el) =>
+                el.scrollHeight <= el.clientHeight + 1 &&
+                el.scrollWidth <= el.clientWidth + 1,
+            ),
+        ).toBe(true);
+      }
+      expect(layouts.size).toBe(1);
+      expect(surfaces.size).toBeGreaterThanOrEqual(8);
+      await page.getByRole("button", { name: "完成", exact: true }).click();
+      await page.reload();
+      await home();
+      expect(await root.getAttribute("data-theme")).toBe("K");
+    } finally {
+      await page.close();
+    }
+  }, 60000);
   test("home centers three versions and changes decks independently of setup", async () => {
     const page = await open("many");
     try {

@@ -88,6 +88,11 @@ export const bridge = {
     invoke<DeckIssue[]>("validate_deck", { releaseId, heroClass, cards }),
   battleStatus: (gameId: string) =>
     invoke<Status | null>("battle_status", { gameId }),
+  duelView: (gameId: string, viewer: PlayerId) =>
+    invoke<{
+      snapshot: Snapshot;
+      notes: { turn: number; model: string; lines: string[] }[];
+    }>("duel_view", { gameId, viewer }),
   battleControl: (gameId: string, stop: boolean) =>
     invoke<void>("battle_control", { gameId, stop }),
   snapshot: () => invoke<Snapshot | null>("get_snapshot"),

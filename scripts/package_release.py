@@ -396,6 +396,8 @@ PORTABLE_CONFIGS = MappingProxyType({
     '0.60.25': classic48_portable('0.60.25', 'classic-slice-rules-v111', frozenset()),
     '0.60.26': classic48_portable('0.60.26', 'classic-slice-rules-v111', frozenset()),
     '0.60.27': classic48_portable('0.60.27', 'classic-slice-rules-v111', frozenset()),
+    '0.60.28': classic48_portable('0.60.28', 'classic-slice-rules-v111', frozenset()),
+    '0.60.29': classic48_portable('0.60.29', 'classic-slice-rules-v111', frozenset()),
 })
 
 
@@ -415,7 +417,7 @@ def portable_frozen_config(frozen, cfg=None):
 
 
 def portable_required_sources(cfg):
-    if cfg['identity']['version'] in ('0.60.24','0.60.25','0.60.26','0.60.27'):
+    if cfg['identity']['version'] in ('0.60.24','0.60.25','0.60.26','0.60.27','0.60.28','0.60.29'):
         required = portable_required_sources(portable_config('0.60.23'))
         required.difference_update({'apps/desktop/src/DeckReference.tsx', 'apps/desktop/src/deck-reference.css'})
         return required | {'apps/desktop/src/MatchRecordsPanel.tsx', 'apps/desktop/src/matchRecords.ts',

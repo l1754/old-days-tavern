@@ -6,8 +6,8 @@
   display: flex;
   flex-direction: column;
   gap: 14px;
-  background: linear-gradient(142deg, #1d382e, #10231f 70%);
-  border-color: #687960;
+  background: linear-gradient(145deg, var(--control), var(--panel));
+  border-color: var(--line);
   box-shadow: 0 24px 70px #0006;
 }
 .deck-library [hidden] {
@@ -40,16 +40,16 @@
 .library-tabs {
   margin-right: auto;
   gap: 3px;
-  background: #0e211e;
+  background: var(--canvas);
   border-radius: 9px;
   padding: 4px;
 }
 .deck-library button,
 .deck-library select,
 .deck-library input {
-  background: #203e34;
-  color: #e6ecdc;
-  border: 1px solid #456356;
+  background: var(--control);
+  color: var(--fg);
+  border: 1px solid var(--line);
   border-radius: 7px;
   font: inherit;
   font-size: 14px;
@@ -61,7 +61,7 @@
   cursor: pointer;
 }
 .deck-library button:hover:not(:disabled) {
-  background: #355d47;
+  background: var(--hover);
   border-color: #95b392;
 }
 .deck-library button:disabled {
@@ -74,12 +74,12 @@
 .library-tabs button {
   border-color: transparent;
   background: none;
-  color: #b1c7bb;
+  color: var(--muted);
 }
 .library-tabs button[aria-pressed="true"],
 .deck-library .library-use {
-  color: #ffe2a2;
-  background: #3d4931;
+  color: var(--gold);
+  background: var(--selection);
   border-color: #9c8953;
 }
 .library-browse-pane,
@@ -107,12 +107,12 @@
   gap: 7px;
 }
 .deck-library input {
-  background: #0e231e;
+  background: var(--canvas);
   padding: 10px 12px;
-  border-color: #517565;
+  border-color: var(--line);
 }
 .deck-library input::placeholder {
-  color: #9aafa3;
+  color: var(--muted);
 }
 .library-filters input {
   grid-column: 1/-1;
@@ -123,14 +123,14 @@
 }
 .library-count {
   font-size: 13px;
-  color: #bccdc1;
+  color: var(--muted);
   min-height: 24px;
   justify-content: space-between;
 }
 .deck-library .library-count button {
   padding: 2px 6px;
   background: transparent;
-  color: #ffe0a2;
+  color: var(--gold);
   font-size: 12px;
 }
 .deck-library :is(ul, ol) {
@@ -142,7 +142,7 @@
 .library-cards,
 .library-manage {
   overflow: auto;
-  scrollbar-color: #60816b #11251e;
+  scrollbar-color: #60816b var(--canvas);
   scrollbar-width: thin;
   overflow-wrap: anywhere;
 }
@@ -155,12 +155,12 @@
   gap: 6px;
   border-radius: 9px;
   border: 1px solid #374f44;
-  background: #132820;
+  background: var(--panel);
   padding-right: 10px;
   margin-bottom: 6px;
 }
 .deck-library-entries li.is-preview {
-  background: #284839;
+  background: var(--hover);
   border-color: #c8aa69;
   box-shadow: inset 3px 0 #e7c179;
 }
@@ -182,11 +182,11 @@
 }
 .library-name strong {
   font-size: 16px;
-  color: #fff4d8;
+  color: var(--fg);
 }
 .library-name small,
 .library-preview small {
-  color: #afc6b7;
+  color: var(--muted);
   font-size: 12px;
   line-height: 1.45;
 }
@@ -196,7 +196,7 @@
   min-width: 55px;
   text-align: center;
   padding: 6px 4px;
-  color: #e3ddbd;
+  color: var(--fg);
   background: #0c1f1b99;
   border-radius: 6px;
 }
@@ -234,19 +234,19 @@
 .deck-library-receipt {
   border: 1px solid #405b4d;
   border-radius: 12px;
-  background: #0e221e;
+  background: var(--canvas);
   padding: 16px;
   overflow-wrap: anywhere;
 }
 .library-empty {
   display: grid;
   place-items: center;
-  color: #c0d0bf;
+  color: var(--muted);
 }
 .library-preview h3 {
   margin-top: 3px;
   font-size: 22px;
-  color: #ffe1a3;
+  color: var(--gold);
   overflow: auto;
   max-height: 2.7em;
 }
@@ -286,7 +286,7 @@
   align-items: center;
   gap: 7px;
   min-width: 0;
-  background: #203930;
+  background: var(--control);
   border-radius: 5px;
   padding: 3px 7px;
   font-size: 14px;
@@ -306,7 +306,7 @@
 .library-cards small {
   flex: none;
   margin-left: auto;
-  color: #f5dc9c;
+  color: var(--gold);
 }
 .library-manage {
   padding-right: 5px;
@@ -330,7 +330,7 @@
 }
 .deck-library dt,
 .library-manage p {
-  color: #b4cbbd;
+  color: var(--muted);
 }
 .library-manage input {
   width: min(100%, 36rem);
@@ -442,7 +442,7 @@
   right: 0;
   top: calc(100% + 4px);
   border-radius: 8px;
-  background: #16281f;
+  background: var(--panel);
   border: 1px solid #536a50;
   padding: 7px;
   min-width: 108px;
@@ -458,14 +458,14 @@
   font-size: 13px;
 }
 .library-cards li:is(:hover, :focus-visible) {
-  background: #43563a;
+  background: var(--selection);
   outline: 1px solid #b99c5d;
 }
 
 .deck-library .star-toggle {
   border: 0;
   background: transparent;
-  color: #dbb873;
+  color: var(--gold);
   padding: 0 6px;
   min-width: 0;
   min-height: 0;
@@ -474,7 +474,7 @@
   line-height: 1;
 }
 .deck-library .star-toggle[aria-pressed="true"] {
-  color: #f6cd66;
+  color: var(--gold);
 }
 .library-filters select {
   min-width: 0;

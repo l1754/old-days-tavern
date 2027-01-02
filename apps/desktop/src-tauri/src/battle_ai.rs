@@ -588,6 +588,64 @@ pub struct Status {
     message: String,
 }
 
+#[derive(Serialize)]
+pub struct DuelView {
+    snapshot: game_session::Snapshot,
+    notes: Vec<Value>,
+}
+
+impl Match {
+    fn spectator_view(
+        &self,
+        session: &Session,
+        game_id: &str,
+        viewer: PlayerId,
+    ) -> Result<DuelView, String> {
+        if !self.duel() {
+            return Err("仅限双模型内战".into());
+        }
+        let mut snapshot = session.snapshot(viewer);
+        if snapshot.game_id != game_id {
+            return Err("对局已变更".into());
+        }
+        snapshot.observation.legal_actions.clear();
+        let notes = self
+            .history
+            .iter()
+            .rev()
+            .filter(|e| e.viewer == viewer && e.answer["action_id"].is_number())
+            .filter_map(|e| {
+                let mut lines = Vec::new();
+                for key in ["reason", "plan"] {
+                    if let Some(line) = e.answer[key].as_str().map(str::trim) {
+                        if !line.is_empty() && !lines.contains(&line) {
+                            lines.push(line);
+                        }
+                    }
+                }
+                (!lines.is_empty()).then(|| {
+                    json!({
+                        "turn": e.turn, "model": e.model, "lines": lines
+                    })
+                })
+            })
+            .take(20)
+            .collect();
+        Ok(DuelView { snapshot, notes })
+    }
+}
+
+#[tauri::command]
+pub fn duel_view(
+    game_id: String,
+    viewer: PlayerId,
+    state: tauri::State<'_, AppState>,
+) -> Result<DuelView, String> {
+    let guard = state.controller.lock().map_err(|_| "会话不可用")?;
+    let session = guard.session.as_ref().ok_or("对局不存在")?;
+    guard.ai.spectator_view(session, &game_id, viewer)
+}
+
 #[tauri::command]
 pub fn battle_status(
     game_id: String,

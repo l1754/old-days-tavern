@@ -426,20 +426,20 @@ export class BattleSound {
     };
     switch (cue) {
       case "Click":
-        hit(470, 270, 0.052, 0.085);
+        hit(470, 270, 0.063, 0.15);
         break;
       case "Cancel":
-        hit(320, 150, 0.09, 0.12);
+        hit(320, 150, 0.1, 0.18);
         break;
       case "Select":
         this.rustle(this.effects, at, 3400, 0.1, 0.18);
-        hit(320, 462, 0.09, 0.1);
+        hit(320, 462, 0.09, 0.14);
         break;
       case "Saved":
         bells(62, 69);
         break;
       case "Tick":
-        hit(700, 388, 0.055, 0.105);
+        hit(700, 388, 0.065, 0.17);
         break;
       case "Drawn":
         this.rustle(this.effects, at, 5500, 0.16, 0.28);

@@ -1,12 +1,14 @@
 # 旧日酒馆 · Old Days Tavern
 
-旧日酒馆是一款 支持 Windows x64 和 Apple Silicon Mac 的单机卡牌游戏，按《炉石传说》的历史版本提供卡池和对战规则。默认使用本地 AI，无需联网或登录。
+旧日酒馆是一款单机卡牌游戏，按历史版本提供卡池和对战规则。默认使用本地 AI，无需联网或登录。
 
-[下载 Windows x64 单文件版（452 MB）](https://github.com/l1754/old-days-tavern/releases/download/v0.60.27/Old-Days-Tavern-0.60.27-win-x64.exe) · [Windows ZIP、Mac M 系列版与校验值](https://github.com/l1754/old-days-tavern/releases/tag/v0.60.27) · [0.60.27 更新说明](docs/RELEASE_06027.md)
+[下载 0.60.29 Windows x64 便携版](https://github.com/l1754/old-days-tavern/releases/download/v0.60.29/Old-Days-Tavern-0.60.29-win-x64.zip) · [更新说明](docs/RELEASE_06029.md) · [发布页与校验值](https://github.com/l1754/old-days-tavern/releases/tag/v0.60.29)
 
-单文件版可直接运行，首次启动需要约 1 GB 缓存空间。程序未签名，Windows 可能显示安全提示。
+完整解压后运行 classic-desktop.exe，保留同目录的 WebView2Loader.dll。需安装 WebView2 Runtime。程序未签名，Windows 可能显示安全提示。
 
-[![地精大战侏儒第 6 回合，机械法对阵术士，右侧为对局记录](docs/screenshots/battle.png)](docs/screenshots/battle.png)
+[旧版 0.60.27 的 Windows 单文件版和 Apple Silicon DMG](https://github.com/l1754/old-days-tavern/releases/tag/v0.60.27) 仍可下载。
+
+[![林间晨雾主题下的版本与卡组选择](docs/screenshots/forest.png)](docs/screenshots/forest.png)
 
 ### 对局界面
 
@@ -28,6 +30,8 @@
 
 ## 功能
 
+- **外观和声音**　设置里可切换 11 套主题，分别调整音效、配乐和酒馆环境音。
+- **观战**　双模型内战可切换席位，在侧栏切换对局记录和模型战术摘要。
 - **对战**　支持本地 AI、混合 AI、纯大模型对战和双模型对战。混合模式由本地 AI 筛选候选动作，再由模型选择。
 - **组牌**　可编辑卡组、查看费用曲线、导入和导出牌表。接入模型后可通过对话组牌，支持图片输入的模型还可读取牌表截图。
 - **存档与回放**　可暂停对局、保存进度、读档续玩，或在结算后逐步回放。

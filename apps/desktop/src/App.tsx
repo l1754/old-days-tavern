@@ -1,6 +1,7 @@
 import { MatchRecords } from "./MatchRecordsPanel";
 import { started, saveOrigin, resumeOrigin, finishMatch } from "./matchRecords";
 import { BattleHistory } from "./BattleHistory";
+import { Tactics, useDuelView } from "./DuelView";
 import { remember, restoreError } from "./modelMemory";
 import { Crest, Swords, Lantern } from "./TavernArt";
 import "./tavern.css";
@@ -128,15 +129,12 @@ export function App() {
     window.addEventListener("model-storage-error", warn);
     return () => window.removeEventListener("model-storage-error", warn);
   }, []);
-  const [logOpen, setLogOpen] = useState(true);
   const [preview, setPreview] = useState<{
     id: string;
-    left?: boolean;
     silenced?: boolean;
     stats?: string;
     cost?: number;
   } | null>(null);
-  const pointerRight = useRef(false);
   const previewTimer = useRef<ReturnType<typeof setTimeout> | null>(null);
   const previewHideTimer = useRef<ReturnType<typeof setTimeout> | null>(null);
   const [selectedDeckId, setSelectedDeckId] = useState<string | null>(null);
@@ -376,14 +374,17 @@ export function App() {
       ),
     [boot, snapshot?.observation.release.release_id, releaseId],
   );
+  const spectating = modelStatus?.mode === "duel";
+  const duel = useDuelView(snapshot, spectating, modelStatus?.requests);
+  const shown = duel.shown;
   const logGroups = useMemo(
-    () => renderLog(snapshot?.log ?? [], cards, snapshot?.observation.viewer),
-    [snapshot?.log, snapshot?.observation.viewer, cards],
+    () => renderLog(shown?.log ?? [], cards, shown?.observation.viewer),
+    [shown?.log, shown?.observation.viewer, cards],
   );
   /** Current-turn damage totals, read off the log rather than the snapshot. */
   const tally = useMemo(
-    () => turnTally(snapshot?.log ?? [], snapshot?.observation.viewer),
-    [snapshot?.log, snapshot?.observation.viewer],
+    () => turnTally(shown?.log ?? [], shown?.observation.viewer),
+    [shown?.log, shown?.observation.viewer],
   );
   const receive = useCallback((next: Snapshot) => {
     if (
@@ -490,8 +491,7 @@ export function App() {
     if (previewTimer.current) clearTimeout(previewTimer.current);
     if (previewHideTimer.current) clearTimeout(previewHideTimer.current);
     previewTimer.current = setTimeout(
-      () =>
-        setPreview({ id, silenced, stats, cost, left: pointerRight.current }),
+      () => setPreview({ id, silenced, stats, cost }),
       220,
     );
   }
@@ -502,7 +502,6 @@ export function App() {
   }
   const [settings, configure] = useState(initialSettings);
   const [modelOpen, showModels] = useState(false);
-  const spectating = modelStatus?.mode === "duel";
   const gameId = snapshot?.game_id;
   useEffect(() => {
     showHistory(false);
@@ -770,7 +769,17 @@ export function App() {
       setBusy(false);
     }
   }
-  const obs = snapshot?.observation;
+  const obs = shown?.observation;
+  const near = obs?.viewer ?? "One";
+  const far = near === "One" ? "Two" : "One";
+  const nearIndex = near === "One" ? 0 : 1;
+  const farIndex = 1 - nearIndex;
+  useEffect(() => {
+    if (previewTimer.current !== null) clearTimeout(previewTimer.current);
+    if (previewHideTimer.current !== null)
+      clearTimeout(previewHideTimer.current);
+    setPreview(null);
+  }, [near]);
   const legal = spectating ? [] : (obs?.legal_actions ?? []);
   const candidates = selectedActions(legal, selection);
   // A Choose One card must be played with exactly one branch. Until the branch
@@ -892,8 +901,8 @@ export function App() {
   );
   function board(p: PlayerId) {
     if (!obs) return null;
-    const isMine = p === "One";
-    const player = obs.players[isMine ? 0 : 1];
+    const isMine = p === near;
+    const player = obs.players[p === "One" ? 0 : 1];
     return (
       <div
         className={`board-row ${isMine ? "mine" : "enemy"}`}
@@ -1071,7 +1080,7 @@ export function App() {
     );
   }
   function hero(p: PlayerId, player: PlayerView) {
-    const mine = p === "One";
+    const mine = p === near;
     const currentHero = heroCard(cards, player);
     const heroName = player.hero_card_id
       ? displayCardText(currentHero?.name ?? "未知英雄")
@@ -1385,6 +1394,55 @@ export function App() {
       </span>
     </button>
   );
+  function renderCardPreview() {
+    if (drag.gesture || !preview || !cards.has(preview.id)) return null;
+    const def = cards.get(preview.id)!;
+    return (
+      <section
+        className="card-preview"
+        aria-label="卡牌详情"
+        style={{ pointerEvents: "none" }}
+      >
+        <div className="preview-heading">
+          <span className="preview-cost">{preview.cost ?? def.cost}</span>
+          <span className="preview-kind">
+            {[
+              {
+                Minion: "随从",
+                Spell: "法术",
+                Weapon: "武器",
+                HeroPower: "英雄技能",
+                Hero: "英雄",
+              }[def.kind],
+              def.race ? raceLabel(def.race) : "",
+            ]
+              .filter(Boolean)
+              .join(" · ")}
+          </span>
+        </div>
+        <h2>{displayCardText(def.name)}</h2>
+        <p className="preview-class">
+          {def.class === "Neutral"
+            ? "中立"
+            : def.class === "Dream"
+              ? "梦境"
+              : className(def.class)}{" "}
+          · {def.rarity}
+        </p>
+        <div className="preview-effect">
+          {description(def, (id) => referenceLabel(cards, id))}
+        </div>
+        {preview.silenced && <p className="preview-silenced">已被沉默</p>}
+        {(preview.stats || def.kind === "Minion" || def.kind === "Weapon") && (
+          <p className="preview-stats">
+            ⚔{" "}
+            {preview.stats ??
+              `${def.attack}/${def.kind === "Weapon" ? def.durability : def.health}`}
+          </p>
+        )}
+      </section>
+    );
+  }
   return (
     <div
       className="app-shell"
@@ -1514,7 +1572,7 @@ export function App() {
                 : null
             }
             gameId={snapshot?.game_id}
-            log={snapshot?.log}
+            log={shown?.log}
             viewer={obs?.viewer}
             paused={
               !!home ||
@@ -1921,13 +1979,9 @@ export function App() {
           </div>
         </main>
       ) : (
-        <main className={`game-layout ${logOpen ? "log-open" : "log-closed"}`}>
+        <main className="game-layout">
           <section
             className={`table${drag.gesture ? " dragging" : ""}${targetNeeded && !target ? " targeting" : ""}`}
-            onPointerMove={(ev) => {
-              const r = ev.currentTarget.getBoundingClientRect();
-              pointerRight.current = ev.clientX > r.left + r.width / 2;
-            }}
             data-game-id={snapshot.game_id}
             data-revision={obs!.revision}
             aria-label="对战牌桌"
@@ -1975,16 +2029,19 @@ export function App() {
               )}
             <div
               className="opponent-hand"
-              aria-label={`对方手牌 ${obs!.players[1].hand_count} 张`}
+              aria-label={`对方手牌 ${obs!.players[farIndex].hand_count} 张`}
             >
-              {Array.from({ length: obs!.players[1].hand_count }, (_, i) => (
-                <span className="card-back" key={i}>
-                  ✦
-                </span>
-              ))}
+              {Array.from(
+                { length: obs!.players[farIndex].hand_count },
+                (_, i) => (
+                  <span className="card-back" key={i}>
+                    ✦
+                  </span>
+                ),
+              )}
             </div>
-            {hero("Two", obs!.players[1])}
-            {board("Two")}
+            {hero(far, obs!.players[farIndex])}
+            {board(far)}
             <div className={awaitingBranch ? "turn-bar choosing" : "turn-bar"}>
               <div className="turn-info">
                 <span>第 {obs!.turn} 回合</span>
@@ -2026,7 +2083,17 @@ export function App() {
                   </button>
                 )}
                 {spectating ? (
-                  <span>内战观战</span>
+                  <button
+                    className="quiet"
+                    onClick={duel.flip}
+                    title="切换观战视角"
+                  >
+                    {duel.failure
+                      ? "视角同步失败 · 重试中"
+                      : near === "One"
+                        ? "一号位视角 ⇄"
+                        : "二号位视角 ⇄"}
+                  </button>
                 ) : awaitingBranch ? null : obs!.phase === "Mulligan" ? (
                   <button
                     className="primary"
@@ -2086,8 +2153,8 @@ export function App() {
                 })}
               </div>
             )}
-            {board("One")}
-            {hero("One", obs!.players[0])}
+            {board(near)}
+            {hero(near, obs!.players[nearIndex])}
             <div
               className="hand"
               aria-label="你的手牌"
@@ -2295,7 +2362,7 @@ export function App() {
               >
                 <div>
                   <span className="result-icon">
-                    {obs!.outcome !== "Draw" && obs!.outcome?.Winner === "One"
+                    {obs!.outcome !== "Draw" && obs!.outcome?.Winner === near
                       ? "♛"
                       : "♜"}
                   </span>
@@ -2303,7 +2370,7 @@ export function App() {
                     {spectating
                       ? obs!.outcome === "Draw"
                         ? "平局"
-                        : obs!.outcome?.Winner === "One"
+                        : obs!.outcome?.Winner === near
                           ? "我方模型获胜"
                           : "对方模型获胜"
                       : resultLabel(obs!.outcome)}
@@ -2342,30 +2409,26 @@ export function App() {
               </div>
             )}
           </section>
-          <button
-            className="log-toggle"
-            aria-expanded={logOpen}
-            aria-controls="battle-log"
-            onClick={() => setLogOpen((open) => !open)}
-            title={logOpen ? "收起对局记录" : "展开对局记录"}
-          >
-            {logOpen ? "›" : "‹"}
-            <span>对局记录</span>
-          </button>
-          <aside
-            id="battle-log"
-            className={`sidebar ${logOpen ? "open" : ""}`}
-            aria-hidden={!logOpen}
-          >
+          <aside id="battle-log" className="sidebar">
             <div className="aside-heading">
-              <h2>对局记录</h2>
-              <button
-                className="quiet"
-                onClick={() => setLogOpen(false)}
-                aria-label="收起对局记录"
-              >
-                ×
-              </button>
+              {spectating ? (
+                <div className="duel-tabs" role="group" aria-label="观战面板">
+                  <button
+                    aria-pressed={duel.panel}
+                    onClick={() => duel.setPanel(true)}
+                  >
+                    AI 思考
+                  </button>
+                  <button
+                    aria-pressed={!duel.panel}
+                    onClick={() => duel.setPanel(false)}
+                  >
+                    对局记录
+                  </button>
+                </div>
+              ) : (
+                <h2>对局记录</h2>
+              )}
             </div>
 
             <p className="turn-tally" data-testid="turn-tally">
@@ -2377,12 +2440,16 @@ export function App() {
                 <b className="tone-life">{tally.taken}</b>
               </span>
             </p>
-            <LiveLog
-              cards={cards}
-              key={snapshot.game_id}
-              groups={logGroups}
-              open={logOpen}
-            />
+            {duel.panel ? (
+              <Tactics key={near} notes={duel.notes} viewer={near} />
+            ) : (
+              <LiveLog
+                cards={cards}
+                key={snapshot.game_id + near}
+                groups={logGroups}
+                open
+              />
+            )}
             {modelStatus && obs!.phase !== "Finished" && (
               <div className="model-live">
                 <span>
@@ -2421,65 +2488,7 @@ export function App() {
             </div>
           </aside>
           {drag.line}
-          {!drag.gesture &&
-            preview &&
-            cards.has(preview.id) &&
-            (() => {
-              const def = cards.get(preview.id)!;
-              return (
-                <section
-                  className={
-                    preview.left ? "card-preview on-left" : "card-preview"
-                  }
-                  aria-label="卡牌详情"
-                  style={{ pointerEvents: "none" }}
-                >
-                  <div className="preview-heading">
-                    <span className="preview-cost">
-                      {preview.cost ?? def.cost}
-                    </span>
-                    <span className="preview-kind">
-                      {[
-                        {
-                          Minion: "随从",
-                          Spell: "法术",
-                          Weapon: "武器",
-                          HeroPower: "英雄技能",
-                          Hero: "英雄",
-                        }[def.kind],
-                        def.race ? raceLabel(def.race) : "",
-                      ]
-                        .filter(Boolean)
-                        .join(" · ")}
-                    </span>
-                  </div>
-                  <h2>{displayCardText(def.name)}</h2>
-                  <p className="preview-class">
-                    {def.class === "Neutral"
-                      ? "中立"
-                      : def.class === "Dream"
-                        ? "梦境"
-                        : className(def.class)}{" "}
-                    · {def.rarity}
-                  </p>
-                  <div className="preview-effect">
-                    {description(def, (id) => referenceLabel(cards, id))}
-                  </div>
-                  {preview.silenced && (
-                    <p className="preview-silenced">已被沉默</p>
-                  )}
-                  {(preview.stats ||
-                    def.kind === "Minion" ||
-                    def.kind === "Weapon") && (
-                    <p className="preview-stats">
-                      ⚔{" "}
-                      {preview.stats ??
-                        `${def.attack}/${def.kind === "Weapon" ? def.durability : def.health}`}
-                    </p>
-                  )}
-                </section>
-              );
-            })()}
+          {renderCardPreview()}
         </main>
       )}
     </div>

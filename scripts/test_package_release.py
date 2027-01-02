@@ -1356,8 +1356,8 @@ class Portable0609Tests(unittest.TestCase):
 
     def test_0608_0609_alternation_keeps_configs_paths_and_contracts_separate(self):
         old_cfg = release.portable_config()
-        self.assertEqual(set(release.PORTABLE_CONFIGS), {'0.60.8', '0.60.9', '0.60.10', '0.60.11', '0.60.12', '0.60.13', '0.60.14', '0.60.15', '0.60.16', '0.60.17', '0.60.18', '0.60.19', '0.60.20', '0.60.21', '0.60.22', '0.60.23', '0.60.24', '0.60.25', '0.60.26','0.60.27'})
-        for version in ('0.60.24', '0.60.25', '0.60.26','0.60.27'):
+        self.assertEqual(set(release.PORTABLE_CONFIGS), {'0.60.8', '0.60.9', '0.60.10', '0.60.11', '0.60.12', '0.60.13', '0.60.14', '0.60.15', '0.60.16', '0.60.17', '0.60.18', '0.60.19', '0.60.20', '0.60.21', '0.60.22', '0.60.23', '0.60.24', '0.60.25', '0.60.26','0.60.27','0.60.28','0.60.29'})
+        for version in ('0.60.24', '0.60.25', '0.60.26','0.60.27','0.60.28','0.60.29'):
             tavern = release.portable_config(version)
             self.assertTrue(tavern['zip'].startswith('旧日酒馆_'))
             self.assertIn('旧日酒馆'.encode(), tavern['readme'])
